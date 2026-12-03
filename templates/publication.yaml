@@ -1,0 +1,20 @@
+# Publication metadata template.
+# Copy this file to your publication subdirectory under publications/
+# and fill in the fields. See standards/publication-metadata.md for the full schema.
+
+publication_id: AMA-WP-YYYY-NNN
+title: ""
+subtitle: ""
+publisher: AM Analytica Inc.
+authors:
+  - name: ""
+    affiliation: AM Analytica Inc.
+    linkedin: ""
+publication_date: null
+version: "0.1.0"
+status: draft
+category: technical-white-paper
+abstract: ""
+keywords: []
+website: https://amanalytica.com
+contact: info@amanalytica.com

@@ -1,0 +1,71 @@
+# AM Analytica Brand Palette
+# Machine-readable color definitions for publications, diagrams, and visual identity.
+# See standards/publication-style.md for usage guidelines.
+
+colors:
+  impact_yellow:
+    name: Impact Yellow
+    hex: "#F2D64B"
+    rgb:
+      r: 242
+      g: 214
+      b: 75
+    usage: Important components, flows, and accents in diagrams
+
+  charcoal:
+    name: Charcoal
+    hex: "#161616"
+    rgb:
+      r: 22
+      g: 22
+      b: 22
+    usage: Publication titles, section headings, diagram labels and borders
+
+  body_text:
+    name: Body Text
+    hex: "#303030"
+    rgb:
+      r: 48
+      g: 48
+      b: 48
+    usage: Body text, references, publication metadata
+
+  paper_white:
+    name: Paper White
+    hex: "#FFFFFF"
+    rgb:
+      r: 255
+      g: 255
+      b: 255
+    usage: Page background
+
+  # Supporting colors (from template)
+  caption_grey:
+    name: Caption Grey
+    hex: "#595959"
+    rgb:
+      r: 89
+      g: 89
+      b: 89
+    usage: Figure captions, arrow labels, footer text
+
+  subheading_black:
+    name: Subheading Black
+    hex: "#000000"
+    rgb:
+      r: 0
+      g: 0
+      b: 0
+    usage: Subheadings (Heading 2)
+
+# VS Code Dark+ code theme
+code_theme:
+  name: vscode-dark-plus
+  background: "#1E1E1E"
+  foreground: "#D4D4D4"
+  comment: "#6A9955"
+  keyword: "#569CD6"
+  string: "#CE9178"
+  variable: "#9CDCFE"
+  function: "#DCDCAA"
+  number: "#B5CEA8"

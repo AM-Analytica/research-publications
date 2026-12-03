@@ -1,0 +1,123 @@
+# AM Analytica — Research Publication Framework
+
+A centralized, version-controlled framework for producing technical white papers, research publications, and thought leadership articles at AM Analytica Inc.
+
+## Design Principles
+
+- **Vendor-neutral** — independent of any LLM provider, AI agent framework, or document-generation tool.
+- **AI-agent-consumable** — machine-readable metadata (`registry.yaml`), structured standards, and vendor-neutral onboarding instructions (`AGENTS.md`).
+- **Template-based** — reusable Markdown and Word templates, not a document-generation engine.
+- **Human-governed** — AI agents draft and verify; humans approve and publish.
+
+## Repository Structure
+
+```
+research-publications/
+├── README.md                  # This file — onboarding and usage
+├── AGENTS.md                  # AI agent onboarding instructions
+├── CHANGELOG.md               # Framework version history
+├── registry.yaml              # Machine-readable index of all standards, templates, workflows
+├── .gitignore
+├── standards/                 # Publication standards (6 files)
+│   ├── publication-style.md
+│   ├── editorial-guidelines.md
+│   ├── diagram-standards.md
+│   ├── citation-standards.md
+│   ├── code-formatting.md
+│   └── publication-metadata.md
+├── templates/                 # Reusable document templates (4 files)
+│   ├── white-paper.docx       # Original Word template (preserved)
+│   ├── white-paper.md         # Markdown white paper template
+│   ├── publication.yaml       # Blank metadata template
+│   └── publication-review.md # Review checklist template
+├── assets/
+│   └── branding/              # Brand palette and visual assets
+│       ├── README.md
+│       └── colors.yaml
+├── workflows/                 # Publication lifecycle workflows (3 files)
+│   ├── research-and-drafting.md
+│   ├── publication-review.md
+│   └── publication-release.md
+├── examples/
+│   └── sample-white-paper/    # Sample publication demonstrating all standards
+│       ├── publication.yaml
+│       └── manuscript.md
+└── publications/              # Published white papers (one subdirectory per publication)
+    └── README.md
+```
+
+## Onboarding
+
+### For Human Contributors
+
+1. **Read the standards** — Start with `standards/publication-style.md` for visual identity and typography, then `standards/editorial-guidelines.md` for writing requirements.
+2. **Use the templates** — Copy `templates/white-paper.md` or `templates/white-paper.docx` as your starting point.
+3. **Create a publication metadata file** — Copy `templates/publication.yaml`, fill in the fields, and place it in your publication subdirectory under `publications/`.
+4. **Follow the workflows** — Review `workflows/` for the Research → Draft → Review → Publish lifecycle.
+5. **Check the registry** — `registry.yaml` lists all available standards, templates, and workflows with source paths.
+
+### For AI Agents
+
+1. **Read `AGENTS.md`** — It contains the complete 9-step onboarding workflow for AI agents.
+2. **Read `registry.yaml`** — Load applicable standards, templates, and workflows.
+3. **Follow the AI Engineering Playbook** — [AM-Analytica/ai-engineering-playbook](https://github.com/AM-Analytica/ai-engineering-playbook) v1.0.0.
+
+## Publication Workflow
+
+```
+Research → Outline → Draft → Technical Review → Citation Verification
+→ Editorial Review → Formatting → Human Approval → Publication → Release Tagging
+```
+
+See `workflows/` for detailed inputs, outputs, responsibilities, and acceptance criteria for each stage.
+
+## Brand Palette
+
+| Name | Hex | Usage |
+|---|---|---|
+| Impact Yellow | `#F2D64B` | Important components, flows, and accents in diagrams |
+| Charcoal | `#161616` | Titles, section headings |
+| Body Text | `#303030` | Body text, references |
+| Paper White | `#FFFFFF` | Page background |
+
+Full palette in `assets/branding/colors.yaml`.
+
+## Typography
+
+| Element | Font | Size | Weight | Color |
+|---|---|---|---|---|
+| Publication title | Arial | 23 pt | Bold | `#161616` |
+| Section headings | Arial | 23 pt | Bold | `#161616` |
+| Subheadings | Arial | 12 pt | Bold | `#000000` |
+| Body text | Arial | 10.5 pt | Regular | `#303030` |
+| Code blocks | Courier New | 8.5 pt | Regular | `#D4D4D4` |
+| Figure captions | Arial | 9 pt | Regular | `#595959` |
+| References | Arial | 9 pt | Regular | `#303030` |
+| Footer | Arial | 8 pt | Regular | `#595959` |
+
+## Governance
+
+This framework follows the [AM Analytica AI Engineering Playbook](https://github.com/AM-Analytica/ai-engineering-playbook) v1.0.0:
+
+- Work on dedicated feature branches — no direct `main` development (POL-GIT-001).
+- Conventional Commits with milestone footers (POL-GIT-002).
+- Squash merge by humans only (POL-GIT-005).
+- Annotated milestone tags on merged commits (POL-GIT-006).
+- Agent identity separation: `Anton (AM-Analytica Agent)` / `362946516+anton-amanalytica@users.noreply.github.com` (POL-SEC-003).
+
+## Scope (Milestone 1)
+
+Milestone 1 establishes the framework foundation. It does **not** include:
+
+- A document-generation engine.
+- A web application or dashboard.
+- An LLM integration.
+- A database or publication API.
+- An automated website deployment mechanism.
+- An autonomous publishing agent.
+
+The framework is based on Markdown, YAML, reusable document templates, and static assets.
+
+## License
+
+Proprietary — © AM Analytica Inc. All rights reserved.
