@@ -16,6 +16,7 @@ research-publications/
 ├── README.md                  # This file — onboarding and usage
 ├── AGENTS.md                  # AI agent onboarding instructions
 ├── CHANGELOG.md               # Framework version history
+├── LICENSE                    # Proprietary copyright notice
 ├── registry.yaml              # Machine-readable index of all standards, templates, workflows
 ├── .gitignore
 ├── standards/                 # Publication standards (6 files)

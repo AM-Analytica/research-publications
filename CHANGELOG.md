@@ -37,3 +37,18 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) 
 - Feature branch: `feat/milestone-1-foundation`.
 - Squash merge to `main` by human approver only.
 - Annotated tag `v1.0.0` on merged commit.
+
+## [1.0.1] — 2026-12-03
+
+### Fixed — Audit Feedback (M1)
+
+- Removed orphan duplicate file `templates/white-paper-v1.docx` (byte-identical to `templates/white-paper.docx`).
+- Fixed fabricated citation [1] in sample manuscript: removed false "S. MacDonald et al." author attribution for the IEEE Editorial Style Manual. Merged duplicate references [1] and [3] into a single correct entry; renumbered remaining references.
+- Fixed `registry.yaml` STD-PUB-003 description: diagram standards use Impact Yellow accents, not "VS Code Dark+ accent colors" (which is the code formatting standard STD-PUB-005).
+- Corrected capability labels in sample manuscript from "validated" to "implemented" — the framework is built but not yet human-reviewed or approved per the publication lifecycle.
+- Added `LICENSE` file for explicit proprietary copyright notice.
+
+### Audit Notes (Not Addressed in This PR)
+
+- The `ai-engineering-playbook` repository (referenced in AGENTS.md, README.md, registry.yaml) returns 404 — it is either private or does not exist yet. Action required: make the repo public or inline the governance policies.
+- The `v1.0.0` annotated Git tag was not created after the M1 merge. Action required: a human should create `git tag -a v1.0.0 3f5a79c -m "Milestone 1.0.0: Foundation and Publication Standards"` and push it.
