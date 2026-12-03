@@ -131,7 +131,14 @@ examples:
     source: examples/sample-white-paper/manuscript.md
     metadata: examples/sample-white-paper/publication.yaml
 
-publications: []
+publications:
+  - id: AMA-WP-2026-001
+    title: "AI Engineering Playbook"
+    version: "1.0.0"
+    status: published
+    publication_date: "2026-11-30"
+    source_repo: "https://github.com/AM-Analytica/ai-engineering-playbook"
+    directory: publications/AMA-WP-2026-001
 
 # Publication lifecycle states (authoritative list)
 lifecycle_states:
