@@ -17,12 +17,6 @@ publications/
 └── ...
 ```
 
-## Current Publications
-
-| ID | Title | Version | Status | Date |
-|---|---|---|---|---|
-| `AMA-WP-2026-001` | AI Engineering Playbook | 1.0.0 | Published | 2026-11-30 |
-
 ## Creating a New Publication
 
 1. **Assign an identifier** — use the format `AMA-WP-YYYY-NNN` (see `standards/publication-metadata.md`).
