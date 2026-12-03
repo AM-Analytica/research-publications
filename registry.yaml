@@ -1,0 +1,150 @@
+# AM Analytica Research Publication Framework — Registry
+# Version: 1.0.0
+# This file is the machine-readable index of all standards, templates, workflows,
+# and publication lifecycle states. Every entry references an existing source file.
+# Do not duplicate authoritative content here — use paths and metadata only.
+
+version: "1.0.0"
+updated: "2026-12-03"
+playbook_ref: "https://github.com/AM-Analytica/ai-engineering-playbook"
+playbook_version: "1.0.0"
+
+standards:
+  - id: STD-PUB-001
+    name: Publication Style
+    description: >-
+      Visual identity, brand palette, page layout, margins, typography,
+      headers, footers, and cover-page formatting.
+    status: active
+    source: standards/publication-style.md
+
+  - id: STD-PUB-002
+    name: Editorial Guidelines
+    description: >-
+      Authoritative, analytical, vendor-neutral writing standards with
+      evidence-backed requirements and human review gates.
+    status: active
+    source: standards/editorial-guidelines.md
+
+  - id: STD-PUB-003
+    name: Diagram Standards
+    description: >-
+      Minimalist, monochromatic technical illustration guidelines with
+      VS Code Dark+ accent colors and reduced-motion accessibility support.
+    status: active
+    source: standards/diagram-standards.md
+
+  - id: STD-PUB-004
+    name: Citation Standards
+    description: >-
+      IEEE-inspired numbered citation format with in-text markers,
+      hyperlinked references, and source verification requirements.
+    status: active
+    source: standards/citation-standards.md
+
+  - id: STD-PUB-005
+    name: Code and Configuration Formatting
+    description: >-
+      VS Code Dark+ code styling palette with multi-language support
+      and selectable-text requirements for generated documents.
+    status: active
+    source: standards/code-formatting.md
+
+  - id: STD-PUB-006
+    name: Publication Metadata
+    description: >-
+      Machine-readable YAML metadata schema with publication lifecycle
+      states and unique, stable publication identifiers.
+    status: active
+    source: standards/publication-metadata.md
+
+templates:
+  - id: TPL-WP-001
+    name: White Paper (Word)
+    description: >-
+      Original Word template with cover page, section headings, body text,
+      code blocks, figure captions, references, and footer with page numbers.
+    status: active
+    source: templates/white-paper.docx
+
+  - id: TPL-WP-002
+    name: White Paper (Markdown)
+    description: >-
+      Markdown white paper template following the 11-section publication
+      structure with placeholder content.
+    status: active
+    source: templates/white-paper.md
+
+  - id: TPL-WP-003
+    name: Publication Metadata
+    description: >-
+      Blank YAML publication metadata template conforming to STD-PUB-006.
+    status: active
+    source: templates/publication.yaml
+
+  - id: TPL-WP-004
+    name: Publication Review
+    description: >-
+      Review checklist and template for the publication review workflow.
+    status: active
+    source: templates/publication-review.md
+
+workflows:
+  - id: WF-PUB-001
+    name: Research and Drafting
+    description: >-
+      Research → Outline → Draft workflow with inputs, outputs,
+      responsibilities, and acceptance criteria.
+    status: active
+    source: workflows/research-and-drafting.md
+
+  - id: WF-PUB-002
+    name: Publication Review
+    description: >-
+      Technical Review → Citation Verification → Editorial Review →
+      Formatting workflow.
+    status: active
+    source: workflows/publication-review.md
+
+  - id: WF-PUB-003
+    name: Publication Release
+    description: >-
+      Human Approval → Publication → Release Tagging workflow.
+    status: active
+    source: workflows/publication-release.md
+
+branding:
+  - id: BRD-001
+    name: Brand Colors
+    description: >-
+      Machine-readable brand palette with hex values for Impact Yellow,
+      Charcoal, Body Text, and Paper White.
+    status: active
+    source: assets/branding/colors.yaml
+
+examples:
+  - id: EX-WP-001
+    name: Sample White Paper
+    description: >-
+      Sample publication demonstrating all standards in practice.
+    status: active
+    source: examples/sample-white-paper/manuscript.md
+    metadata: examples/sample-white-paper/publication.yaml
+
+publications: []
+
+# Publication lifecycle states (authoritative list)
+lifecycle_states:
+  - draft
+  - in-review
+  - approved
+  - published
+  - revised
+  - archived
+
+# Publication identifier format
+# Format: AMA-WP-YYYY-NNN
+#   YYYY = year of initial publication
+#   NNN = zero-padded sequence number within the year
+# Identifiers must be unique and remain stable across revisions.
+publication_id_format: "AMA-WP-YYYY-NNN"

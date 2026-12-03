@@ -1,0 +1,32 @@
+# Sample publication metadata.
+# This file demonstrates the metadata schema in use.
+# See standards/publication-metadata.md for the full schema.
+
+publication_id: AMA-WP-2026-001
+title: "A Vendor-Neutral Framework for AI-Assisted Research Publications"
+subtitle: "Establishing reusable standards for technical white papers at AM Analytica"
+publisher: AM Analytica Inc.
+authors:
+  - name: "Anupam Mahapatra"
+    affiliation: AM Analytica Inc.
+    linkedin: ""
+publication_date: null
+version: "0.1.0"
+status: draft
+category: technical-white-paper
+abstract: >-
+  This white paper introduces a centralized, version-controlled framework for
+  producing technical white papers, research publications, and thought
+  leadership articles at AM Analytica. The framework is vendor-neutral,
+  AI-agent-consumable, and independent of any particular LLM or document
+  generation tool. We describe the publication standards, editorial guidelines,
+  citation format, and lifecycle workflow that together ensure consistency,
+  integrity, and human governance across all research outputs.
+keywords:
+  - publication framework
+  - research standards
+  - vendor-neutral
+  - AI governance
+  - editorial guidelines
+website: https://amanalytica.com
+contact: info@amanalytica.com
