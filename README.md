@@ -9,12 +9,28 @@ A centralized, version-controlled framework for producing technical white papers
 - **Template-based** — reusable Markdown and Word templates, not a document-generation engine.
 - **Human-governed** — AI agents draft and verify; humans approve and publish.
 
+## Produce a White Paper
+
+To create a white paper using this framework, follow the **[White Paper Production Guide](WHITEPAPER-PRODUCTION-GUIDE.md)**. It is a vendor-neutral, end-to-end procedure that any AI agent (Hermes, ChatGPT, Claude, etc.) or human contributor can follow:
+
+1. **Clone and read** this repo (start with `AGENTS.md`, then `registry.yaml`)
+2. **Copy the templates** into a new `publications/` subdirectory
+3. **Research and write** the manuscript following the 11-section structure
+4. **Self-review** through the 4-stage review checklist (technical, citations, editorial, formatting)
+5. **Submit a PR** for human approval
+6. **Human merges and tags** the release
+
+The guide includes inline reference material — brand palette, typography, citation format, governance rules, and a verification checklist — so an agent can produce a compliant white paper without reading every standards file first.
+
+For AI agent onboarding specifically, see `AGENTS.md` (9-step workflow). For the full production procedure with all details, see `WHITEPAPER-PRODUCTION-GUIDE.md`.
+
 ## Repository Structure
 
 ```
 research-publications/
 ├── README.md                  # This file — onboarding and usage
 ├── AGENTS.md                  # AI agent onboarding instructions
+├── WHITEPAPER-PRODUCTION-GUIDE.md # Full end-to-end production procedure for any AI agent
 ├── CHANGELOG.md               # Framework version history
 ├── LICENSE                    # Proprietary copyright notice
 ├── registry.yaml              # Machine-readable index of all standards, templates, workflows
@@ -60,8 +76,9 @@ research-publications/
 ### For AI Agents
 
 1. **Read `AGENTS.md`** — It contains the complete 9-step onboarding workflow for AI agents.
-2. **Read `registry.yaml`** — Load applicable standards, templates, and workflows.
-3. **Follow the AI Engineering Playbook** — [AM-Analytica/ai-engineering-playbook](https://github.com/AM-Analytica/ai-engineering-playbook) v1.0.0.
+2. **Read `WHITEPAPER-PRODUCTION-GUIDE.md`** — The full end-to-end production procedure with inline reference material (brand palette, typography, citation format, governance rules, verification checklist).
+3. **Read `registry.yaml`** — Load applicable standards, templates, and workflows.
+4. **Follow the AI Engineering Playbook** — [AM-Analytica/ai-engineering-playbook](https://github.com/AM-Analytica/ai-engineering-playbook) v1.0.0.
 
 ## Publication Workflow
 
