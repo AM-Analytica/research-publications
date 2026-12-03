@@ -52,3 +52,11 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) 
 
 - The `ai-engineering-playbook` repository (referenced in AGENTS.md, README.md, registry.yaml) returns 404 — it is either private or does not exist yet. Action required: make the repo public or inline the governance policies.
 - The `v1.0.0` annotated Git tag was not created after the M1 merge. Action required: a human should create `git tag -a v1.0.0 3f5a79c -m "Milestone 1.0.0: Foundation and Publication Standards"` and push it.
+
+## [1.1.0] — 2026-12-03
+
+### Added — White Paper Production Guide
+
+- Created `WHITEPAPER-PRODUCTION-GUIDE.md` — vendor-neutral, end-to-end procedure for producing a white paper using this framework. Designed for any AI agent (Hermes, ChatGPT, Claude, etc.) or human contributor. Includes inline reference material (brand palette, typography, citation format, governance rules, pitfalls, verification checklist) so an agent can produce a compliant white paper without reading every standards file first.
+- Updated `README.md` with a "Produce a White Paper" section linking to the guide, and added the guide to the AI agent onboarding steps.
+- Updated `registry.yaml` with a `guides` section indexing the new guide (GDE-PUB-001).

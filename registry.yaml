@@ -9,6 +9,15 @@ updated: "2026-12-03"
 playbook_ref: "https://github.com/AM-Analytica/ai-engineering-playbook"
 playbook_version: "1.0.0"
 
+guides:
+  - id: GDE-PUB-001
+    name: White Paper Production Guide
+    description: >-
+      Vendor-neutral, end-to-end procedure for producing a white paper using
+      this framework. Designed for any AI agent or human contributor.
+    status: active
+    source: WHITEPAPER-PRODUCTION-GUIDE.md
+
 standards:
   - id: STD-PUB-001
     name: Publication Style
