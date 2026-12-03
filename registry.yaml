@@ -30,7 +30,8 @@ standards:
     name: Diagram Standards
     description: >-
       Minimalist, monochromatic technical illustration guidelines with
-      VS Code Dark+ accent colors and reduced-motion accessibility support.
+      Impact Yellow accents, dashed-border capability representation, and
+      reduced-motion accessibility support.
     status: active
     source: standards/diagram-standards.md
 
