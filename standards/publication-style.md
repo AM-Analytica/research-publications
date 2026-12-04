@@ -15,7 +15,7 @@ Machine-readable palette: `assets/branding/colors.yaml`.
 
 ## Page Layout
 
-Extracted from the supplied Word template (`templates/white-paper.docx`):
+Extracted from the supplied Word template (`templates/white-paper-v1.docx`):
 
 | Property | Value |
 |---|---|

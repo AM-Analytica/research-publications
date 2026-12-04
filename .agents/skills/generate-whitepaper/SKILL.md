@@ -171,7 +171,10 @@ IEEE-inspired numbered citations:
    - `templates/publication.yaml` → `publication.yaml`
    - `templates/white-paper.md` → `manuscript.md`
    - `templates/white-paper-v1.docx` → `white-paper.docx`
-   - `templates/white-paper-v1.pdf` → `white-paper.pdf`
+   - Do NOT copy `white-paper-v1.pdf` as the output PDF. The PDF is
+     rendered in Phase 3 from the completed manuscript, not copied
+     from the template. Use `templates/white-paper-v1.pdf` as a
+     visual reference for the design, not as the output file.
 4. **Fill in metadata** in `publication.yaml`: rough title, subtitle, authors
    (Anupam Mahapatra, Mona Lisa Senapati), `status: draft`, `version: 0.1.0`,
    abstract, keywords. These are refined after all sections are written.
@@ -253,8 +256,8 @@ After all sections are drafted, approved, and committed:
    The output `white-paper.docx` **MUST follow ALL design guidelines** in
    `standards/publication-style.md` — not just text and section structure but
    the full visual specification:
-   - **Page:** US Letter, margins 1.0" top / 1.0" bottom / 0.85" left /
-     0.80" right.
+   - **Page:** US Letter, margins Left 1.0" / Right 1.0" / Top 0.85" /
+     Bottom 0.80".
    - **Typography:** Arial 23 pt (headings), 12 pt (subheadings), 10.5 pt
      (body), 9 pt (captions/references), 8 pt (footer); Courier New 8.5 pt
      for code blocks.
@@ -320,7 +323,7 @@ Both `white-paper.docx` and `white-paper.pdf` must conform to
 `standards/publication-style.md` in full:
 
 - **Page size:** US Letter (8.5" × 11").
-- **Margins:** 1.0" top, 1.0" bottom, 0.85" left, 0.80" right.
+- **Margins:** Left 1.0", Right 1.0", Top 0.85", Bottom 0.80".
 - **Headings:** Arial 23 pt bold, `#161616`.
 - **Subheadings:** Arial 12 pt bold, `#000000`.
 - **Body text:** Arial 10.5 pt regular, `#303030`.

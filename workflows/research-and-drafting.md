@@ -48,7 +48,16 @@ This workflow produces a structured manuscript draft ready for technical review.
 - Each planned figure, listing, and table has a description.
 - The outline is reviewed and approved before drafting begins.
 
-## Stage 1C — Draft
+## Stage 1C — Draft (Section-by-Section Iterative)
+
+> **Note:** The `generate-whitepaper` Agent Skill
+> (`.agents/skills/generate-whitepaper/SKILL.md`) is authoritative for
+> the section-by-section drafting procedure, including the writing
+> order (02 → 03 → 04 → 05 → 06 → 07 → 09 → 01 → 08 → About), the
+> per-section propose-review-ripple-commit cycle, and the human
+> review gate between sections. This workflow file describes the
+> overall research-to-draft pipeline; the skill provides the detailed
+> step-by-step execution.
 
 **Input:** Approved outline, research notes, bibliography.
 
@@ -62,6 +71,15 @@ This workflow produces a structured manuscript draft ready for technical review.
 - Apply code formatting per `standards/code-formatting.md`.
 - Include a Limitations section per `standards/editorial-guidelines.md` §7.
 - Set `publication.yaml` status to `draft`.
+
+**Section writing order:** 02 → 03 → 04 → 05 → 06 → 07 → 09 → 01 → 08 → About.
+Executive summary (01) and conclusion (08) are written last because they
+depend on all body sections.
+
+**Per-section cycle:** For each section, (A) propose a draft, (B) present to
+human for review, (C) ripple-check whether prior sections need updates,
+(D) commit the approved section. Do not proceed to the next section without
+human approval of the current one.
 
 **Acceptance Criteria:**
 - All planned sections are present with substantive content.

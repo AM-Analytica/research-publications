@@ -136,3 +136,30 @@ Refactored the repository for native AI agent consumption using two open standar
 - All skills are under 500 lines.
 - All referenced file paths resolve correctly.
 - Progressive disclosure: SKILL.md files reference standards/templates/workflows rather than inlining them.
+
+## [2.0.1] — 2026-12-04
+
+### Fixed — Agent Consumability Feedback
+
+- Fixed incorrect margins in `generate-whitepaper/SKILL.md` — values were
+  swapped (top/bottom vs left/right). Corrected to Left 1.0, Right 1.0,
+  Top 0.85, Bottom 0.80 to match `standards/publication-style.md`.
+- Fixed `build-publication/SKILL.md` — added platform fallback note for
+  PDF rendering when LibreOffice is not available (reportlab, weasyprint,
+  pandoc, manual export).
+- Fixed `generate-whitepaper/SKILL.md` Phase 1 Step 3 — removed
+  `white-paper-v1.pdf` copy as output PDF. The PDF is rendered in Phase 3
+  from the completed manuscript, not copied from the template.
+- Fixed broken `WHITEPAPER-PRODUCTION-GUIDE.md` link in `README.md` —
+  replaced with link to `.agents/skills/generate-whitepaper/SKILL.md`
+  (the guide was deleted in v2.0.0 and its content moved to the skill).
+- Removed `AGENT-PROMPT.md` references from `README.md` and `AGENTS.md`
+  repository structure trees — the file does not exist.
+- Updated `workflows/research-and-drafting.md` to describe the
+  section-by-section iterative approach and defer to the
+  `generate-whitepaper` skill for the detailed procedure.
+- Updated `standards/publication-style.md` to reference
+  `templates/white-paper-v1.docx` (the versioned template) instead of
+  `templates/white-paper.docx` (the preserved original).
+- Updated `README.md` scope section — replaced outdated "Scope (Milestone 1)"
+  with a milestones section reflecting Milestones 1 and 2 as complete.

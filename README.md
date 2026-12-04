@@ -11,7 +11,7 @@ A centralized, version-controlled framework for producing technical white papers
 
 ## Produce a White Paper
 
-To create a white paper using this framework, follow the **[White Paper Production Guide](WHITEPAPER-PRODUCTION-GUIDE.md)**. It is a vendor-neutral, end-to-end procedure that any AI agent (Hermes, ChatGPT, Claude, etc.) or human contributor can follow:
+To create a white paper using this framework, follow the **[generate-whitepaper Agent Skill](.agents/skills/generate-whitepaper/SKILL.md)**. It is a vendor-neutral, end-to-end procedure that any AI agent (Hermes, ChatGPT, Claude, etc.) or human contributor can follow:
 
 1. **Clone and read** this repo (start with `AGENTS.md`, then `registry.yaml`)
 2. **Copy the templates** into a new `publications/` subdirectory
@@ -110,7 +110,6 @@ Report all validation results and provide the final publication artifacts.
 research-publications/
 ├── README.md                               # This file — human-facing documentation
 ├── AGENTS.md                               # Agent entry point and governance
-├── AGENT-PROMPT.md                         # Copy-paste prompt for external agents
 ├── .agents/skills/                         # Agent Skills (specification-compliant)
 │   ├── generate-whitepaper/SKILL.md       # End-to-end white paper generation
 │   ├── validate-citations/SKILL.md        # Citation verification
@@ -215,9 +214,19 @@ This framework follows the [AM Analytica AI Engineering Playbook](https://github
 - Annotated milestone tags on merged commits (POL-GIT-006).
 - Agent identity separation: `Anton (AM-Analytica Agent)` / `362946516+anton-amanalytica@users.noreply.github.com` (POL-SEC-003).
 
-## Scope (Milestone 1)
+## Milestones
 
-Milestone 1 establishes the framework foundation. It does **not** include:
+### Milestone 1 — Foundation (complete)
+
+Established the framework foundation: repository structure, standards, templates, workflows, and a sample publication.
+
+### Milestone 2 — Agentic Repository Enablement (complete)
+
+Refactored the repository for native AI agent consumption using the [AGENTS.md](https://agents.md/) open format and [Agent Skills](https://agentskills.io/) specification. Created 4 Agent Skills and updated `AGENTS.md` for skill discovery.
+
+### Scope exclusions (ongoing)
+
+The framework does not include:
 
 - A document-generation engine.
 - A web application or dashboard.

@@ -77,13 +77,34 @@ into the styled placeholders:
 
 ### 3. Render the PDF
 
-Export `publication/white-paper.docx` to `publication/white-paper.pdf`:
+Export `publication/white-paper.docx` to `publication/white-paper.pdf`.
+
+The preferred method is LibreOffice headless conversion:
 
 ```bash
 libreoffice --headless --convert-to pdf \
   --outdir publication \
   publication/white-paper.docx
 ```
+
+> **Platform note:** LibreOffice may not be available on all systems
+> (notably Windows without a separate install). If `libreoffice` or
+> `soffice` is not on the `PATH`, use one of these fallbacks:
+>
+> - **Python + reportlab:** Render the manuscript content to PDF
+>   directly using `reportlab` (pure Python, no native deps). See the
+>   `gen_pdf.py` script used in the AMA-WP-2026-002 PR for a working
+>   example.
+> - **Python + weasyprint:** Render Markdown→HTML→PDF using
+>   `weasyprint` (requires GTK/Pango native libs — may not work on
+>   Windows).
+> - **pandoc:** If pandoc is installed, `pandoc manuscript.md -o
+>   white-paper.pdf` (requires a LaTeX engine for PDF output).
+> - **Manual export:** Open the `.docx` in Word or LibreOffice and
+>   export to PDF interactively.
+>
+> The rendered PDF must match the Word design regardless of method
+> used.
 
 - Open `templates/white-paper-v1.pdf` as the visual reference.
 - The rendered PDF must match the Word design: same page layout, fonts,

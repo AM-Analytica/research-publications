@@ -11,7 +11,6 @@ A centralized, version-controlled framework for producing technical white papers
 ```
 research-publications/
 ├── AGENTS.md                              # This file — agent entry point and governance
-├── AGENT-PROMPT.md                        # Copy-paste prompt for external agents
 ├── .agents/skills/                         # Agent Skills (specification-compliant)
 │   ├── generate-whitepaper/SKILL.md       # End-to-end white paper generation
 │   ├── validate-citations/SKILL.md        # Citation verification
