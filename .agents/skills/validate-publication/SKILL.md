@@ -18,8 +18,8 @@ Run the 4-stage review process on a draft manuscript and produce a completed rev
 
 | Input | Path / Source | Requirement |
 |-------|---------------|-------------|
-| Draft manuscript | `manuscript.md` (working path) | Must exist; referenced from `publication.yaml` |
-| Publication manifest | `publication.yaml` | Must contain a record with `status: in-review` for this manuscript |
+| Draft manuscript | `publications/<publication-id>/manuscript.md` | Must exist; referenced from `publication.yaml` |
+| Publication manifest | `publications/<publication-id>/publication.yaml` | Must contain a record with `status: in-review` for this manuscript |
 | Review checklist template | `templates/publication-review.md` | Loaded before starting Stage 1 |
 
 **Precondition check:** Before any stage, confirm the manifest entry's `status` is `in-review`.
