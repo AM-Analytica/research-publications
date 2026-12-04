@@ -33,8 +33,10 @@ research-publications/
 │   ├── code-formatting.md             # VS Code Dark+ theme, selectable text (no screenshots)
 │   └── publication-metadata.md        # publication.yaml schema, 6 lifecycle states
 ├── templates/                         # Copy these to start a new publication
+│   ├── white-paper.docx               # Original Word template (preserved, source of truth)
+│   ├── white-paper-v1.docx            # Versioned Word template — USE THIS for new publications
+│   ├── white-paper-v1.pdf             # Versioned PDF template — matches Word design, use as reference
 │   ├── white-paper.md                 # 11-section Markdown manuscript template
-│   ├── white-paper.docx               # Word template (original, preserved)
 │   ├── publication.yaml               # Blank metadata template
 │   └── publication-review.md          # 4-stage review checklist
 ├── workflows/                         # Publication lifecycle (read before reviewing)
@@ -61,7 +63,8 @@ research-publications/
 | Create pub dir | `mkdir publications/AMA-WP-2026-001` |
 | Copy metadata template | `cp templates/publication.yaml publications/AMA-WP-2026-001/publication.yaml` |
 | Copy manuscript template | `cp templates/white-paper.md publications/AMA-WP-2026-001/manuscript.md` |
-| Copy Word template | `cp templates/white-paper.docx publications/AMA-WP-2026-001/white-paper.docx` |
+| Copy Word template (v1) | `cp templates/white-paper-v1.docx publications/AMA-WP-2026-001/white-paper.docx` |
+| Copy PDF template (v1) | `cp templates/white-paper-v1.pdf publications/AMA-WP-2026-001/white-paper.pdf` |
 | Submit PR | `gh pr create --repo AM-Analytica/research-publications --base main --head <branch> --title "feat(WP-NNN): title"` |
 
 ## Required Outputs Per Publication
@@ -69,24 +72,24 @@ research-publications/
 Every published white paper MUST produce three output files in its publication subdirectory:
 
 1. **`manuscript.md`** — Markdown source. The canonical, editable source of record.
-2. **`white-paper.docx`** — Word document. Generated from the Markdown source, formatted using `templates/white-paper.docx` as the base template. Must follow all design guidelines in `standards/publication-style.md` (page layout, margins, typography, header, footer, cover page) and `standards/code-formatting.md` (VS Code Dark+ code blocks with selectable text).
-3. **`white-paper.pdf`** — PDF document. Rendered from the Word document (preferred) or directly from Markdown. Must match the Word document's design — same page layout, margins, typography, and visual identity.
+2. **`white-paper.docx`** — Word document. Copied from `templates/white-paper-v1.docx` and populated with the manuscript content. MUST follow ALL design guidelines in `standards/publication-style.md` — not just the text and section structure, but the full visual design: page layout (US Letter, margins 1.0"/1.0"/0.85"/0.80"), typography (Arial 23pt bold for headings, 12pt bold for subheadings, 10.5pt for body, 9pt for captions/references, 8pt for footer; Courier New 8.5pt for code), colors (Charcoal `#161616`, Body Text `#303030`, Caption Grey `#595959`), blank header, footer with `AM ANALYTICA / TECHNICAL WHITE PAPER` and page number, cover page layout, and code block styling (VS Code Dark+ theme, selectable text — never images).
+3. **`white-paper.pdf`** — PDF document. Rendered from the Word document (preferred) or generated to match the same design spec. MUST follow ALL design guidelines in `standards/publication-style.md` — same page layout, margins, typography, colors, header, footer, cover page, and code block styling as the Word output. Use `templates/white-paper-v1.pdf` as the reference for what the PDF should look like.
 
-### Word Document Design Requirements
+### Design Guidelines (Must Follow — Not Optional)
 
-The Word output MUST follow the design template in `templates/white-paper.docx`:
+The Word and PDF outputs are not just text documents — they must visually match the design template. The following design elements are mandatory:
 
 - **Page size:** US Letter (8.5" × 11.0"), portrait
 - **Margins:** Left 1.0", Right 1.0", Top 0.85", Bottom 0.80"
-- **Typography:** Arial throughout (23 pt bold for titles/headings, 12 pt bold for subheadings, 10.5 pt regular for body, 9 pt for captions/references/metadata, 8 pt for footer); Courier New 8.5 pt for code blocks
-- **Colors:** Charcoal `#161616` for titles/headings, Body Text `#303030` for body, `#595959` for captions/footer
-- **Header:** Intentionally blank
-- **Footer:** `AM ANALYTICA / TECHNICAL WHITE PAPER` left-aligned, page number right-aligned
-- **Cover page:** Metadata line, title, subtitle, authors, company line, contact line, thesis, status line
-- **Code blocks:** VS Code Dark+ theme (dark background `#1E1E1E`, light foreground `#D4D4D4`), syntax-highlighted, selectable text (never images)
-- **Diagrams:** SVG or vector format, Impact Yellow accents, dashed borders for planned components (per `standards/diagram-standards.md`)
+- **Typography:** Arial throughout — 23pt Bold Charcoal `#161616` for titles and section headings, 12pt Bold `#000000` for subheadings, 10.5pt Regular `#303030` for body text, 9pt Regular `#595959` for figure captions, 9pt Regular `#303030` for references, 8pt Regular `#595959` for footer; Courier New 8.5pt for code blocks
+- **Colors:** Charcoal `#161616` (titles, headings), Body Text `#303030` (body, references), Caption Grey `#595959` (captions, footer), Subheading Black `#000000` (subheadings), Paper White `#FFFFFF` (background)
+- **Header:** Intentionally blank (no running header on any page)
+- **Footer:** `AM ANALYTICA / TECHNICAL WHITE PAPER` left-aligned, page number right-aligned at tab stop 9360 twips (6.5")
+- **Cover page:** Metadata line (`TECHNICAL WHITE PAPER / [MONTH YEAR]`), title, subtitle, authors (`[Author] & [Co-author]`), company line (`AM Analytica Inc. | amanalytica.com`), contact line (`info@amanalytica.com`), thesis, status line
+- **Code blocks:** VS Code Dark+ theme — background `#1E1E1E`, foreground `#D4D4D4`, syntax-highlighted (keywords `#569CD6`, strings `#CE9178`, comments `#6A9955`, variables `#9CDCFE`, functions `#DCDCAA`, numbers `#B5CEA8`). Must be selectable text, never images.
+- **Diagrams:** SVG or vector format, Impact Yellow `#F2D64B` accents (max 20% of diagram), Charcoal `#161616` borders, dashed borders for planned components (per `standards/diagram-standards.md`)
 
-See `standards/publication-style.md` for the complete specification.
+See `standards/publication-style.md` for the complete specification and `templates/white-paper-v1.docx` / `templates/white-paper-v1.pdf` as the reference templates.
 
 ## Procedure
 
@@ -94,7 +97,7 @@ See `standards/publication-style.md` for the complete specification.
 
 1. **Clone and read** the repo. Start with `AGENTS.md` (9-step onboarding), then `registry.yaml`, then the relevant standards files.
 2. **Create a feature branch** from `main`: `git checkout -b feat/AMA-WP-2026-NNN-short-topic`. No direct `main` commits (POL-GIT-001).
-3. **Create the publication directory**: `mkdir publications/AMA-WP-YYYY-NNN`. Copy `templates/publication.yaml`, `templates/white-paper.md`, and `templates/white-paper.docx` into it.
+3. **Create the publication directory**: `mkdir publications/AMA-WP-YYYY-NNN`. Copy `templates/publication.yaml`, `templates/white-paper.md`, `templates/white-paper-v1.docx` (as `white-paper.docx`), and `templates/white-paper-v1.pdf` (as `white-paper.pdf`) into it.
 4. **Fill in metadata** in `publication.yaml`: set `publication_id` (format `AMA-WP-YYYY-NNN`), `title`, `subtitle`, `authors` (with LinkedIn URLs), `status: draft`, `version: 0.1.0`, `abstract`, `keywords`.
 5. **Research** the topic using web search and extraction tools. Document every source. Never fabricate citations, benchmarks, or results.
 6. **Write the manuscript** using the 11-section structure from the template:
@@ -104,8 +107,8 @@ See `standards/publication-style.md` for the complete specification.
    - Include a Limitations section disclosing assumptions and constraints.
    - Define abbreviations at first use.
 7. **Apply visual standards**: plan diagrams per `standards/diagram-standards.md` (SVG preferred, Impact Yellow accents, dashed borders for planned components). Code blocks per `standards/code-formatting.md` (VS Code Dark+ colors, selectable text).
-8. **Generate Word document**: Populate `white-paper.docx` from the completed manuscript, applying all design guidelines from `standards/publication-style.md` — page layout, margins, typography, header, footer, cover page, and code block styling (VS Code Dark+ with selectable text). The Word document is the primary distributable output.
-9. **Generate PDF document**: Render `white-paper.pdf` from the Word document (preferred) or directly from the Markdown. The PDF MUST match the Word document's design — same page layout, margins, typography, and visual identity.
+8. **Generate Word document**: Populate `white-paper.docx` from the completed manuscript. MUST follow ALL design guidelines in `standards/publication-style.md` — page layout (US Letter, margins), typography (Arial fonts at specified sizes/weights/colors), header (blank), footer (`AM ANALYTICA / TECHNICAL WHITE PAPER` + page number), cover page (metadata line through status line), and code blocks (VS Code Dark+ theme, selectable text — never images). Use `templates/white-paper-v1.docx` as the base template.
+9. **Generate PDF document**: Render `white-paper.pdf` from the Word document (preferred) or generate to match the same design spec. MUST follow ALL design guidelines in `standards/publication-style.md` — same page layout, margins, typography, colors, header, footer, cover page, and code block styling as the Word output. Use `templates/white-paper-v1.pdf` as the reference for the expected PDF output.
 
 **Completion criteria:** All 11 sections present with substantive content. Every citation has a reference entry. Capability labels applied. Limitations section exists. Word and PDF outputs generated and visually consistent with the template design.
 

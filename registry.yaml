@@ -70,10 +70,29 @@ standards:
 
 templates:
   - id: TPL-WP-001
-    name: White Paper (Word)
+    name: White Paper (Word, v1)
     description: >-
-      Original Word template with cover page, section headings, body text,
+      Versioned Word template with cover page, section headings, body text,
       code blocks, figure captions, references, and footer with page numbers.
+      Follows all design guidelines in STD-PUB-001 (page layout, margins,
+      typography, colors, header, footer, cover page).
+    status: active
+    source: templates/white-paper-v1.docx
+
+  - id: TPL-WP-001-PDF
+    name: White Paper (PDF, v1)
+    description: >-
+      Versioned PDF template rendered from the Word template, matching all
+      design guidelines in STD-PUB-001 (page layout, margins, typography,
+      colors, header, footer, cover page, code block styling).
+    status: active
+    source: templates/white-paper-v1.pdf
+
+  - id: TPL-WP-001-SRC
+    name: White Paper (Word, original)
+    description: >-
+      Original unversioned Word template, preserved as the source of truth.
+      Copy to a versioned filename when producing new publications.
     status: active
     source: templates/white-paper.docx
 
