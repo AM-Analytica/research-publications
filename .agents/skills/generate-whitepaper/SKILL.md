@@ -249,8 +249,8 @@ After all sections are drafted, approved, and committed:
    The output `white-paper.docx` **MUST follow ALL design guidelines** in
    `standards/publication-style.md` — not just text and section structure but
    the full visual specification:
-   - **Page:** US Letter, margins 1.0" top / 1.0" bottom / 0.85" left /
-     0.80" right.
+   - **Page:** US Letter, margins Left 1.0" / Right 1.0" / Top 0.85" /
+     Bottom 0.80".
    - **Typography:** Arial 23 pt (headings), 12 pt (subheadings), 10.5 pt
      (body), 9 pt (captions/references), 8 pt (footer); Courier New 8.5 pt
      for code blocks.
@@ -276,14 +276,18 @@ After all sections are drafted, approved, and committed:
 10. **Update registry** — add the publication entry to `registry.yaml` under
     `publications:`.
 
-11. **Commit** the finalized manuscript and outputs (POL-GIT-002):
+11. **Update publication index** — add a row to `publications/README.md` with
+    the white paper title, publication ID, status, and a link to the
+    subdirectory.
+
+12. **Commit** the finalized manuscript and outputs (POL-GIT-002):
     ```
     feat(WP-NNN): finalize manuscript and outputs
 
     Milestone: M<N>
     ```
 
-12. **Push and create a PR**:
+13. **Push and create a PR**:
     ```
     gh pr create --repo AM-Analytica/research-publications \
       --base main --head <branch> \
@@ -292,7 +296,7 @@ After all sections are drafted, approved, and committed:
     The PR body should summarize the publication, list review results, and note
     any limitations.
 
-13. **Stop.** Do not merge. Do not set `status: approved` or `published`.
+14. **Stop.** Do not merge. Do not set `status: approved` or `published`.
     Only a human may approve and merge (POL-GIT-004, POL-GIT-005).
 
 ---
@@ -316,7 +320,7 @@ Both `white-paper.docx` and `white-paper.pdf` must conform to
 `standards/publication-style.md` in full:
 
 - **Page size:** US Letter (8.5" × 11").
-- **Margins:** 1.0" top, 1.0" bottom, 0.85" left, 0.80" right.
+- **Margins:** 1.0" left, 1.0" right, 0.85" top, 0.80" bottom.
 - **Headings:** Arial 23 pt bold, `#161616`.
 - **Subheadings:** Arial 12 pt bold, `#000000`.
 - **Body text:** Arial 10.5 pt regular, `#303030`.
@@ -351,6 +355,7 @@ Before submitting the PR, verify **every** item:
 - [ ] Abbreviations defined at first use.
 - [ ] `publication.yaml` complete, valid, and `status: in-review`.
 - [ ] Publication added to `registry.yaml` under `publications:`.
+- [ ] Publication added to `publications/README.md` index table with title, ID, status, and subdirectory link.
 - [ ] Word document follows ALL design guidelines in
       `standards/publication-style.md`.
 - [ ] PDF follows the same design guidelines as the Word document.

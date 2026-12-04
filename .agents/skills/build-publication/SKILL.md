@@ -7,6 +7,7 @@ description: >-
   to the AM Analytica white-paper design standard. Requires a finished
   manuscript.md with all sections written and approved.
 license: Proprietary
+compatibility: Requires a Word-compatible document editor and a PDF converter (LibreOffice, Word, or fpdf2). Git access recommended.
 ---
 
 # Build Publication
@@ -50,17 +51,18 @@ The manuscript **must** contain, at minimum:
 ### 1. Copy the versioned Word template
 
 ```bash
-cp templates/white-paper-v1.docx publication/white-paper.docx
+cp templates/white-paper-v1.docx publications/AMA-WP-YYYY-NNN/white-paper.docx
 ```
 
 - Never modify the template in `templates/`.
-- Always copy into the `publication/` subdirectory before populating.
+- Always copy into the `publications/<publication-id>/` subdirectory before
+  populating.
 - The template carries all style definitions: page size, margins, fonts,
   colors, headers, footers, cover-page layout, and code-block styling.
 
 ### 2. Populate the document from the manuscript
 
-Open `publication/white-paper.docx` and write content from `manuscript.md`
+Open `publications/<publication-id>/white-paper.docx` and write content from `manuscript.md`
 into the styled placeholders:
 
 1. **Cover page** — fill in metadata line, title, subtitle, authors, company,
@@ -77,17 +79,22 @@ into the styled placeholders:
 
 ### 3. Render the PDF
 
-Export `publication/white-paper.docx` to `publication/white-paper.pdf`:
+Export `publications/<publication-id>/white-paper.docx` to
+`publications/<publication-id>/white-paper.pdf` using an available PDF
+converter (LibreOffice, Word COM automation, fpdf2, or equivalent):
 
 ```bash
+# Example using LibreOffice (if available):
 libreoffice --headless --convert-to pdf \
-  --outdir publication \
-  publication/white-paper.docx
+  --outdir publications/<publication-id> \
+  publications/<publication-id>/white-paper.docx
 ```
 
-- Open `templates/white-paper-v1.pdf` as the visual reference.
+- Use `templates/white-paper-v1.pdf` as the visual reference.
 - The rendered PDF must match the Word design: same page layout, fonts,
   colors, header, footer, and cover page.
+- The specific converter does not matter — the output must match the design
+  spec, not the tool that produced it.
 
 ## Design Standard Summary
 
@@ -153,15 +160,15 @@ All values are sourced from the manuscript front matter.
 
 | File                         | Location      | Description                              |
 |------------------------------|---------------|------------------------------------------|
-| `white-paper.docx`           | `publication/` | Populated Word document from template.|
-| `white-paper.pdf`            | `publication/` | Rendered PDF matching the Word design. |
+| `white-paper.docx`           | `publications/<id>/` | Populated Word document from template.|
+| `white-paper.pdf`            | `publications/<id>/` | Rendered PDF matching the Word design. |
 
-Both files are written to the `publication/` subdirectory relative to the
-project root.
+Both files are written to the `publications/<publication-id>/` subdirectory
+relative to the project root.
 
 ## Acceptance Criteria
 
-1. **Both files exist** in `publication/`:
+1. **Both files exist** in `publications/<id>/`:
    - `white-paper.docx`
    - `white-paper.pdf`
 2. **Word follows the design template** — page size, margins, typography,
@@ -180,8 +187,8 @@ project root.
 - **Missing template or standard** — if `templates/white-paper-v1.docx`,
   `templates/white-paper-v1.pdf`, or `standards/publication-style.md` is
   absent, stop and list every missing file.
-- **Template copy failure** — if the copy from `templates/` to `publication/`
-  fails, report the OS error and halt. Never write into `templates/`.
+- **Template copy failure** — if the copy from `templates/` to
+  `publications/<id>/` fails, report the OS error and halt. Never write into `templates/`.
 - **PDF render failure** — if `libreoffice` (or the configured converter)
   fails, capture its stderr, report it, and leave the `.docx` in place so the
   build can be retried.

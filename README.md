@@ -11,20 +11,14 @@ A centralized, version-controlled framework for producing technical white papers
 
 ## Produce a White Paper
 
-To create a white paper using this framework, follow the **[White Paper Production Guide](WHITEPAPER-PRODUCTION-GUIDE.md)**. It is a vendor-neutral, end-to-end procedure that any AI agent (Hermes, ChatGPT, Claude, etc.) or human contributor can follow:
+To create a white paper using this framework, follow **`AGENTS.md`** (for governance and skill discovery) and the **`generate-whitepaper` skill** (`.agents/skills/generate-whitepaper/SKILL.md`) for the full end-to-end procedure. The skill drives a 4-phase iterative workflow:
 
-1. **Clone and read** this repo (start with `AGENTS.md`, then `registry.yaml`)
-2. **Copy the templates** into a new `publications/` subdirectory
-3. **Draft one section at a time** — starting with section 02 (Background), working through 03–07, then 01 (Executive summary) and 08 (Conclusion) last
-4. **Review each section** with the human before moving on — the agent proposes, the human approves/revises, and the agent checks whether prior sections need updates (ripple check)
-5. **Generate Word and PDF outputs** from the completed manuscript, following the design template
-6. **Self-review** through the 4-stage review checklist (technical, citations, editorial, formatting)
-7. **Submit a PR** for human approval
-8. **Human merges and tags** the release
+1. **Setup** — clone, branch, copy templates, fill rough metadata
+2. **Section-by-section drafting** — write one section at a time (02 → 03 → 04 → 05 → 06 → 07 → 09 → 01 → 08 → About), with human review and ripple check after each section
+3. **Generate outputs** — run 4-stage self-review, then generate Word (.docx) and PDF (.pdf) following the design template
+4. **Submit** — open a PR for human approval. Agent does not merge.
 
-The guide includes inline reference material — brand palette, typography, citation format, governance rules, and a verification checklist — so an agent can produce a compliant white paper without reading every standards file first.
-
-For AI agent onboarding specifically, see `AGENTS.md` for governance and skill discovery, and `.agents/skills/generate-whitepaper/SKILL.md` for the full end-to-end production procedure.
+See the **Using This Repository with AI Agents** section below for the customizable prompt template.
 
 ## Using This Repository with AI Agents
 
@@ -110,7 +104,6 @@ Report all validation results and provide the final publication artifacts.
 research-publications/
 ├── README.md                               # This file — human-facing documentation
 ├── AGENTS.md                               # Agent entry point and governance
-├── AGENT-PROMPT.md                         # Copy-paste prompt for external agents
 ├── .agents/skills/                         # Agent Skills (specification-compliant)
 │   ├── generate-whitepaper/SKILL.md       # End-to-end white paper generation
 │   ├── validate-citations/SKILL.md        # Citation verification
@@ -118,7 +111,7 @@ research-publications/
 │   └── validate-publication/SKILL.md      # 4-stage review process
 ├── CHANGELOG.md                            # Framework version history
 ├── LICENSE                                 # Proprietary copyright notice
-├── registry.yaml                          # Machine-readable index of all standards, templates, workflows
+├── registry.yaml                           # Machine-readable index of all standards, templates, and skills
 ├── .gitignore
 ├── standards/                 # Publication standards (6 files)
 │   ├── publication-style.md
@@ -159,7 +152,7 @@ research-publications/
 2. **Use the templates** — Copy `templates/white-paper.md` (Markdown), `templates/white-paper-v1.docx` (Word), or `templates/white-paper-v1.pdf` (PDF) as your starting point. The Word and PDF templates follow all design guidelines in `standards/publication-style.md`.
 3. **Create a publication metadata file** — Copy `templates/publication.yaml`, fill in the fields, and place it in your publication subdirectory under `publications/`.
 4. **Follow the Agent Skills** — the `.agents/skills/` directory contains the authoritative procedures for drafting, review, and building publications.
-5. **Check the registry** — `registry.yaml` lists all available standards, templates, and workflows with source paths.
+5. **Check the registry** — `registry.yaml` lists all available standards, templates, and skills with source paths.
 
 ### For AI Agents
 
@@ -170,12 +163,13 @@ research-publications/
 
 ## Publication Workflow
 
+The `generate-whitepaper` skill (`.agents/skills/generate-whitepaper/SKILL.md`) is the authoritative end-to-end procedure:
+
 ```
-Research → Outline → Draft → Technical Review → Citation Verification
-→ Editorial Review → Formatting → Human Approval → Publication → Release Tagging
+Phase 1: Setup → Phase 2: Section-by-section drafting (iterative) → Phase 3: Generate outputs + self-review → Phase 4: Submit PR
 ```
 
-See `.agents/skills/` for detailed inputs, outputs, responsibilities, and acceptance criteria for each stage. The `generate-whitepaper` skill is the authoritative end-to-end procedure.
+See `.agents/skills/` for detailed inputs, outputs, responsibilities, and acceptance criteria for each phase.
 
 ## Brand Palette
 
@@ -211,9 +205,13 @@ This framework follows the [AM Analytica AI Engineering Playbook](https://github
 - Annotated milestone tags on merged commits (POL-GIT-006).
 - Agent identity separation: `Anton (AM-Analytica Agent)` / `362946516+anton-amanalytica@users.noreply.github.com` (POL-SEC-003).
 
-## Scope (Milestone 1)
+## Scope
 
-Milestone 1 establishes the framework foundation. It does **not** include:
+**Milestone 1** established the framework foundation: repository structure, standards, templates, and a sample publication.
+
+**Milestone 2** enabled agentic consumption: AGENTS.md (agents.md format), Agent Skills (agentskills.io specification), and the section-by-section iterative workflow.
+
+The framework does **not** include:
 
 - A document-generation engine.
 - A web application or dashboard.
