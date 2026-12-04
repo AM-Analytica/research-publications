@@ -60,3 +60,15 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) 
 - Created `WHITEPAPER-PRODUCTION-GUIDE.md` — vendor-neutral, end-to-end procedure for producing a white paper using this framework. Designed for any AI agent (Hermes, ChatGPT, Claude, etc.) or human contributor. Includes inline reference material (brand palette, typography, citation format, governance rules, pitfalls, verification checklist) so an agent can produce a compliant white paper without reading every standards file first.
 - Updated `README.md` with a "Produce a White Paper" section linking to the guide, and added the guide to the AI agent onboarding steps.
 - Updated `registry.yaml` with a `guides` section indexing the new guide (GDE-PUB-001).
+
+## [1.2.0] — 2026-12-03
+
+### Added — Output Requirements and Publication Index
+
+- Added "Required Outputs Per Publication" section to `WHITEPAPER-PRODUCTION-GUIDE.md` — every published white paper MUST produce `manuscript.md` (Markdown source), `white-paper.docx` (Word output from template), and `white-paper.pdf` (PDF matching Word design).
+- Added Word document design requirements to the production guide — page layout, margins, typography, colors, header, footer, cover page, and code block styling per `standards/publication-style.md`.
+- Added steps 8-9 to Phase 1 (generate Word and PDF), updated Phase 2 formatting review to verify Word/PDF design compliance, updated Phase 3 to include output files in commits.
+- Updated verification checklist with Word/PDF checks and publication index row.
+- Updated `publications/README.md` — transformed into a publication index with a table mapping white paper titles to subdirectory links, status, and version. Added expected output files (`.docx`, `.pdf`) to the directory convention.
+- Updated `README.md` repo structure tree to show expected per-publication output files (manuscript.md, white-paper.docx, white-paper.pdf).
+- Updated "Produce a White Paper" summary in README to include "Generate Word and PDF outputs" as step 4.

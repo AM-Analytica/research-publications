@@ -16,9 +16,10 @@ To create a white paper using this framework, follow the **[White Paper Producti
 1. **Clone and read** this repo (start with `AGENTS.md`, then `registry.yaml`)
 2. **Copy the templates** into a new `publications/` subdirectory
 3. **Research and write** the manuscript following the 11-section structure
-4. **Self-review** through the 4-stage review checklist (technical, citations, editorial, formatting)
-5. **Submit a PR** for human approval
-6. **Human merges and tags** the release
+4. **Generate Word and PDF outputs** from the manuscript, following the design template
+5. **Self-review** through the 4-stage review checklist (technical, citations, editorial, formatting)
+6. **Submit a PR** for human approval
+7. **Human merges and tags** the release
 
 The guide includes inline reference material — brand palette, typography, citation format, governance rules, and a verification checklist — so an agent can produce a compliant white paper without reading every standards file first.
 
@@ -60,7 +61,12 @@ research-publications/
 │       ├── publication.yaml
 │       └── manuscript.md
 └── publications/              # Published white papers (one subdirectory per publication)
-    └── README.md
+    ├── README.md              # Publication index — table of all white papers with links
+    └── AMA-WP-YYYY-NNN/      # One per publication, containing:
+        ├── publication.yaml  # Metadata
+        ├── manuscript.md      # Markdown source
+        ├── white-paper.docx  # Word output (from template, design-formatted)
+        └── white-paper.pdf   # PDF output (matches Word design)
 ```
 
 ## Onboarding
