@@ -2,18 +2,37 @@
 
 This directory contains published AM Analytica white papers and research publications.
 
-## Convention
+## Publication Index
+
+| ID | Title | Status | Version | Directory |
+|---|---|---|---|---|
+| _No publications yet_ | | | | |
+
+> When a new publication is added, append a row to this table with the publication ID, title, current status, version, and a link to the subdirectory. This index is the human-navigable table of contents — keep it current.
+
+### Example row format
+
+```
+| [AMA-WP-2026-001](./AMA-WP-2026-001/) | A Vendor-Neutral Framework for AI-Assisted Research Publications | Published | 1.0.0 | [→](./AMA-WP-2026-001/) |
+```
+
+## Directory Convention
 
 Each publication is stored in its own subdirectory:
 
 ```
 publications/
-├── AMA-WP-2026-001/          # Publication identifier as directory name
-│   ├── publication.yaml      # Metadata (per standards/publication-metadata.md)
-│   └── manuscript.md          # Full manuscript in Markdown
+├── README.md                     # This file — publication index
+├── AMA-WP-2026-001/              # One subdirectory per publication
+│   ├── publication.yaml         # Metadata (per standards/publication-metadata.md)
+│   ├── manuscript.md             # Markdown source
+│   ├── white-paper.docx          # Word output (formatted per design template)
+│   └── white-paper.pdf           # PDF output (matches Word design)
 ├── AMA-WP-2026-002/
 │   ├── publication.yaml
-│   └── manuscript.md
+│   ├── manuscript.md
+│   ├── white-paper.docx
+│   └── white-paper.pdf
 └── ...
 ```
 
@@ -23,10 +42,13 @@ publications/
 2. **Create a subdirectory** — name it after the publication identifier.
 3. **Copy the metadata template** — `cp templates/publication.yaml publications/<identifier>/publication.yaml`.
 4. **Copy the manuscript template** — `cp templates/white-paper.md publications/<identifier>/manuscript.md`.
-5. **Fill in the metadata** — set `publication_id`, `title`, `authors`, `status: draft`, and other fields.
-6. **Write the manuscript** — follow `standards/editorial-guidelines.md` and the 11-section structure.
-7. **Follow the workflows** — `workflows/research-and-drafting.md` → `workflows/publication-review.md` → `workflows/publication-release.md`.
-8. **Update the registry** — add the publication to `registry.yaml` under `publications:`.
+5. **Copy the Word template** — `cp templates/white-paper.docx publications/<identifier>/white-paper.docx`.
+6. **Fill in the metadata** — set `publication_id`, `title`, `authors`, `status: draft`, and other fields.
+7. **Write the manuscript** — follow `standards/editorial-guidelines.md` and the 11-section structure.
+8. **Generate Word and PDF outputs** — populate `white-paper.docx` from the manuscript following `standards/publication-style.md`; render `white-paper.pdf` from the Word document.
+9. **Follow the workflows** — `workflows/research-and-drafting.md` → `workflows/publication-review.md` → `workflows/publication-release.md`.
+10. **Update the registry** — add the publication to `registry.yaml` under `publications:`.
+11. **Update this index** — add a row to the Publication Index table above with the title, ID, status, and link.
 
 ## Lifecycle
 

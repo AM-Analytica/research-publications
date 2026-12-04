@@ -43,6 +43,12 @@ research-publications/
 │   └── publication-release.md         # Human Approval → Publish → Tag
 ├── examples/sample-white-paper/       # Sample demonstrating all standards in practice
 ├── publications/                      # Published white papers (one subdirectory per publication)
+│   ├── README.md                     # Publication index — table of all white papers
+│   └── AMA-WP-YYYY-NNN/              # One per publication, containing:
+│       ├── publication.yaml           # Metadata (per standards/publication-metadata.md)
+│       ├── manuscript.md             # Source manuscript in Markdown
+│       ├── white-paper.docx           # Word output (from template, formatted per design standards)
+│       └── white-paper.pdf            # PDF output (rendered from Word or Markdown, same design)
 └── assets/branding/colors.yaml         # Machine-readable brand palette
 ```
 
@@ -55,7 +61,32 @@ research-publications/
 | Create pub dir | `mkdir publications/AMA-WP-2026-001` |
 | Copy metadata template | `cp templates/publication.yaml publications/AMA-WP-2026-001/publication.yaml` |
 | Copy manuscript template | `cp templates/white-paper.md publications/AMA-WP-2026-001/manuscript.md` |
+| Copy Word template | `cp templates/white-paper.docx publications/AMA-WP-2026-001/white-paper.docx` |
 | Submit PR | `gh pr create --repo AM-Analytica/research-publications --base main --head <branch> --title "feat(WP-NNN): title"` |
+
+## Required Outputs Per Publication
+
+Every published white paper MUST produce three output files in its publication subdirectory:
+
+1. **`manuscript.md`** — Markdown source. The canonical, editable source of record.
+2. **`white-paper.docx`** — Word document. Generated from the Markdown source, formatted using `templates/white-paper.docx` as the base template. Must follow all design guidelines in `standards/publication-style.md` (page layout, margins, typography, header, footer, cover page) and `standards/code-formatting.md` (VS Code Dark+ code blocks with selectable text).
+3. **`white-paper.pdf`** — PDF document. Rendered from the Word document (preferred) or directly from Markdown. Must match the Word document's design — same page layout, margins, typography, and visual identity.
+
+### Word Document Design Requirements
+
+The Word output MUST follow the design template in `templates/white-paper.docx`:
+
+- **Page size:** US Letter (8.5" × 11.0"), portrait
+- **Margins:** Left 1.0", Right 1.0", Top 0.85", Bottom 0.80"
+- **Typography:** Arial throughout (23 pt bold for titles/headings, 12 pt bold for subheadings, 10.5 pt regular for body, 9 pt for captions/references/metadata, 8 pt for footer); Courier New 8.5 pt for code blocks
+- **Colors:** Charcoal `#161616` for titles/headings, Body Text `#303030` for body, `#595959` for captions/footer
+- **Header:** Intentionally blank
+- **Footer:** `AM ANALYTICA / TECHNICAL WHITE PAPER` left-aligned, page number right-aligned
+- **Cover page:** Metadata line, title, subtitle, authors, company line, contact line, thesis, status line
+- **Code blocks:** VS Code Dark+ theme (dark background `#1E1E1E`, light foreground `#D4D4D4`), syntax-highlighted, selectable text (never images)
+- **Diagrams:** SVG or vector format, Impact Yellow accents, dashed borders for planned components (per `standards/diagram-standards.md`)
+
+See `standards/publication-style.md` for the complete specification.
 
 ## Procedure
 
@@ -63,7 +94,7 @@ research-publications/
 
 1. **Clone and read** the repo. Start with `AGENTS.md` (9-step onboarding), then `registry.yaml`, then the relevant standards files.
 2. **Create a feature branch** from `main`: `git checkout -b feat/AMA-WP-2026-NNN-short-topic`. No direct `main` commits (POL-GIT-001).
-3. **Create the publication directory**: `mkdir publications/AMA-WP-YYYY-NNN`. Copy `templates/publication.yaml` and `templates/white-paper.md` into it.
+3. **Create the publication directory**: `mkdir publications/AMA-WP-YYYY-NNN`. Copy `templates/publication.yaml`, `templates/white-paper.md`, and `templates/white-paper.docx` into it.
 4. **Fill in metadata** in `publication.yaml`: set `publication_id` (format `AMA-WP-YYYY-NNN`), `title`, `subtitle`, `authors` (with LinkedIn URLs), `status: draft`, `version: 0.1.0`, `abstract`, `keywords`.
 5. **Research** the topic using web search and extraction tools. Document every source. Never fabricate citations, benchmarks, or results.
 6. **Write the manuscript** using the 11-section structure from the template:
@@ -73,8 +104,10 @@ research-publications/
    - Include a Limitations section disclosing assumptions and constraints.
    - Define abbreviations at first use.
 7. **Apply visual standards**: plan diagrams per `standards/diagram-standards.md` (SVG preferred, Impact Yellow accents, dashed borders for planned components). Code blocks per `standards/code-formatting.md` (VS Code Dark+ colors, selectable text).
+8. **Generate Word document**: Populate `white-paper.docx` from the completed manuscript, applying all design guidelines from `standards/publication-style.md` — page layout, margins, typography, header, footer, cover page, and code block styling (VS Code Dark+ with selectable text). The Word document is the primary distributable output.
+9. **Generate PDF document**: Render `white-paper.pdf` from the Word document (preferred) or directly from the Markdown. The PDF MUST match the Word document's design — same page layout, margins, typography, and visual identity.
 
-**Completion criteria:** All 11 sections present with substantive content. Every citation has a reference entry. Capability labels applied. Limitations section exists.
+**Completion criteria:** All 11 sections present with substantive content. Every citation has a reference entry. Capability labels applied. Limitations section exists. Word and PDF outputs generated and visually consistent with the template design.
 
 ### Phase 2 — Self-Review (4 Stages)
 
@@ -83,17 +116,18 @@ Run all four stages from `workflows/publication-review.md` using `templates/publ
 8. **Technical Review** — verify technical accuracy, architecture matches design, capability labels correct, code examples syntactically valid.
 9. **Citation Verification** — verify every `[N]` has a reference entry and vice versa. Check all URLs/DOIs resolve. Confirm each source supports the claim it's cited for.
 10. **Editorial Review** — check all 9 editorial principles: authoritative tone, vendor-neutral language, evidence-backed claims, fact/hypothesis/recommendation separation, no fabricated content, explicit capability labels, limitations disclosed, consistent terminology, human review gate.
-11. **Formatting** — verify template applied correctly, typography matches `standards/publication-style.md`, code blocks are selectable text, figures are SVG/vector, `publication.yaml` is complete and valid.
+11. **Formatting** — verify template applied correctly, typography matches `standards/publication-style.md`, code blocks are selectable text, figures are SVG/vector, `publication.yaml` is complete and valid. Verify the Word document (`white-paper.docx`) follows the design template (margins, fonts, colors, cover page, footer, code blocks). Verify the PDF (`white-paper.pdf`) matches the Word document's design.
 
 **Completion criteria:** All 4 review stages pass. Any failures are fixed before submitting the PR.
 
 ### Phase 3 — Submit for Human Approval
 
-12. **Update metadata**: set `status: in-review` in `publication.yaml`. An AI agent may only set `draft` or `in-review` — never `approved` or `published`.
-13. **Update registry**: add the publication entry to `registry.yaml` under `publications:`.
-14. **Commit** with conventional commit format: `feat(WP-NNN): <subject>` with milestone footer. Use the agent identity (POL-SEC-003).
-15. **Push and create a PR**: `gh pr create --repo AM-Analytica/research-publications --base main --head <branch>`. The PR body should summarize the publication, list review results, and note any limitations.
-16. **Stop**. Do not merge the PR. Do not set status to `approved` or `published`. Only a human may approve and merge (POL-GIT-004, POL-GIT-005).
+14. **Update metadata**: set `status: in-review` in `publication.yaml`. An AI agent may only set `draft` or `in-review` — never `approved` or `published`.
+15. **Update registry**: add the publication entry to `registry.yaml` under `publications:`.
+16. **Update publication index**: add a row to `publications/README.md` with the white paper title, publication ID, status, and a link to the subdirectory. This index is the human-navigable table of contents for all publications.
+17. **Commit** with conventional commit format: `feat(WP-NNN): <subject>` with milestone footer. Use the agent identity (POL-SEC-003). Include `manuscript.md`, `white-paper.docx`, `white-paper.pdf`, and `publication.yaml` in the commit.
+18. **Push and create a PR**: `gh pr create --repo AM-Analytica/research-publications --base main --head <branch>`. The PR body should summarize the publication, list review results, and note any limitations.
+19. **Stop**. Do not merge the PR. Do not set status to `approved` or `published`. Only a human may approve and merge (POL-GIT-004, POL-GIT-005).
 
 **Completion criteria:** PR is open. Status is `in-review`. Agent has not merged or self-approved.
 
@@ -183,6 +217,10 @@ Before submitting the PR, verify:
 - [ ] Abbreviations defined at first use
 - [ ] `publication.yaml` is complete, valid, and `status: in-review`
 - [ ] Publication added to `registry.yaml` under `publications:`
+- [ ] Publication added to `publications/README.md` index table with title, ID, status, and subdirectory link
+- [ ] `white-paper.docx` generated and follows the design template (margins, fonts, colors, cover page, footer, code blocks as selectable text)
+- [ ] `white-paper.pdf` generated and matches the Word document's design
 - [ ] Commit uses conventional commit format with milestone footer
+- [ ] Commit includes `manuscript.md`, `white-paper.docx`, `white-paper.pdf`, and `publication.yaml`
 - [ ] Commit author is `anton-amanalytica` (POL-SEC-003)
 - [ ] PR is open and NOT merged by the agent
