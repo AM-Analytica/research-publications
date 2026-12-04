@@ -108,3 +108,31 @@ Replaced the monolithic "write all 11 sections in one go" approach with an itera
 **Section writing order:** 02 → 03 → 04 → 05 → 06 → 07 → 09 → 01 → 08 → About. The executive summary (01) and conclusion (08) are written last because they depend on all body sections.
 
 This approach conserves tokens, catches direction issues early before they compound, and ensures each section builds on approved prior content with a ripple-check mechanism to prevent drift.
+
+## [2.0.0] — 2026-12-04
+
+### Added — Agentic Repository Enablement (Milestone 2)
+
+Refactored the repository for native AI agent consumption using two open standards: [AGENTS.md](https://agents.md/) and [Agent Skills](https://agentskills.io/).
+
+- **Rewrote `AGENTS.md`** to follow the agents.md open format: repository purpose, structure, skill discovery table, global publication rules, research and citation requirements, branding and formatting requirements, expected deliverables, security and integrity requirements, Git governance. Delegates task-specific execution to Agent Skills.
+- **Created `.agents/skills/generate-whitepaper/SKILL.md`** — specification-compliant Agent Skill for end-to-end white paper generation. Contains the 4-phase section-by-section iterative workflow, ripple check, verification checklist, and error handling. Content moved from the former `WHITEPAPER-PRODUCTION-GUIDE.md`.
+- **Created `.agents/skills/validate-citations/SKILL.md`** — independently reusable skill for citation verification in an existing manuscript.
+- **Created `.agents/skills/build-publication/SKILL.md`** — independently reusable skill for generating Word (.docx) and PDF (.pdf) outputs from a completed manuscript, following the design template.
+- **Created `.agents/skills/validate-publication/SKILL.md`** — independently reusable skill for running the 4-stage review (technical, citation, editorial, formatting) on a draft manuscript.
+- **Added "Using This Repository with AI Agents" section to `README.md`** — explains AGENTS.md, Agent Skills, skill discovery and activation, prerequisites, inputs/outputs, validation, and includes a ready-to-use example prompt and a customizable prompt template.
+- **Updated `registry.yaml`** with `skills` section indexing all 4 skills (SKL-WP-001 through SKL-WP-004) and updated `guides` section to reference AGENTS.md.
+
+### Changed
+
+- **Deleted `WHITEPAPER-PRODUCTION-GUIDE.md`** — content moved to `.agents/skills/generate-whitepaper/SKILL.md`. The production guide is now a skill, not a standalone file.
+- **Updated `README.md`** repository structure tree, onboarding sections, and all references to point to the new `.agents/skills/` structure instead of the deleted production guide.
+- **Updated `AGENT-PROMPT.md`** to reference `AGENTS.md` and the `generate-whitepaper` skill.
+
+### Standards Compliance
+
+- AGENTS.md follows the [agents.md](https://agents.md/) open format.
+- All 4 SKILL.md files follow the [Agent Skills specification](https://agentskills.io/specification): valid YAML frontmatter with required `name` and `description` fields, `name` matches directory name, lowercase with hyphens, no consecutive hyphens.
+- All skills are under 500 lines.
+- All referenced file paths resolve correctly.
+- Progressive disclosure: SKILL.md files reference standards/templates/workflows rather than inlining them.
