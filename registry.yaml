@@ -11,12 +11,45 @@ playbook_version: "1.0.0"
 
 guides:
   - id: GDE-PUB-001
-    name: White Paper Production Guide
+    name: AGENTS.md
     description: >-
-      Vendor-neutral, end-to-end procedure for producing a white paper using
-      this framework. Designed for any AI agent or human contributor.
+      Root-level agent entry point following the agents.md open format.
+      Contains repository-wide governance, skill discovery, and global rules.
     status: active
-    source: WHITEPAPER-PRODUCTION-GUIDE.md
+    source: AGENTS.md
+
+skills:
+  - id: SKL-WP-001
+    name: generate-whitepaper
+    description: >-
+      End-to-end white paper generation: research, draft, review, build, submit.
+      Use when producing a new white paper from start to finish.
+    status: active
+    source: .agents/skills/generate-whitepaper/SKILL.md
+
+  - id: SKL-WP-002
+    name: validate-citations
+    description: >-
+      Verify citations in an existing manuscript: check [N] markers map to
+      references, URLs/DOIs resolve, no fabricated citations, sources support claims.
+    status: active
+    source: .agents/skills/validate-citations/SKILL.md
+
+  - id: SKL-WP-003
+    name: build-publication
+    description: >-
+      Generate Word (.docx) and PDF (.pdf) outputs from a completed manuscript,
+      following the design template.
+    status: active
+    source: .agents/skills/build-publication/SKILL.md
+
+  - id: SKL-WP-004
+    name: validate-publication
+    description: >-
+      Run the 4-stage review (technical, citation, editorial, formatting) on a
+      draft manuscript and produce a pass/conditional-pass/fail report.
+    status: active
+    source: .agents/skills/validate-publication/SKILL.md
 
 standards:
   - id: STD-PUB-001

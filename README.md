@@ -24,18 +24,133 @@ To create a white paper using this framework, follow the **[White Paper Producti
 
 The guide includes inline reference material — brand palette, typography, citation format, governance rules, and a verification checklist — so an agent can produce a compliant white paper without reading every standards file first.
 
-For AI agent onboarding specifically, see `AGENTS.md` (9-step workflow). For the full production procedure with all details, see `WHITEPAPER-PRODUCTION-GUIDE.md`.
+For AI agent onboarding specifically, see `AGENTS.md` for governance and skill discovery, and `.agents/skills/generate-whitepaper/SKILL.md` for the full end-to-end production procedure.
+
+## Using This Repository with AI Agents
+
+This repository is natively consumable by AI agents using two open standards:
+
+- **[AGENTS.md](https://agents.md/)** — a root-level `AGENTS.md` file serves as the primary entry point for AI agents. It contains repository-wide governance, skill discovery, and global rules. Agent harnesses that support the AGENTS.md format (Cursor, Windsurf, Zed, Aider, Codex, etc.) discover and read it automatically.
+- **[Agent Skills](https://agentskills.io/)** — task-specific capabilities are packaged as specification-compliant Agent Skills in `.agents/skills/`. Each skill is a directory containing a `SKILL.md` file with YAML frontmatter and execution instructions. Skills are loaded through progressive disclosure: metadata first, full instructions on activation, referenced resources on demand.
+
+### Available Agent Skills
+
+| Skill | Purpose | Location |
+|---|---|---|
+| `generate-whitepaper` | End-to-end white paper generation (research, draft, review, build, submit) | `.agents/skills/generate-whitepaper/SKILL.md` |
+| `validate-citations` | Verify citations in an existing manuscript | `.agents/skills/validate-citations/SKILL.md` |
+| `build-publication` | Generate Word (.docx) and PDF (.pdf) outputs from a manuscript | `.agents/skills/build-publication/SKILL.md` |
+| `validate-publication` | Run the 4-stage review on a draft manuscript | `.agents/skills/validate-publication/SKILL.md` |
+
+### How Agents Discover and Activate Skills
+
+- **In compatible harnesses** (Cursor, Windsurf, Zed, Aider, Codex, etc.): The harness reads `AGENTS.md` automatically and discovers skills in `.agents/skills/` by their metadata. When a task matches a skill description, the harness activates it and loads the full `SKILL.md` instructions.
+- **In harnesses without native skill discovery**: Read `AGENTS.md` for governance and skill selection guidance, then manually load the relevant `SKILL.md` file from `.agents/skills/<skill-name>/SKILL.md`.
+
+### Prerequisites and Permissions
+
+- **Repository access**: The repository is public — anyone can clone and read it.
+- **GitHub token (`GH_TOKEN`)**: Required only for pushing branches and creating PRs. The agent account `anton-amanalytica` is used for all commits (POL-SEC-003). Drafting and review can be done locally without a token.
+- **No credentials required**: The repository instructions never require agents to expose credentials, secrets, or API keys.
+
+### Expected Inputs and Outputs
+
+**Inputs**: A publication topic, target audience, objective, and any specific requirements (sections to emphasize, scope constraints, etc.).
+
+**Outputs**: For each publication, the agent produces:
+- `manuscript.md` — Markdown source
+- `white-paper.docx` — Word output (design-formatted)
+- `white-paper.pdf` — PDF output (matches Word design)
+- `publication.yaml` — Metadata
+
+### Validating Generated Publications
+
+Run the `validate-publication` skill to execute the 4-stage review:
+1. **Technical Review** — accuracy, architecture, capability labels, code validity
+2. **Citation Verification** — every [N] maps to a reference, URLs resolve, no fabricated citations
+3. **Editorial Review** — 9 editorial principles (authoritative, vendor-neutral, evidence-backed, etc.)
+4. **Formatting** — template, typography, code blocks, figures, metadata
+
+### Ready-to-Use Example Prompt
+
+Copy the following prompt into any AI agent to generate a white paper using this repository:
+
+```
+Consume the following repository:
+
+https://github.com/AM-Analytica/research-publications
+
+Read the root AGENTS.md file to understand the repository purpose, governance, standards, and available capabilities.
+
+Discover the available Agent Skills in .agents/skills/ and activate the generate-whitepaper skill.
+
+Generate a professional technical white paper using the following inputs:
+- Title: Generative Engine Optimization in the Era of Agentic AI
+- Target audience: Technical leaders and enterprise architects
+- Objective: Educate readers and present a practical implementation framework
+- Publisher: AM Analytica Inc.
+- Target length: 1,500-2,000 words
+- Tone: Authoritative, analytical and practical
+- Research requirements: Use credible and verifiable sources
+- Visual requirements: Include relevant architectural and conceptual diagrams
+
+Follow all repository-defined publication standards, branding guidelines, research requirements and templates.
+
+Use the repository existing build and validation mechanisms to generate the final deliverables.
+
+Do not fabricate citations or research findings.
+
+Report all validation results and provide the final publication artifacts.
+```
+
+### Customizable Prompt Template
+
+Adapt the following template for your own publication requirements:
+
+```
+Consume the following repository:
+
+https://github.com/AM-Analytica/research-publications
+
+Read the root AGENTS.md file to understand the repository purpose, governance, standards, and available capabilities.
+
+Discover the available Agent Skills in .agents/skills/ and activate the generate-whitepaper skill.
+
+Generate a professional technical white paper using the following inputs:
+- Title: [Your title]
+- Target audience: [Your audience]
+- Objective: [Your objective]
+- Publisher: AM Analytica Inc.
+- Target length: [Word count range]
+- Tone: [Authoritative, analytical, practical, etc.]
+- Research requirements: [Specific sources, domains, or methodologies to use]
+- Visual requirements: [Diagrams, tables, or visual elements needed]
+- Additional requirements: [Any other specific requirements]
+
+Follow all repository-defined publication standards, branding guidelines, research requirements and templates.
+
+Use the repository existing build and validation mechanisms to generate the final deliverables.
+
+Do not fabricate citations or research findings.
+
+Report all validation results and provide the final publication artifacts.
+```
 
 ## Repository Structure
 
 ```
 research-publications/
-├── README.md                  # This file — onboarding and usage
-├── AGENTS.md                  # AI agent onboarding instructions
-├── WHITEPAPER-PRODUCTION-GUIDE.md # Full end-to-end production procedure for any AI agent
-├── CHANGELOG.md               # Framework version history
-├── LICENSE                    # Proprietary copyright notice
-├── registry.yaml              # Machine-readable index of all standards, templates, workflows
+├── README.md                               # This file — human-facing documentation
+├── AGENTS.md                               # Agent entry point and governance
+├── AGENT-PROMPT.md                         # Copy-paste prompt for external agents
+├── .agents/skills/                         # Agent Skills (specification-compliant)
+│   ├── generate-whitepaper/SKILL.md       # End-to-end white paper generation
+│   ├── validate-citations/SKILL.md        # Citation verification
+│   ├── build-publication/SKILL.md         # Generate Word/PDF outputs
+│   └── validate-publication/SKILL.md      # 4-stage review process
+├── CHANGELOG.md                            # Framework version history
+├── LICENSE                                 # Proprietary copyright notice
+├── registry.yaml                          # Machine-readable index of all standards, templates, workflows
 ├── .gitignore
 ├── standards/                 # Publication standards (6 files)
 │   ├── publication-style.md
@@ -84,9 +199,9 @@ research-publications/
 
 ### For AI Agents
 
-1. **Read `AGENTS.md`** — It contains the complete 9-step onboarding workflow for AI agents.
-2. **Read `WHITEPAPER-PRODUCTION-GUIDE.md`** — The full end-to-end production procedure with inline reference material (brand palette, typography, citation format, governance rules, verification checklist).
-3. **Read `registry.yaml`** — Load applicable standards, templates, and workflows.
+1. **Read `AGENTS.md`** — Repository-wide governance, skill discovery, and global rules.
+2. **Discover skills** in `.agents/skills/` — Use the skill that matches your task (see AGENTS.md for the skills table and selection guidance).
+3. **Read `registry.yaml`** — Machine-readable index of all standards, templates, and workflows.
 4. **Follow the AI Engineering Playbook** — [AM-Analytica/ai-engineering-playbook](https://github.com/AM-Analytica/ai-engineering-playbook) v1.0.0.
 
 ## Publication Workflow
