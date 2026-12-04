@@ -11,12 +11,13 @@ playbook_version: "1.0.0"
 
 guides:
   - id: GDE-PUB-001
-    name: White Paper Production Guide
+    name: Agentic Research Publication Skill File
     description: >-
       Vendor-neutral, end-to-end procedure for producing a white paper using
-      this framework. Designed for any AI agent or human contributor.
+      this framework. The single source of truth for any AI agent or human
+      contributor. Replaces and supersedes the former AGENTS.md.
     status: active
-    source: WHITEPAPER-PRODUCTION-GUIDE.md
+    source: SKILL-AGENTIC-RESEARCH-PUBLICATION.md
 
 standards:
   - id: STD-PUB-001

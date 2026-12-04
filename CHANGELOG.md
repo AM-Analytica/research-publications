@@ -108,3 +108,20 @@ Replaced the monolithic "write all 11 sections in one go" approach with an itera
 **Section writing order:** 02 → 03 → 04 → 05 → 06 → 07 → 09 → 01 → 08 → About. The executive summary (01) and conclusion (08) are written last because they depend on all body sections.
 
 This approach conserves tokens, catches direction issues early before they compound, and ensures each section builds on approved prior content with a ripple-check mechanism to prevent drift.
+
+## [1.5.0] — 2026-12-04
+
+### Changed — Consolidate AGENTS.md and Production Guide into Single Skill File
+
+Merged `AGENTS.md` and `WHITEPAPER-PRODUCTION-GUIDE.md` into a single file: `SKILL-AGENTIC-RESEARCH-PUBLICATION.md`.
+
+- Renamed `WHITEPAPER-PRODUCTION-GUIDE.md` to `SKILL-AGENTIC-RESEARCH-PUBLICATION.md`.
+- Deleted `AGENTS.md` — its content (onboarding steps, governance rules, playbook version reporting) was folded into the skill file's new "Onboarding (Before You Start)" section.
+- The skill file is now the single source of truth for any AI agent producing a white paper. No more duplication between two files.
+- Updated `README.md` — all references to `AGENTS.md` and `WHITEPAPER-PRODUCTION-GUIDE.md` replaced with `SKILL-AGENTIC-RESEARCH-PUBLICATION.md`. AI agent onboarding simplified to 3 steps.
+- Updated `registry.yaml` guide entry (GDE-PUB-001) to reference the new file name.
+
+### Added — External Agent Prompt
+
+- Created `AGENT-PROMPT.md` — a copy-paste prompt that anyone can give to an external AI agent (ChatGPT, Claude, Cursor, etc.) to start producing a white paper. The prompt tells the agent to clone the repo, read the skill file, and follow it. Includes placeholders for topic, publication ID, and authors.
+- Updated `README.md` with a "Quick Start for External Agents" section linking to `AGENT-PROMPT.md`.
