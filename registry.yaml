@@ -151,30 +151,6 @@ templates:
     status: active
     source: templates/publication-review.md
 
-workflows:
-  - id: WF-PUB-001
-    name: Research and Drafting
-    description: >-
-      Research → Outline → Draft workflow with inputs, outputs,
-      responsibilities, and acceptance criteria.
-    status: active
-    source: workflows/research-and-drafting.md
-
-  - id: WF-PUB-002
-    name: Publication Review
-    description: >-
-      Technical Review → Citation Verification → Editorial Review →
-      Formatting workflow.
-    status: active
-    source: workflows/publication-review.md
-
-  - id: WF-PUB-003
-    name: Publication Release
-    description: >-
-      Human Approval → Publication → Release Tagging workflow.
-    status: active
-    source: workflows/publication-release.md
-
 branding:
   - id: BRD-001
     name: Brand Colors

@@ -21,7 +21,6 @@ Run the 4-stage review process on a draft manuscript and produce a completed rev
 | Draft manuscript | `manuscript.md` (working path) | Must exist; referenced from `publication.yaml` |
 | Publication manifest | `publication.yaml` | Must contain a record with `status: in-review` for this manuscript |
 | Review checklist template | `templates/publication-review.md` | Loaded before starting Stage 1 |
-| Detailed review workflow | `workflows/publication-review.md` | Loaded before starting Stage 1 |
 
 **Precondition check:** Before any stage, confirm the manifest entry's `status` is `in-review`.
 If it is `draft`, `published`, or missing, stop and report the precondition failure — do not
@@ -29,8 +28,7 @@ begin the review.
 
 ## 4-Stage Review Workflow
 
-Load `templates/publication-review.md` and `workflows/publication-review.md` first. The
-template is the checklist you fill in; the workflow file is the authoritative step-by-step
+Load `templates/publication-review.md` first. The template is the checklist you fill in; this skill is the authoritative step-by-step
 procedure for each stage. Run stages in order; a hard failure in an earlier stage short-circuits
 later stages per the error-handling rules.
 
@@ -42,7 +40,7 @@ Verify the manuscript is technically sound before checking prose.
 2. **Architecture matches design** — any described architecture matches the project design
    record (e.g. `design.md` / architecture notes), or discrepancies are explicitly called out.
 3. **Capability labels correct** — every capability label matches the label taxonomy in
-   `workflows/publication-review.md`; no invented labels.
+   `standards/editorial-guidelines.md` §6; no invented labels.
 4. **Code syntactically valid** — every fenced code block parses for its declared language.
    Use the language toolchain or a syntax checker (`node --check`, `python -m py_compile`,
    etc.) rather than eyeballing.
@@ -111,8 +109,7 @@ Record per-item pass / conditional-pass / fail in the checklist.
 - **`templates/publication-review.md`** — the checklist template. Copy it into the review
   report location and fill each item; it defines the exact per-stage / per-item structure the
   output must follow.
-- **`workflows/publication-review.md`** — the detailed, step-by-step review procedure for each
-  stage. When a stage above says "per the workflow," this file is authoritative.
+- This `SKILL.md` — the authoritative step-by-step review procedure for each stage.
 
 ## Expected Output
 

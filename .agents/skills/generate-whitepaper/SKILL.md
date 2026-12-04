@@ -94,10 +94,6 @@ research-publications/
 │   ├── white-paper-v1.pdf               # PDF v1 template (copy for output)
 │   ├── publication.yaml                 # Blank metadata template
 │   └── publication-review.md            # 4-stage review checklist
-├── workflows/
-│   ├── research-and-drafting.md          # Research → Outline → Draft
-│   ├── publication-review.md            # 4-stage review process
-│   └── publication-release.md           # Human Approval → Publish → Tag
 ├── publications/                         # One subdirectory per publication
 └── assets/branding/colors.yaml           # Machine-readable brand palette
 ```
@@ -234,7 +230,7 @@ Use the agent identity (POL-SEC-003). **Do not generate Word/PDF yet.**
 After all sections are drafted, approved, and committed:
 
 5. **Self-review** — run the 4-stage review per
-   `workflows/publication-review.md` using `templates/publication-review.md`
+   `.agents/skills/validate-publication/SKILL.md` using `templates/publication-review.md`
    as the checklist:
    1. **Technical** — accuracy, architecture matches design, capability labels
       correct, code examples syntactically valid.

@@ -76,6 +76,6 @@ Every publication must include a Limitations section that discloses:
 
 - No publication may be approved or published by an AI agent acting alone.
 - A human reviewer must verify the content, claims, and citations before approval.
-- The review process is defined in `workflows/publication-review.md`.
-- The approval and release process is defined in `workflows/publication-release.md`.
+- The review process is defined in `.agents/skills/validate-publication/SKILL.md`.
+- The approval and release process is governed by Git governance policies (POL-GIT-004, POL-GIT-005, POL-GIT-006) — human approval, squash merge, and annotated milestone tagging.
 - An AI agent must not set the publication status to `approved` or `published` — only `draft` or `in-review`.
