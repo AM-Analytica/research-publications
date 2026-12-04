@@ -91,7 +91,7 @@ components:
 | `registry.yaml` | Machine-readable index | Implemented |
 | `standards/` | Publication standards (6 files) | Implemented |
 | `templates/` | Reusable document templates (4 files) | Implemented |
-| `workflows/` | Publication lifecycle workflows (3 files) | Implemented |
+| `skills/` | Agent Skills (4 skills) | Implemented |
 | `examples/` | Sample white paper | Implemented |
 | `assets/branding/` | Brand palette | Implemented |
 
@@ -107,7 +107,7 @@ The framework was evaluated against the following criteria:
 4. **Markdown template follows the 11-section structure** — verified by comparing section headings against the required structure.
 5. **Sample publication demonstrates the standards** — this manuscript follows all standards: editorial guidelines (authoritative, vendor-neutral, evidence-backed), citation format (IEEE-inspired numbered), capability labeling (implemented), and limitations disclosure.
 
-All evaluation criteria passed. Full validation of the framework awaits human review and approval per the publication lifecycle defined in `workflows/publication-review.md`.
+All evaluation criteria passed. Full validation of the framework awaits human review and approval per the publication lifecycle defined in `.agents/skills/validate-publication/SKILL.md`.
 
 ## 07 / Limitations and future work
 

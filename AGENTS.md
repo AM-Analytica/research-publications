@@ -32,10 +32,6 @@ research-publications/
 │   ├── white-paper.md                    # 11-section Markdown manuscript template
 │   ├── publication.yaml                  # Blank metadata template
 │   └── publication-review.md            # 4-stage review checklist template
-├── workflows/                            # Publication lifecycle workflows
-│   ├── research-and-drafting.md
-│   ├── publication-review.md
-│   └── publication-release.md
 ├── examples/sample-white-paper/          # Sample demonstrating all standards
 ├── publications/                         # Published white papers (one subdirectory per)
 └── assets/branding/colors.yaml           # Machine-readable brand palette
@@ -146,6 +142,6 @@ This file provides repository-wide governance. For task-specific execution:
 - **Read the relevant SKILL.md** in .agents/skills/&lt;skill-name&gt;/SKILL.md for the complete workflow, inputs, outputs, and validation procedures.
 - **Load standards** from standards/ as referenced by the skill.
 - **Use templates** from templates/ as referenced by the skill.
-- **Follow workflows** from workflows/ as referenced by the skill.
+- **Follow the Agent Skills** in `.agents/skills/` for task-specific execution. The skills are the authoritative procedures for drafting, review, and building publications.
 
 Do not duplicate the content of skills, standards, or workflows here. This file points to them; the skills consume them.

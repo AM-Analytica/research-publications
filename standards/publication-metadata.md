@@ -91,8 +91,8 @@ A publication moves through the following lifecycle states:
 
 - An AI agent may set `status` to `draft` or `in-review` only.
 - Only a human may set `status` to `approved`, `published`, `revised`, or `archived`.
-- The `in-review` → `approved` transition requires completion of the publication review workflow (`workflows/publication-review.md`).
-- The `approved` → `published` transition requires completion of the publication release workflow (`workflows/publication-release.md`).
+- The `in-review` → `approved` transition requires completion of the 4-stage review (`.agents/skills/validate-publication/SKILL.md`).
+- The `approved` → `published` transition requires human approval and release tagging per Git governance (POL-GIT-004, POL-GIT-005, POL-GIT-006).
 
 ## Category Values
 

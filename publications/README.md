@@ -46,7 +46,7 @@ publications/
 6. **Fill in the metadata** — set `publication_id`, `title`, `authors`, `status: draft`, and other fields.
 7. **Write the manuscript** — follow `standards/editorial-guidelines.md` and the 11-section structure.
 8. **Generate Word and PDF outputs** — populate `white-paper.docx` from the manuscript following ALL design guidelines in `standards/publication-style.md` (page layout, margins, typography, colors, header, footer, cover page, code blocks). Render `white-paper.pdf` from the Word document or use `templates/white-paper-v1.pdf` as the design reference.
-9. **Follow the workflows** — `workflows/research-and-drafting.md` → `workflows/publication-review.md` → `workflows/publication-release.md`.
+9. **Follow the Agent Skills** — `.agents/skills/generate-whitepaper/SKILL.md` (drafting) → `.agents/skills/validate-publication/SKILL.md` (4-stage review) → human approval and release.
 10. **Update the registry** — add the publication to `registry.yaml` under `publications:`.
 11. **Update this index** — add a row to the Publication Index table above with the title, ID, status, and link.
 

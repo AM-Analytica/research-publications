@@ -135,4 +135,42 @@ Refactored the repository for native AI agent consumption using two open standar
 - All 4 SKILL.md files follow the [Agent Skills specification](https://agentskills.io/specification): valid YAML frontmatter with required `name` and `description` fields, `name` matches directory name, lowercase with hyphens, no consecutive hyphens.
 - All skills are under 500 lines.
 - All referenced file paths resolve correctly.
-- Progressive disclosure: SKILL.md files reference standards/templates/workflows rather than inlining them.
+- Progressive disclosure: SKILL.md files reference standards/templates rather than inlining them.
+
+## [2.1.0] — 2026-12-04
+
+### Changed — Remove workflows/ duplication
+
+Deleted the `workflows/` directory entirely. The Agent Skills in
+`.agents/skills/` are now the single source of truth for all
+agent-executable publication procedures. The three workflow files
+were Milestone 1 legacy that duplicated content already in the skills:
+
+- `workflows/research-and-drafting.md` → superseded by
+  `.agents/skills/generate-whitepaper/SKILL.md`
+- `workflows/publication-review.md` → superseded by
+  `.agents/skills/validate-publication/SKILL.md`
+- `workflows/publication-release.md` → human-only process (approve,
+  merge, tag) now documented inline in `AGENTS.md` Git governance
+  section and `standards/publication-metadata.md` lifecycle rules.
+
+### Updated references
+
+All files that referenced `workflows/` paths were updated to point
+to the corresponding Agent Skill or governance section:
+
+- `registry.yaml` — removed `workflows` section entirely
+- `AGENTS.md` — removed `workflows/` from structure tree, updated
+  delegation section
+- `README.md` — removed `workflows/` from structure tree, updated
+  onboarding and publication workflow sections
+- `publications/README.md` — updated creation steps to reference skills
+- `standards/publication-metadata.md` — updated lifecycle transition
+  references
+- `standards/editorial-guidelines.md` — updated review/release references
+- `.agents/skills/validate-publication/SKILL.md` — removed workflow
+  file references, made self-authoritative
+- `.agents/skills/generate-whitepaper/SKILL.md` — removed workflow
+  references from repo layout and self-review step
+- `examples/sample-white-paper/manuscript.md` — updated evaluation
+  references

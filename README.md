@@ -138,15 +138,11 @@ research-publications/
 │   └── branding/              # Brand palette and visual assets
 │       ├── README.md
 │       └── colors.yaml
-├── workflows/                 # Publication lifecycle workflows (3 files)
-│   ├── research-and-drafting.md
-│   ├── publication-review.md
-│   └── publication-release.md
 ├── examples/
 │   └── sample-white-paper/    # Sample publication demonstrating all standards
 │       ├── publication.yaml
 │       └── manuscript.md
-└── publications/              # Published white papers (one subdirectory per publication)
+└── publications/              # Published white papers (one subdirectory per)
     ├── README.md              # Publication index — table of all white papers with links
     └── AMA-WP-YYYY-NNN/      # One per publication, containing:
         ├── publication.yaml  # Metadata
@@ -162,7 +158,7 @@ research-publications/
 1. **Read the standards** — Start with `standards/publication-style.md` for visual identity and typography, then `standards/editorial-guidelines.md` for writing requirements.
 2. **Use the templates** — Copy `templates/white-paper.md` (Markdown), `templates/white-paper-v1.docx` (Word), or `templates/white-paper-v1.pdf` (PDF) as your starting point. The Word and PDF templates follow all design guidelines in `standards/publication-style.md`.
 3. **Create a publication metadata file** — Copy `templates/publication.yaml`, fill in the fields, and place it in your publication subdirectory under `publications/`.
-4. **Follow the workflows** — Review `workflows/` for the Research → Draft → Review → Publish lifecycle.
+4. **Follow the Agent Skills** — the `.agents/skills/` directory contains the authoritative procedures for drafting, review, and building publications.
 5. **Check the registry** — `registry.yaml` lists all available standards, templates, and workflows with source paths.
 
 ### For AI Agents
@@ -179,7 +175,7 @@ Research → Outline → Draft → Technical Review → Citation Verification
 → Editorial Review → Formatting → Human Approval → Publication → Release Tagging
 ```
 
-See `workflows/` for detailed inputs, outputs, responsibilities, and acceptance criteria for each stage.
+See `.agents/skills/` for detailed inputs, outputs, responsibilities, and acceptance criteria for each stage. The `generate-whitepaper` skill is the authoritative end-to-end procedure.
 
 ## Brand Palette
 
