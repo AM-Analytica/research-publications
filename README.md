@@ -71,38 +71,6 @@ Run the `validate-publication` skill to execute the 4-stage review:
 3. **Editorial Review** — 9 editorial principles (authoritative, vendor-neutral, evidence-backed, etc.)
 4. **Formatting** — template, typography, code blocks, figures, metadata
 
-### Ready-to-Use Example Prompt
-
-Copy the following prompt into any AI agent to generate a white paper using this repository:
-
-```
-Consume the following repository:
-
-https://github.com/AM-Analytica/research-publications
-
-Read the root AGENTS.md file to understand the repository purpose, governance, standards, and available capabilities.
-
-Discover the available Agent Skills in .agents/skills/ and activate the generate-whitepaper skill.
-
-Generate a professional technical white paper using the following inputs:
-- Title: Generative Engine Optimization in the Era of Agentic AI
-- Target audience: Technical leaders and enterprise architects
-- Objective: Educate readers and present a practical implementation framework
-- Publisher: AM Analytica Inc.
-- Target length: 1,500-2,000 words
-- Tone: Authoritative, analytical and practical
-- Research requirements: Use credible and verifiable sources
-- Visual requirements: Include relevant architectural and conceptual diagrams
-
-Follow all repository-defined publication standards, branding guidelines, research requirements and templates.
-
-Use the repository existing build and validation mechanisms to generate the final deliverables.
-
-Do not fabricate citations or research findings.
-
-Report all validation results and provide the final publication artifacts.
-```
-
 ### Customizable Prompt Template
 
 Adapt the following template for your own publication requirements:
