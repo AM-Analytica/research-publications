@@ -93,44 +93,97 @@ See `standards/publication-style.md` for the complete specification and `templat
 
 ## Procedure
 
-### Phase 1 — Research and Drafting
+### Phase 1 — Setup
 
 1. **Clone and read** the repo. Start with `AGENTS.md` (9-step onboarding), then `registry.yaml`, then the relevant standards files.
 2. **Create a feature branch** from `main`: `git checkout -b feat/AMA-WP-2026-NNN-short-topic`. No direct `main` commits (POL-GIT-001).
 3. **Create the publication directory**: `mkdir publications/AMA-WP-YYYY-NNN`. Copy `templates/publication.yaml`, `templates/white-paper.md`, `templates/white-paper-v1.docx` (as `white-paper.docx`), and `templates/white-paper-v1.pdf` (as `white-paper.pdf`) into it.
-4. **Fill in metadata** in `publication.yaml`: set `publication_id` (format `AMA-WP-YYYY-NNN`), `title`, `subtitle`, `authors` (with LinkedIn URLs), `status: draft`, `version: 0.1.0`, `abstract`, `keywords`.
-5. **Research** the topic using web search and extraction tools. Document every source. Never fabricate citations, benchmarks, or results.
-6. **Write the manuscript** using the 11-section structure from the template:
-   - 01 / Executive summary → 02 / Background → 03 / Related research → 04 / Proposed approach → 05 / Technical architecture → 06 / Evaluation → 07 / Limitations → 08 / Conclusion → 09 / References → About AM Analytica
-   - Label every capability as **conceptual**, **planned**, **implemented**, or **validated**.
-   - Cite every factual claim with `[N]` markers; build the reference list as you write.
-   - Include a Limitations section disclosing assumptions and constraints.
-   - Define abbreviations at first use.
-7. **Apply visual standards**: plan diagrams per `standards/diagram-standards.md` (SVG preferred, Impact Yellow accents, dashed borders for planned components). Code blocks per `standards/code-formatting.md` (VS Code Dark+ colors, selectable text).
-8. **Generate Word document**: Populate `white-paper.docx` from the completed manuscript. MUST follow ALL design guidelines in `standards/publication-style.md` — page layout (US Letter, margins), typography (Arial fonts at specified sizes/weights/colors), header (blank), footer (`AM ANALYTICA / TECHNICAL WHITE PAPER` + page number), cover page (metadata line through status line), and code blocks (VS Code Dark+ theme, selectable text — never images). Use `templates/white-paper-v1.docx` as the base template.
-9. **Generate PDF document**: Render `white-paper.pdf` from the Word document (preferred) or generate to match the same design spec. MUST follow ALL design guidelines in `standards/publication-style.md` — same page layout, margins, typography, colors, header, footer, cover page, and code block styling as the Word output. Use `templates/white-paper-v1.pdf` as the reference for the expected PDF output.
+4. **Fill in metadata** in `publication.yaml`: set `publication_id` (format `AMA-WP-YYYY-NNN`), `title`, `subtitle`, `authors` (with LinkedIn URLs), `status: draft`, `version: 0.1.0`, `abstract`, `keywords`. The title and abstract may be rough at this stage — they will be finalized after all sections are written.
 
-**Completion criteria:** All 11 sections present with substantive content. Every citation has a reference entry. Capability labels applied. Limitations section exists. Word and PDF outputs generated and visually consistent with the template design.
+**Completion criteria:** Branch created. Publication directory with all template files. Metadata filled in (rough). `status: draft`.
 
-### Phase 2 — Self-Review (4 Stages)
+### Phase 2 — Section-by-Section Drafting (Iterative)
 
-Run all four stages from `workflows/publication-review.md` using `templates/publication-review.md` as the checklist.
+The manuscript is written **one section at a time** in an iterative human-in-the-loop cycle. This conserves tokens, catches direction issues early, and ensures each section builds on approved prior sections.
 
-8. **Technical Review** — verify technical accuracy, architecture matches design, capability labels correct, code examples syntactically valid.
-9. **Citation Verification** — verify every `[N]` has a reference entry and vice versa. Check all URLs/DOIs resolve. Confirm each source supports the claim it's cited for.
-10. **Editorial Review** — check all 9 editorial principles: authoritative tone, vendor-neutral language, evidence-backed claims, fact/hypothesis/recommendation separation, no fabricated content, explicit capability labels, limitations disclosed, consistent terminology, human review gate.
-11. **Formatting** — verify template applied correctly, typography matches `standards/publication-style.md`, code blocks are selectable text, figures are SVG/vector, `publication.yaml` is complete and valid. Verify the Word document (`white-paper.docx`) follows the design template (margins, fonts, colors, cover page, footer, code blocks). Verify the PDF (`white-paper.pdf`) matches the Word document's design.
+#### Section Writing Order
 
-**Completion criteria:** All 4 review stages pass. Any failures are fixed before submitting the PR.
+Write sections in this order (not sequential by number — the executive summary and conclusion depend on the body):
 
-### Phase 3 — Submit for Human Approval
+| Order | Section | Rationale |
+|---|---|---|
+| 1 | 02 / Background and problem statement | Establishes the problem context first |
+| 2 | 03 / Related research and literature review | Builds on the problem, identifies the gap |
+| 3 | 04 / Proposed approach and methodology | Defines the approach after the gap is clear |
+| 4 | 05 / Technical architecture | Details the design after the approach is set |
+| 5 | 06 / Evaluation and findings | Presents results after the architecture exists |
+| 6 | 07 / Limitations and future work | Honest assessment after all claims are made |
+| 7 | 09 / References | Finalized after all sections cite their sources |
+| 8 | 01 / Executive summary | Written last — summarizes the complete paper |
+| 9 | 08 / Conclusion | Written last — restates contribution in context |
+| 10 | About AM Analytica | Boilerplate, minimal effort |
 
-14. **Update metadata**: set `status: in-review` in `publication.yaml`. An AI agent may only set `draft` or `in-review` — never `approved` or `published`.
-15. **Update registry**: add the publication entry to `registry.yaml` under `publications:`.
-16. **Update publication index**: add a row to `publications/README.md` with the white paper title, publication ID, status, and a link to the subdirectory. This index is the human-navigable table of contents for all publications.
-17. **Commit** with conventional commit format: `feat(WP-NNN): <subject>` with milestone footer. Use the agent identity (POL-SEC-003). Include `manuscript.md`, `white-paper.docx`, `white-paper.pdf`, and `publication.yaml` in the commit.
-18. **Push and create a PR**: `gh pr create --repo AM-Analytica/research-publications --base main --head <branch>`. The PR body should summarize the publication, list review results, and note any limitations.
-19. **Stop**. Do not merge the PR. Do not set status to `approved` or `published`. Only a human may approve and merge (POL-GIT-004, POL-GIT-005).
+#### Per-Section Cycle (repeat for each section)
+
+For each section in the order above, follow this cycle:
+
+**Step A — Propose.** The agent drafts the section and presents it to the human for review. The draft must:
+- Follow `standards/editorial-guidelines.md` (authoritative, vendor-neutral, evidence-backed)
+- Cite every factual claim with `[N]` markers; add to the reference list as needed
+- Label every capability as **conceptual**, **planned**, **implemented**, or **validated**
+- Define abbreviations at first use
+- Follow diagram standards (`standards/diagram-standards.md`) if the section includes figures
+- Follow code formatting standards (`standards/code-formatting.md`) if the section includes code
+
+**Step B — Human Review.** The human reviews the proposed section and provides one of:
+- **Approve** — the section is accepted as-is (or with minor edits the agent applies)
+- **Revise** — the human provides feedback; the agent revises and re-presents (return to Step A)
+- **Reject and redirect** — the approach is fundamentally wrong; the human redirects the agent to start the section differently
+
+**Step C — Ripple Check.** After the section is approved, the agent checks whether the new content requires changes to any **previously approved** section:
+- Does the new section introduce a claim that contradicts or refines something in an earlier section?
+- Does the new section reference a capability or component that was described differently before?
+- Does the new section add citations that should also appear in an earlier section's text?
+- Does the new section change the scope or framing such that the executive summary (when written) would need to account for it?
+
+If the ripple check finds issues, the agent **proposes** the follow-up changes to the affected sections and presents them to the human for approval (same Step A → B cycle, but scoped to the delta).
+
+If no issues are found, the agent states: "Ripple check: no changes needed to prior sections."
+
+**Step D — Commit.** After the section is approved and ripple-checked:
+- Update `manuscript.md` with the approved section content
+- Commit with conventional commit format: `feat(WP-NNN): section NN — <short description>` (POL-GIT-002)
+- Use the agent identity (POL-SEC-003)
+- Do NOT generate Word/PDF outputs yet — those are produced after all sections are complete (Phase 3)
+
+**Completion criteria for Phase 2:** All sections in the writing order are approved and committed. The manuscript is complete in Markdown. `manuscript.md` contains all approved sections.
+
+### Phase 3 — Generate Outputs and Self-Review
+
+After all sections are written and approved:
+
+5. **Run self-review (4 stages)** from `workflows/publication-review.md` using `templates/publication-review.md` as the checklist:
+   - **Technical Review** — verify technical accuracy, architecture matches design, capability labels correct, code examples syntactically valid.
+   - **Citation Verification** — verify every `[N]` has a reference entry and vice versa. Check all URLs/DOIs resolve. Confirm each source supports the claim it's cited for.
+   - **Editorial Review** — check all 9 editorial principles: authoritative tone, vendor-neutral language, evidence-backed claims, fact/hypothesis/recommendation separation, no fabricated content, explicit capability labels, limitations disclosed, consistent terminology, human review gate.
+   - **Formatting** — verify template applied correctly, typography matches `standards/publication-style.md`, code blocks are selectable text, figures are SVG/vector, `publication.yaml` is complete and valid.
+
+6. **Fix any review findings** and re-run the failed stage until it passes.
+
+7. **Generate Word document**: Populate `white-paper.docx` from the completed manuscript. MUST follow ALL design guidelines in `standards/publication-style.md` — page layout (US Letter, margins), typography (Arial fonts at specified sizes/weights/colors), header (blank), footer (`AM ANALYTICA / TECHNICAL WHITE PAPER` + page number), cover page (metadata line through status line), and code blocks (VS Code Dark+ theme, selectable text — never images). Use `templates/white-paper-v1.docx` as the base template.
+
+8. **Generate PDF document**: Render `white-paper.pdf` from the Word document (preferred) or generate to match the same design spec. MUST follow ALL design guidelines in `standards/publication-style.md` — same page layout, margins, typography, colors, header, footer, cover page, and code block styling as the Word output. Use `templates/white-paper-v1.pdf` as the reference for the expected PDF output.
+
+**Completion criteria:** All 4 review stages pass. Word and PDF outputs generated and visually consistent with the template design.
+
+### Phase 4 — Submit for Human Approval
+
+9. **Update metadata**: set `status: in-review` in `publication.yaml`. An AI agent may only set `draft` or `in-review` — never `approved` or `published`.
+10. **Update registry**: add the publication entry to `registry.yaml` under `publications:`.
+11. **Update publication index**: add a row to `publications/README.md` with the white paper title, publication ID, status, and a link to the subdirectory.
+12. **Commit** with conventional commit format: `feat(WP-NNN): finalize manuscript and outputs` with milestone footer. Use the agent identity (POL-SEC-003). Include `manuscript.md`, `white-paper.docx`, `white-paper.pdf`, and `publication.yaml` in the commit.
+13. **Push and create a PR**: `gh pr create --repo AM-Analytica/research-publications --base main --head <branch>`. The PR body should summarize the publication, list review results, and note any limitations.
+14. **Stop**. Do not merge the PR. Do not set status to `approved` or `published`. Only a human may approve and merge (POL-GIT-004, POL-GIT-005).
 
 **Completion criteria:** PR is open. Status is `in-review`. Agent has not merged or self-approved.
 

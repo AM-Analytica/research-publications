@@ -15,11 +15,12 @@ To create a white paper using this framework, follow the **[White Paper Producti
 
 1. **Clone and read** this repo (start with `AGENTS.md`, then `registry.yaml`)
 2. **Copy the templates** into a new `publications/` subdirectory
-3. **Research and write** the manuscript following the 11-section structure
-4. **Generate Word and PDF outputs** from the manuscript, following the design template
-5. **Self-review** through the 4-stage review checklist (technical, citations, editorial, formatting)
-6. **Submit a PR** for human approval
-7. **Human merges and tags** the release
+3. **Draft one section at a time** — starting with section 02 (Background), working through 03–07, then 01 (Executive summary) and 08 (Conclusion) last
+4. **Review each section** with the human before moving on — the agent proposes, the human approves/revises, and the agent checks whether prior sections need updates (ripple check)
+5. **Generate Word and PDF outputs** from the completed manuscript, following the design template
+6. **Self-review** through the 4-stage review checklist (technical, citations, editorial, formatting)
+7. **Submit a PR** for human approval
+8. **Human merges and tags** the release
 
 The guide includes inline reference material — brand palette, typography, citation format, governance rules, and a verification checklist — so an agent can produce a compliant white paper without reading every standards file first.
 
