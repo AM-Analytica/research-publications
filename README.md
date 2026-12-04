@@ -43,10 +43,12 @@ research-publications/
 │   ├── citation-standards.md
 │   ├── code-formatting.md
 │   └── publication-metadata.md
-├── templates/                 # Reusable document templates (4 files)
-│   ├── white-paper.docx       # Original Word template (preserved)
-│   ├── white-paper.md         # Markdown white paper template
-│   ├── publication.yaml       # Blank metadata template
+├── templates/                 # Reusable document templates
+│   ├── white-paper.docx       # Original Word template (preserved, source of truth)
+│   ├── white-paper-v1.docx   # Versioned Word template (copy for new publications)
+│   ├── white-paper-v1.pdf    # Versioned PDF template (matches Word design)
+│   ├── white-paper.md        # Markdown white paper template
+│   ├── publication.yaml      # Blank metadata template
 │   └── publication-review.md # Review checklist template
 ├── assets/
 │   └── branding/              # Brand palette and visual assets
@@ -74,7 +76,7 @@ research-publications/
 ### For Human Contributors
 
 1. **Read the standards** — Start with `standards/publication-style.md` for visual identity and typography, then `standards/editorial-guidelines.md` for writing requirements.
-2. **Use the templates** — Copy `templates/white-paper.md` or `templates/white-paper.docx` as your starting point.
+2. **Use the templates** — Copy `templates/white-paper.md` (Markdown), `templates/white-paper-v1.docx` (Word), or `templates/white-paper-v1.pdf` (PDF) as your starting point. The Word and PDF templates follow all design guidelines in `standards/publication-style.md`.
 3. **Create a publication metadata file** — Copy `templates/publication.yaml`, fill in the fields, and place it in your publication subdirectory under `publications/`.
 4. **Follow the workflows** — Review `workflows/` for the Research → Draft → Review → Publish lifecycle.
 5. **Check the registry** — `registry.yaml` lists all available standards, templates, and workflows with source paths.

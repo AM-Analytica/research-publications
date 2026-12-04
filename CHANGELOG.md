@@ -72,3 +72,20 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) 
 - Updated `publications/README.md` — transformed into a publication index with a table mapping white paper titles to subdirectory links, status, and version. Added expected output files (`.docx`, `.pdf`) to the directory convention.
 - Updated `README.md` repo structure tree to show expected per-publication output files (manuscript.md, white-paper.docx, white-paper.pdf).
 - Updated "Produce a White Paper" summary in README to include "Generate Word and PDF outputs" as step 4.
+
+## [1.3.0] — 2026-12-04
+
+### Added — Versioned Templates and PDF Template
+
+- Created `templates/white-paper-v1.docx` — versioned Word template (copy of the original `white-paper.docx`).
+- Created `templates/white-paper-v1.pdf` — versioned PDF template rendered to match all design guidelines in `standards/publication-style.md` (US Letter, margins, Arial typography, Charcoal/Body Text/Caption Grey colors, blank header, footer with page number, cover page, VS Code Dark+ code blocks). 11 pages.
+- Updated `registry.yaml` with versioned template entries (TPL-WP-001, TPL-WP-001-PDF, TPL-WP-001-SRC).
+
+### Changed — Explicit Design Guideline Requirements
+
+- Updated `WHITEPAPER-PRODUCTION-GUIDE.md` "Required Outputs" section to explicitly state that Word and PDF outputs MUST follow ALL design guidelines — not just text and section structure, but full visual design (page layout, margins, typography, colors, header, footer, cover page, code block styling).
+- Added "Design Guidelines (Must Follow — Not Optional)" subsection with complete inline specification.
+- Updated Phase 1 steps 3, 8-9 to reference versioned templates and explicitly require design guideline compliance.
+- Updated `publications/README.md` creation instructions to use versioned templates and explicitly require design guideline compliance.
+- Updated `README.md` repo structure tree and onboarding to reference versioned templates.
+- Updated quick reference table with versioned template copy commands.

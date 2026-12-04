@@ -42,10 +42,10 @@ publications/
 2. **Create a subdirectory** — name it after the publication identifier.
 3. **Copy the metadata template** — `cp templates/publication.yaml publications/<identifier>/publication.yaml`.
 4. **Copy the manuscript template** — `cp templates/white-paper.md publications/<identifier>/manuscript.md`.
-5. **Copy the Word template** — `cp templates/white-paper.docx publications/<identifier>/white-paper.docx`.
+5. **Copy the Word template** — `cp templates/white-paper-v1.docx publications/<identifier>/white-paper.docx`.
 6. **Fill in the metadata** — set `publication_id`, `title`, `authors`, `status: draft`, and other fields.
 7. **Write the manuscript** — follow `standards/editorial-guidelines.md` and the 11-section structure.
-8. **Generate Word and PDF outputs** — populate `white-paper.docx` from the manuscript following `standards/publication-style.md`; render `white-paper.pdf` from the Word document.
+8. **Generate Word and PDF outputs** — populate `white-paper.docx` from the manuscript following ALL design guidelines in `standards/publication-style.md` (page layout, margins, typography, colors, header, footer, cover page, code blocks). Render `white-paper.pdf` from the Word document or use `templates/white-paper-v1.pdf` as the design reference.
 9. **Follow the workflows** — `workflows/research-and-drafting.md` → `workflows/publication-review.md` → `workflows/publication-release.md`.
 10. **Update the registry** — add the publication to `registry.yaml` under `publications:`.
 11. **Update this index** — add a row to the Publication Index table above with the title, ID, status, and link.
