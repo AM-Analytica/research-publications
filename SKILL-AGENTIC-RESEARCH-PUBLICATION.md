@@ -1,6 +1,6 @@
-# White Paper Production Guide
+# Agentic Research Publication — Skill File
 
-> This file is a vendor-neutral skill/prompt that any AI agent (Hermes, ChatGPT, Claude, etc.) can follow to produce a publication-ready white paper using this framework. It is the companion to `AGENTS.md` — where `AGENTS.md` provides 9 onboarding steps, this guide provides the full end-to-end procedure with inline reference material.
+> This file is the single source of truth for producing white papers using the AM Analytica Research Publication Framework. It is a vendor-neutral skill/prompt that any AI agent — regardless of framework, LLM provider, or coding harness (Hermes, ChatGPT, Claude, Cursor, Copilot, etc.) — can follow to produce a publication-ready white paper. It replaces and supersedes the former `AGENTS.md`.
 
 ## When to Use
 
@@ -16,14 +16,30 @@ Do not use for: general writing tasks unrelated to AM Analytica publications.
 - **Repo:** `https://github.com/AM-Analytica/research-publications` (public, readable by anyone)
 - **GitHub token:** `GH_TOKEN` env var (for push/PR). The agent account `anton-amanalytica` is used for all commits (POL-SEC-003).
 - **Git identity:** `Anton (AM-Analytica Agent)` / `362946516+anton-amanalytica@users.noreply.github.com`
-- **Playbook:** `https://github.com/AM-Analytica/ai-engineering-playbook` v1.0.0 (referenced for governance — may be private; if inaccessible, follow the policies documented in `AGENTS.md`)
+- **Playbook:** `https://github.com/AM-Analytica/ai-engineering-playbook` v1.0.0 (referenced for governance — may be private; if inaccessible, follow the policies documented in this file and the governance rules below)
+
+## Onboarding (Before You Start)
+
+Before starting work on any publication, an AI agent MUST:
+
+1. **Locate this framework** — the repository root contains `registry.yaml`, `standards/`, `templates/`, `workflows/`, and `examples/`.
+2. **Read this file** — the complete end-to-end production procedure with inline reference material.
+3. **Read `registry.yaml`** — the machine-readable index of all standards, templates, workflows, and publication lifecycle states.
+4. **Load applicable standards** — the standard files referenced in `registry.yaml`:
+   - `standards/publication-style.md` — visual identity, layout, typography
+   - `standards/editorial-guidelines.md` — writing requirements
+   - `standards/diagram-standards.md` — technical illustration guidelines
+   - `standards/citation-standards.md` — citation format and verification
+   - `standards/code-formatting.md` — code block styling
+   - `standards/publication-metadata.md` — metadata schema and lifecycle states
+5. **Use the designated agent identity** — commit as `Anton (AM-Analytica Agent)` / `362946516+anton-amanalytica@users.noreply.github.com` (POL-SEC-003). Never commit under a human administrator's identity.
+6. **Report the playbook version** in all implementation reports (AI Engineering Playbook v1.0.0).
 
 ## Repository Structure (What Each File Does)
 
 ```
 research-publications/
-├── AGENTS.md                          # 9-step AI agent onboarding — READ THIS FIRST
-├── WHITEPAPER-PRODUCTION-GUIDE.md     # This file — full end-to-end production procedure
+├── SKILL-AGENTIC-RESEARCH-PUBLICATION.md # This file — the single source of truth for AI agents
 ├── registry.yaml                      # Machine-readable index of all standards/templates/workflows
 ├── standards/                         # 6 publication standards (read before writing)
 │   ├── publication-style.md           # Typography (Arial 10.5pt), margins, cover page, footer
@@ -95,7 +111,7 @@ See `standards/publication-style.md` for the complete specification and `templat
 
 ### Phase 1 — Setup
 
-1. **Clone and read** the repo. Start with `AGENTS.md` (9-step onboarding), then `registry.yaml`, then the relevant standards files.
+1. **Clone and read** the repo. Start with this file (SKILL-AGENTIC-RESEARCH-PUBLICATION.md), then `registry.yaml`, then the relevant standards files.
 2. **Create a feature branch** from `main`: `git checkout -b feat/AMA-WP-2026-NNN-short-topic`. No direct `main` commits (POL-GIT-001).
 3. **Create the publication directory**: `mkdir publications/AMA-WP-YYYY-NNN`. Copy `templates/publication.yaml`, `templates/white-paper.md`, `templates/white-paper-v1.docx` (as `white-paper.docx`), and `templates/white-paper-v1.pdf` (as `white-paper.pdf`) into it.
 4. **Fill in metadata** in `publication.yaml`: set `publication_id` (format `AMA-WP-YYYY-NNN`), `title`, `subtitle`, `authors` (with LinkedIn URLs), `status: draft`, `version: 0.1.0`, `abstract`, `keywords`. The title and abstract may be rough at this stage — they will be finalized after all sections are written.
@@ -255,7 +271,7 @@ IEEE-inspired numbered citations:
 2. **"Validated" vs "implemented"** — don't label a capability as "validated" unless a human has reviewed and approved it. Use "implemented" for built-but-unreviewed work.
 3. **Orphan duplicate files** — don't leave duplicate copies of templates in the repo. One canonical copy per file.
 4. **Missing v1.0.0 tag** — the M1 merge tag was never created. If the user asks about releases, flag this.
-5. **ai-engineering-playbook repo is 404** — referenced throughout but not publicly accessible. If an agent needs the full policy text, it may be unavailable. Work from the policies summarized in `AGENTS.md`.
+5. **ai-engineering-playbook repo is 404** — referenced throughout but not publicly accessible. If an agent needs the full policy text, it may be unavailable. Work from the policies summarized in this file.
 6. **GitHub push auth on Windows** — `git push` may hang with 401 if the token is embedded in the remote URL. Use `gh auth setup-git` first, or `git credential approve` with the token, then push with a clean remote URL.
 7. **File paths on Windows** — Python rejects MSYS `/c/Users/...` paths. Use `C:/Users/...` forward-slash format for all Python and native tool invocations.
 
