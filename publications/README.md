@@ -6,7 +6,7 @@ This directory contains published AM Analytica white papers and research publica
 
 | ID | Title | Status | Version | Directory |
 |---|---|---|---|---|
-| _No publications yet_ | | | | |
+| [AMA-WP-2026-002](./AMA-WP-2026-002/) | Generative Engine Optimization with an Agentic System | Draft | 0.1.0 | [→](./AMA-WP-2026-002/) |
 
 > When a new publication is added, append a row to this table with the publication ID, title, current status, version, and a link to the subdirectory. This index is the human-navigable table of contents — keep it current.
 

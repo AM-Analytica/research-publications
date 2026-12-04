@@ -141,7 +141,12 @@ examples:
     source: examples/sample-white-paper/manuscript.md
     metadata: examples/sample-white-paper/publication.yaml
 
-publications: []
+publications:
+  - id: AMA-WP-2026-002
+    title: "Generative Engine Optimization with an Agentic System"
+    version: "0.1.0"
+    status: draft
+    directory: publications/AMA-WP-2026-002
 
 # Publication lifecycle states (authoritative list)
 lifecycle_states:

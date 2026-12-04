@@ -1,0 +1,38 @@
+publication_id: AMA-WP-2026-002
+title: "Generative Engine Optimization with an Agentic System"
+subtitle: "From Static Heuristics to Self-Evolving Content Visibility"
+publisher: AM Analytica Inc.
+authors:
+  - name: "Anupam Mahapatra"
+    affiliation: AM Analytica Inc.
+    linkedin: "https://www.linkedin.com/in/anupammahapatra"
+  - name: "Mona Lisa Senapati"
+    affiliation: AM Analytica Inc.
+    linkedin: "https://www.linkedin.com/in/monalisa-senapati"
+publication_date: null
+version: "0.1.0"
+status: draft
+category: technical-white-paper
+abstract: >-
+  Generative Engine Optimization (GEO) is the practice of optimizing content
+  for visibility and attribution within AI-generated search responses. As
+  generative engines replace ranked link lists with synthesized summaries,
+  traditional SEO techniques are insufficient. This white paper reviews the
+  research foundation for GEO, examines the limitations of static optimization
+  heuristics, and proposes a four-layer agentic framework that adapts content
+  strategies in response to real-time generative engine feedback. The proposed
+  framework is conceptual; its components are informed by peer-reviewed
+  evidence and industry practice but have not yet been implemented as a
+  production system. Technical leaders should begin building the data and
+  entity foundations for agentic GEO now, even before production tools mature.
+keywords:
+  - generative engine optimization
+  - GEO
+  - agentic AI
+  - content visibility
+  - AI search
+  - search engine optimization
+  - LLM
+  - content strategy
+website: https://amanalytica.com
+contact: info@amanalytica.com
