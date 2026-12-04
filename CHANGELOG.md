@@ -89,3 +89,22 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) 
 - Updated `publications/README.md` creation instructions to use versioned templates and explicitly require design guideline compliance.
 - Updated `README.md` repo structure tree and onboarding to reference versioned templates.
 - Updated quick reference table with versioned template copy commands.
+
+## [1.4.0] — 2026-12-04
+
+### Changed — Section-by-Section Iterative Workflow
+
+Replaced the monolithic "write all 11 sections in one go" approach with an iterative, human-in-the-loop section-by-section workflow:
+
+- **Phase 1 (Setup):** Clone, branch, copy templates, fill metadata (rough). No writing yet.
+- **Phase 2 (Section-by-Section Drafting):** For each section in a specified writing order:
+  - **Step A — Propose:** Agent drafts the section and presents it for review
+  - **Step B — Human Review:** Human approves, requests revisions, or rejects and redirects
+  - **Step C — Ripple Check:** Agent checks whether the new content requires changes to any previously approved section; if so, proposes those changes for human approval
+  - **Step D — Commit:** Section committed individually with conventional commit format
+- **Phase 3 (Generate Outputs and Self-Review):** After all sections are approved, run the 4-stage review and generate Word/PDF outputs
+- **Phase 4 (Submit):** Open PR for human approval
+
+**Section writing order:** 02 → 03 → 04 → 05 → 06 → 07 → 09 → 01 → 08 → About. The executive summary (01) and conclusion (08) are written last because they depend on all body sections.
+
+This approach conserves tokens, catches direction issues early before they compound, and ensures each section builds on approved prior content with a ripple-check mechanism to prevent drift.
