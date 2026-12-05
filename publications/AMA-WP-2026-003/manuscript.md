@@ -171,7 +171,51 @@ Existing commercial GEO platforms — Profound, Otterly.ai, Peec AI, Ahrefs Bran
 
 We do not invent market demand, willingness to pay, revenue projections, or customer traction. The commercial viability of a local-first GEO offering is a hypothesis requiring validation through customer discovery and market testing.
 
-## 05 / Technical architecture
+## 05 / Proposed approach and methodology
+
+### The agentic GEO platform concept
+
+The proposed AM Analytica Agentic GEO Platform is an intelligence and optimization layer that operates on top of existing digital discovery ecosystems. The platform is **conceptual** — no production implementation exists. It is designed to help businesses answer:
+
+1. Can generative search systems discover my business?
+2. How accurately do they represent my products and services?
+3. Which customer questions result in my business being mentioned?
+4. Which competitors appear in relevant responses?
+5. Which information sources influence these observations?
+6. What business information is missing or inconsistent?
+7. Which improvements should be prioritized?
+8. Are approved improvements producing measurable outcomes?
+
+### Continuous GEO methodology
+
+The proposed platform follows a 10-step continuous GEO methodology:
+
+1. **Business discovery and onboarding** — intake business identity, offerings, service area, and digital presence
+2. **Verified business knowledge acquisition** — collect and verify business facts (products, hours, contact, certifications) from authoritative sources
+3. **Customer-intent discovery** — identify the questions local customers ask that should surface the business in AI responses
+4. **AI visibility benchmarking** — query multiple generative engines with curated prompt sets and measure whether the business appears, is cited, and is accurately represented
+5. **Technical and content assessment** — audit website crawlability, structured data, entity markup, and content completeness
+6. **Competitive intelligence** — evaluate which competitors appear in relevant AI responses and identify visibility gaps
+7. **Optimization strategy** — prioritize content improvements based on visibility gaps, competitor presence, and business value
+8. **Evidence-backed recommendations** — produce specific, actionable content changes with supporting evidence
+9. **Human approval and authorized implementation** — a human reviews and approves all recommendations before any changes are published
+10. **Continuous monitoring and evaluation** — re-measure visibility after implementation, detect information drift, and trigger reassessment
+
+This methodology distinguishes itself from traditional SEO auditing in three ways: it is continuous (not one-time), multi-platform (not Google-only), and citation-focused (not rank-focused) [1], [21].
+
+### Commercial business architecture
+
+The customer-facing operating model spans acquisition through recurring service delivery. Potential offerings include:
+
+- **One-time GEO assessment** — a baseline visibility audit with prioritized recommendations
+- **Recurring AI visibility monitoring** — monthly visibility measurement across supported platforms
+- **Managed GEO optimization** — ongoing content improvement with human review and implementation
+- **Industry-specific assessment packages** — vertical-specialized assessments (e.g., HVAC, dental, hospitality)
+- **Agency partnerships and white-label services** — GEO capabilities for local marketing agencies
+
+Principal cost drivers include AI inference and search API usage, website crawling and data acquisition, customer onboarding, human review effort, data storage and monitoring, customer support, and infrastructure maintenance. A conceptual unit-economics model would evaluate cost per assessment, assessment frequency, human effort per assessment, and subscription revenue. Any illustrative calculations in the manuscript would be clearly labeled as assumptions — not actual commercial results.
+
+## 06 / Technical architecture
 
 [Insert a vector architecture diagram here. Use white or light grey nodes, charcoal labels and restrained yellow accents.]
 
