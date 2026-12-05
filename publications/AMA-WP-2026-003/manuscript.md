@@ -16,15 +16,11 @@ Draft • Version 0.1.0
 
 ## 01 / Executive summary
 
-[Summarize the problem, research contribution, proposed approach and principal findings. Distinguish demonstrated results from intended capabilities.]
+The internet is undergoing an evolution in how information, businesses, products, and services are discovered. Traditional search engines retrieve and rank documents; emerging generative search experiences powered by large language models (LLMs) can interpret customer intent, retrieve information from multiple sources, synthesize answers, and recommend businesses within conversational interfaces [1], [2]. This shift is not a replacement of traditional search but an extension of it: generative engines (GEs) build on the same web infrastructure but change what visibility means — from ranking on a results page to being included, cited, and accurately represented within a synthesized answer [1].
 
-### Scope and contribution
+Generative Engine Optimization (GEO) is the practice of optimizing content for visibility and attribution within AI-generated search responses [1]. As GEs capture a growing share of informational queries, the expertise, tooling, and continuous monitoring required to operationalize GEO may create barriers for small and medium-sized businesses (SMBs) that lack the resources of enterprise marketing teams. Existing GEO platforms — Profound, Otterly.ai, Semrush AI Visibility, and others — are priced and designed for enterprise budgets and workflows [32], [33], [35], leaving a gap at the local and SMB level.
 
-[Define the audience, scope and boundaries.]
-
-### Evidence and maturity
-
-[State whether this is conceptual research, a prototype, validated implementation or production deployment.]
+This white paper investigates whether agentic AI — autonomous systems that dynamically plan, execute, and refine tasks using LLMs [3], [26] — can reduce these barriers through intelligent automation, and whether a boutique technology firm can establish a viable commercial offering by concentrating on geographically bounded markets and specialized industry segments. The proposed contribution of AM Analytica is a local-first, human-governed Agentic GEO Platform — a **conceptual** framework and commercial hypothesis that requires validation. No production implementation exists. The platform is designed for the Durham Region and Greater Toronto Area (GTA) in Ontario, Canada, as an illustrative initial market [28], [30].
 
 ## 02 / Background and problem statement
 
