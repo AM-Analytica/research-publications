@@ -70,7 +70,26 @@ unrelated to the AM Analytica publication framework.
 - **Git identity:** `Anton (AM-Analytica Agent)` /
   `362946516+anton-amanalytica@users.noreply.github.com`
 - Read `registry.yaml` first for the machine-readable index of all standards,
-  templates, and workflows in the repository.
+  templates, and skills in the repository.
+
+## Publication Request Templates
+
+This skill supports a two-layer prompt system:
+
+- **`references/PUBLICATION-REQUEST-TEMPLATE.md`** — a fillable template that
+  specifies *what* to produce (title, thesis, content requirements, research
+  requirements, visuals). A human or a meta-prompt LLM fills it in; the
+  executing agent consumes it alongside this skill.
+- **`references/META-PROMPT.md`** — a meta-prompt that an LLM (ChatGPT,
+  Claude, etc.) uses to *design* a publication request from a topic and notes.
+  The output is a completed request template that an executing agent then runs.
+- **`references/WORKFLOW-DIAGRAM.md`** — a visual flow diagram showing the
+  end-to-end process from topic to published white paper, including all review
+  cycles and governance gates.
+
+The publication request defines *what* to produce. This skill and the
+repository's `AGENTS.md` define *how* to produce it. Do not duplicate
+repository governance in the publication request.
 
 ## Repository Layout (reference, do not inline)
 

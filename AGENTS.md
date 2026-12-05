@@ -49,7 +49,7 @@ research-publications/
 
 | Skill | Location | When to Use |
 |---|---|---|
-| `generate-whitepaper` | `.agents/skills/generate-whitepaper/SKILL.md` | End-to-end production of a new white paper (research, draft, review, build, submit) |
+| `generate-whitepaper` | `.agents/skills/generate-whitepaper/SKILL.md` | End-to-end production of a new white paper (research, draft, review, build, submit). Includes `references/PUBLICATION-REQUEST-TEMPLATE.md` (fillable prompt), `references/META-PROMPT.md` (LLM prompt designer), and `references/WORKFLOW-DIAGRAM.md` (visual flow diagram with all review cycles). |
 | `validate-citations` | `.agents/skills/validate-citations/SKILL.md` | Verify citations in an existing manuscript (check [N] markers, URLs, DOIs, source claims) |
 | `build-publication` | `.agents/skills/build-publication/SKILL.md` | Generate Word (.docx) and PDF (.pdf) outputs from a completed manuscript |
 | `validate-publication` | `.agents/skills/validate-publication/SKILL.md` | Run the 4-stage review (technical, citation, editorial, formatting) on a draft manuscript |

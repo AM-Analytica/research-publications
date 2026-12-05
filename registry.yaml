@@ -26,6 +26,10 @@ skills:
       Use when producing a new white paper from start to finish.
     status: active
     source: .agents/skills/generate-whitepaper/SKILL.md
+    references:
+      - .agents/skills/generate-whitepaper/references/PUBLICATION-REQUEST-TEMPLATE.md
+      - .agents/skills/generate-whitepaper/references/META-PROMPT.md
+      - .agents/skills/generate-whitepaper/references/WORKFLOW-DIAGRAM.md
 
   - id: SKL-WP-002
     name: validate-citations

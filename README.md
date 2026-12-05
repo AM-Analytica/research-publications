@@ -67,6 +67,8 @@ Run the `validate-publication` skill to execute the 4-stage review:
 
 ### Customizable Prompt Template
 
+The repository uses a two-layer prompt system with an end-to-end flow from topic to published white paper. See the **[Workflow Diagram](.agents/skills/generate-whitepaper/references/WORKFLOW-DIAGRAM.md)** for a visual overview of the full process including all review cycles.
+
 Adapt the following template for your own publication requirements:
 
 ```

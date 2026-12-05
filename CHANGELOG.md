@@ -174,3 +174,18 @@ to the corresponding Agent Skill or governance section:
   references from repo layout and self-review step
 - `examples/sample-white-paper/manuscript.md` — updated evaluation
   references
+
+## [2.2.0] — 2026-12-04
+
+### Added — Publication Request Template, Meta-Prompt, and Workflow Diagram
+
+Two-layer prompt system: the publication request defines *what* to produce;
+the repository governance defines *how* to produce it.
+
+- **Created `.agents/skills/generate-whitepaper/references/PUBLICATION-REQUEST-TEMPLATE.md`** — a fillable template with 9 sections (Repository and Skill Activation, Publication Inputs, Central Thesis, Content Requirements, Research Requirements, Visual Requirements, Source Material, Additional Requirements, Execution Workflow). The content section structure refines the repository's 11-section template rather than replacing it. Includes publication metadata fields (ID, category, keywords, version) and human reviewer field.
+- **Created `.agents/skills/generate-whitepaper/references/META-PROMPT.md`** — a meta-prompt for ChatGPT/Claude that takes a topic and notes, and generates a completed publication request template. The output is then given to an executing agent.
+- **Created `.agents/skills/generate-whitepaper/references/WORKFLOW-DIAGRAM.md`** — a visual ASCII flow diagram showing the end-to-end process from user topic to published white paper. Explicitly shows all review cycles: section review (per-section human approval), ripple check (cross-section consistency), 4-stage self-review (technical, citation, editorial, formatting), and human approval gate (PR review, squash merge, tag). Includes a quick-reference table of all review cycles and a governance gates summary.
+- **Updated `generate-whitepaper/SKILL.md`** — added "Publication Request Templates" section explaining the two-layer system and referencing all three reference files.
+- **Updated `AGENTS.md`** — skill table updated to mention the references.
+- **Updated `README.md`** — "Customizable Prompt Template" section references the workflow diagram.
+- **Updated `registry.yaml`** — added `references` to the generate-whitepaper skill entry.
