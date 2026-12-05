@@ -75,6 +75,8 @@ The repository uses a two-layer prompt system:
 
 The publication request defines *what* to produce. The repository's `AGENTS.md` and Agent Skills define *how* to produce it. This separation ensures the prompt never duplicates or conflicts with repository governance.
 
+For a visual overview of the full end-to-end flow including all review cycles, see the **[Workflow Diagram](.agents/skills/generate-whitepaper/references/workflow-diagram.svg)** (text fallback: `references/WORKFLOW-DIAGRAM.md`).
+
 **Quick start — copy this into any AI agent:**
 
 ```

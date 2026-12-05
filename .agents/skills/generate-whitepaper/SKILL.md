@@ -75,6 +75,10 @@ This skill supports two prompt layers:
   Claude, etc.) uses to *design* a publication request from a topic and notes.
   The output is a completed `PUBLICATION-REQUEST-TEMPLATE.md` prompt that an
   executing agent then runs.
+- **`references/WORKFLOW-DIAGRAM.md`** — a text flow diagram (with an SVG
+  version at `references/workflow-diagram.svg`) showing the end-to-end process
+  from topic to published white paper, including all review cycles and
+  governance gates.
 
 The publication request template defines *what* to produce. This skill and the
 repository's `AGENTS.md` define *how* to produce it. Do not duplicate
