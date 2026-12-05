@@ -219,43 +219,74 @@ Principal cost drivers include AI inference and search API usage, website crawli
 
 [Insert a vector architecture diagram here. Use white or light grey nodes, charcoal labels and restrained yellow accents.]
 
-**Figure 1.** [Descriptive figure caption and source.]
+**Figure 1.** Proposed AM Analytica Agentic GEO Platform reference architecture — customer experience, data acquisition, business knowledge, agentic intelligence, shared services, governance, and continuous feedback. Solid borders indicate implemented capabilities; dashed borders indicate planned capabilities.
 
-### Technical specification
+The platform architecture is organized into seven layers, each with defined responsibilities:
 
-[Describe interfaces, components, workflows and implementation details.]
+### Customer experience layer
 
-```yaml
-version: "1.0"
-status: proposed
-components:
-  - name: example
-    enabled: true
-```
+The customer-facing interface includes an onboarding portal, business profile management, an AI visibility dashboard, assessment reports, optimization recommendations, an approval interface for human review, and historical performance reporting.
 
-**Listing 1.** Illustrative YAML configuration.
+### Data acquisition layer
 
-### Comparison table
+Data sources include website crawling and content extraction, business listings and authorized profile integrations (e.g., Google Business Profile), search engine reporting (e.g., Google Search Console), permitted AI-search interfaces, web analytics, competitor information, customer-supplied business data, and publicly available market intelligence. Integration restrictions and authorization requirements vary by platform: some offer official APIs; others require manual or third-party data access [17], [14], [15].
 
-| Component | Purpose | Status |
-|---|---|---|
-| [Component] | [Description] | [Planned / validated] |
+### Business knowledge and evidence layer
 
-**Table 1.** [Descriptive caption.]
+This layer maintains a verified digital representation of each business: identity, products and services, geographic coverage, operating hours, contact information, certifications, differentiating attributes, website content, and relevant public sources. Source provenance and information freshness are tracked to ensure the knowledge base reflects the current state of the business.
 
-## 06 / Evaluation and findings
+Whether to use structured databases, document stores, vector retrieval, or knowledge graphs depends on scale and query patterns. The architecture avoids unnecessary complexity at the MVP stage; a structured database with entity-relationship modeling may suffice initially.
+
+### Agentic intelligence layer
+
+The agentic layer is the core of the platform. Nine specialized agents are coordinated by an Orchestrator:
+
+| Agent | Responsibility | Inputs | Outputs |
+|---|---|---|---|
+| Orchestrator | Coordinates workflows, state, scheduling, policy enforcement | Task queue, agent status | Execution plan, status updates |
+| Business Intelligence | Maintains verified business knowledge | Business data, GBP, website content | Verified business profile |
+| Intent Discovery | Identifies customer questions and local search intent | Industry, geography, query patterns | Curated intent library |
+| AI Visibility | Evaluates mentions, citations, representation across engines | Intent library, AI search results | Visibility scores, gap reports |
+| Technical Audit | Analyzes crawlability, structured data, metadata | Website, GBP, sitemaps | Technical assessment report |
+| Competitive Intelligence | Evaluates competitors and differentiation | Competitor data, AI search results | Competitive visibility analysis |
+| Strategy | Consolidates findings, develops recommendations | All agent outputs | Prioritized optimization plan |
+| Content Optimization | Produces evidence-backed content proposals | Strategy output, business knowledge | Content change recommendations |
+| Validation | Checks accuracy, provenance, policy compliance | Content proposals, business facts | Validation report (pass/fail) |
+| Monitoring | Measures outcomes, detects drift, triggers reassessment | Post-implementation AI search results | Performance delta, drift alerts |
+
+**Table 4.** Agent responsibilities, inputs, and outputs.
+
+Per Anthropic's guidance [26], the architecture must justify agentic complexity. The Orchestrator and Validation agents require genuine autonomous decision-making; other agents may begin as deterministic workflows and evolve toward autonomy as the platform matures. The key question is not whether agents are technically possible but whether they are simpler than the alternative [26].
+
+### Shared platform services
+
+Cross-cutting services include a centralized LLM gateway for model routing and provider abstraction, a tool registry, workflow state management, agent memory, knowledge retrieval, scheduling, observability, token and cost management, evaluation frameworks, security and access controls, multi-tenant isolation, and audit logging.
+
+### Governance and execution layer
+
+All content modifications require human-in-the-loop approval. The governance layer enforces: verified business facts before changes, authorized publishing mechanisms, change management with rollback capability, customer consent for all modifications, content provenance tracking, prompt injection protection, separation of customer data, and least-privilege access controls [27]. Recommendations become approved changes only after human review — the agent proposes, the human disposes.
+
+### Continuous feedback architecture
+
+Monitoring results feed back into the business knowledge layer and orchestration workflows. One-time assessments establish a baseline; recurring optimizations track changes over time, detect information drift, and trigger reassessment when visibility degrades.
+
+## 07 / Practical application: illustrative use case
+
+[Describe the practical application and illustrative use case.]
+
+## 08 / Evaluation and measurement framework
 
 [Describe methods, evidence, metrics and results. If evaluation is pending, state the planned validation approach.]
 
-## 07 / Limitations and future work
+## 09 / Risks, limitations, and future work
 
 [Document assumptions, risks, unresolved questions and next steps.]
 
-## 08 / Conclusion
+## 10 / Conclusion
 
 [Restate the contribution and practical implications without overstating evidence.]
 
-## 09 / References
+## 11 / References
 
 [1] P. Aggarwal, V. Murahari, T. Rajpurohit, A. Kalyan, K. Narasimhan, and A. Deshpande. "GEO: Generative Engine Optimization." In Proceedings of the 30th ACM SIGKDD Conference on Knowledge Discovery and Data Mining (KDD '24), pages 5–16. August 2024. https://doi.org/10.1145/3637528.3671900.
 
