@@ -67,7 +67,15 @@ Run the `validate-publication` skill to execute the 4-stage review:
 
 ### Customizable Prompt Template
 
-Adapt the following template for your own publication requirements:
+The repository uses a two-layer prompt system:
+
+1. **Publication Request Template** (`.agents/skills/generate-whitepaper/references/PUBLICATION-REQUEST-TEMPLATE.md`) — a fillable template that specifies *what* to produce: title, thesis, content requirements, research requirements, visuals, and execution mode. Fill it in yourself, or use the meta-prompt below to have an LLM generate it from a topic.
+
+2. **Meta-Prompt** (`.agents/skills/generate-whitepaper/references/META-PROMPT.md`) — a prompt you give to ChatGPT, Claude, or any capable LLM. It takes a topic and your notes, and generates a completed publication request template. The output is then given to an executing agent (Hermes, Cursor, Codex, etc.) that consumes the repository.
+
+The publication request defines *what* to produce. The repository's `AGENTS.md` and Agent Skills define *how* to produce it. This separation ensures the prompt never duplicates or conflicts with repository governance.
+
+**Quick start — copy this into any AI agent:**
 
 ```
 Consume the following repository:
@@ -78,16 +86,12 @@ Read the root AGENTS.md file to understand the repository purpose, governance, s
 
 Discover the available Agent Skills in .agents/skills/ and activate the generate-whitepaper skill.
 
-Generate a professional technical white paper using the following inputs:
+Read the publication request template at .agents/skills/generate-whitepaper/references/PUBLICATION-REQUEST-TEMPLATE.md and fill it in using the following inputs:
+
 - Title: [Your title]
 - Target audience: [Your audience]
 - Objective: [Your objective]
-- Publisher: AM Analytica Inc.
-- Target length: [Word count range]
-- Tone: [Authoritative, analytical, practical, etc.]
-- Research requirements: [Specific sources, domains, or methodologies to use]
-- Visual requirements: [Diagrams, tables, or visual elements needed]
-- Additional requirements: [Any other specific requirements]
+- Topic and initial notes: [Your topic and requirements]
 
 Follow all repository-defined publication standards, branding guidelines, research requirements and templates.
 
@@ -96,6 +100,22 @@ Use the repository existing build and validation mechanisms to generate the fina
 Do not fabricate citations or research findings.
 
 Report all validation results and provide the final publication artifacts.
+```
+
+**To design a publication prompt from a topic** (for ChatGPT, Claude, etc.):
+
+```
+Read the meta-prompt at .agents/skills/generate-whitepaper/references/META-PROMPT.md from the following repository:
+
+https://github.com/AM-Analytica/research-publications
+
+Use it to design a publication prompt for the following topic:
+
+[INSERT TOPIC]
+
+My initial thoughts and requirements are:
+
+[INSERT IDEAS, NOTES, OBJECTIVES, AND REQUIREMENTS]
 ```
 
 ## Repository Structure

@@ -63,6 +63,23 @@ standards, and PR submission for human approval.
 **Do not use for:** general technical writing, blog posts, or any content
 unrelated to the AM Analytica publication framework.
 
+## Publication Request Templates
+
+This skill supports two prompt layers:
+
+- **`references/PUBLICATION-REQUEST-TEMPLATE.md`** — a fillable template that
+  specifies *what* to produce (title, thesis, content requirements, research
+  requirements, visuals). A human or a meta-prompt LLM fills it in; the
+  executing agent consumes it alongside this skill.
+- **`references/META-PROMPT.md`** — a meta-prompt that an LLM (ChatGPT,
+  Claude, etc.) uses to *design* a publication request from a topic and notes.
+  The output is a completed `PUBLICATION-REQUEST-TEMPLATE.md` prompt that an
+  executing agent then runs.
+
+The publication request template defines *what* to produce. This skill and the
+repository's `AGENTS.md` define *how* to produce it. Do not duplicate
+repository governance in the publication request.
+
 ## Prerequisites
 
 - **Repo:** `https://github.com/AM-Analytica/research-publications`
