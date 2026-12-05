@@ -346,7 +346,43 @@ Before-and-after observations alone do not constitute proof of causation. Confou
 
 ## 09 / Risks, limitations, and future work
 
-[Document assumptions, risks, unresolved questions and next steps.]
+### Risks and limitations
+
+1. **AI hallucinations and citation inaccuracy.** Generative search engines produce factually incorrect responses with concerning frequency [4], [22]. Any GEO platform depends on the reliability of the engines it monitors, and that reliability is not guaranteed.
+
+2. **Non-deterministic responses.** LLM outputs vary across runs, making measurement noisy. The same query may produce different results on different occasions [4], [22].
+
+3. **Search algorithm opacity.** GE architectures are black-box; the platform cannot directly inspect how engines rank or select sources [1].
+
+4. **Platform-specific differences.** Each GE has different citation practices, local search behavior, and API availability [17], [14], [15]. Optimization tactics may not generalize across engines [1].
+
+5. **Restricted API access.** Consumer-facing AI search products may not expose the same responses via API. LLM API responses may not faithfully reproduce what a consumer sees in a browser [22].
+
+6. **Data acquisition and inference costs.** Continuous monitoring across multiple engines requires significant LLM API usage. Cost may be prohibitive at SMB price points.
+
+7. **Commercial uncertainty.** No validated demand research exists for local GEO services. The commercial hypothesis is untested.
+
+8. **Privacy and regulatory obligations.** Automated content modification for businesses may raise privacy and advertising compliance concerns under PIPEDA, CASL, or equivalent regulations [27].
+
+9. **Prompt injection and content manipulation.** The platform must protect against adversarial inputs designed to manipulate AI responses [27].
+
+10. **Fabricated reviews and artificial authority.** GEO tactics could be abused to create fake reviews or manipulate AI perception. The governance layer must enforce ethical boundaries [27].
+
+11. **Overdependence on proprietary scoring.** A composite index like the GVI is only as reliable as its underlying weights, which are unvalidated [1].
+
+12. **Whether conventional SEO plus periodic AI visibility assessments might be more commercially appropriate.** A fully autonomous agentic platform may be premature. A hybrid model — traditional SEO service augmented with periodic AI visibility reporting — may be a more viable initial offering.
+
+### Implementation roadmap
+
+| Phase | Objective | Key deliverables | Dependencies | Risks | Acceptance criteria |
+|---|---|---|---|---|---|
+| 1. Market validation | Validate demand for local GEO | Customer discovery interviews, competitor analysis, data source audit | Local business access | No demand found | 10+ validated customer conversations |
+| 2. GEO assessment MVP | Manual assessment capability | Onboarding, GBP audit, intent library, visibility testing, human-reviewed reports | Manual workflow, 1–3 pilot clients | Low signal-to-noise | 3 completed assessments, client feedback |
+| 3. Agentic intelligence | Automate assessment workflow | Orchestration, competitive intel, recommendation generation, validation, repeatable evaluation | LLM API access, tooling | Agent quality, cost | 80%+ automated assessment steps |
+| 4. Commercial platform | Multi-tenant SaaS | Customer portal, recurring assessments, dashboards, approval workflows, cost tracking | Infrastructure, billing | Scaling costs | 20+ paying clients, positive unit economics |
+| 5. Controlled expansion | Scale to new verticals and regions | Industry templates, regional playbooks, validated economics | Validated Phase 4 metrics | Over-expansion | Profitable expansion to 2nd region or vertical |
+
+**Table 6.** Implementation roadmap with phased objectives, deliverables, dependencies, risks, and acceptance criteria.
 
 ## 10 / Conclusion
 
