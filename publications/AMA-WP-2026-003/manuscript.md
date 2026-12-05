@@ -308,7 +308,41 @@ All observations in this use case are hypothetical. No actual customer data, mea
 
 ## 08 / Evaluation and measurement framework
 
-[Describe methods, evidence, metrics and results. If evaluation is pending, state the planned validation approach.]
+### Proposed metrics
+
+| Metric | Definition | Denominator | Collection method | Limitation |
+|---|---|---|---|---|
+| Business mention rate | Percentage of queries where the business appears | Total queries tested | Prompt AI engines, count mentions | Response variability |
+| Recommendation inclusion rate | Percentage of queries where the business is recommended | Total queries tested | Prompt AI engines, count recommendations | "Recommendation" definition varies by platform |
+| Citation rate | Percentage of AI responses citing the business | Total AI responses | Parse citations in responses | Citation accuracy varies [4], [22] |
+| Citation accuracy | Percentage of citations correctly attributing the business | Total citations | Human evaluation | Labor-intensive |
+| Representation accuracy | Percentage of business attributes correctly described | Total attributes assessed | Human or LLM evaluation | Requires ground-truth baseline |
+| Intent coverage | Percentage of relevant queries producing a mention | Relevant query set | Intent discovery + visibility testing | Intent set is curated per industry |
+| Competitive visibility | Mention rate vs. competitors | Competitor set | Same prompts across competitors | Competitor selection bias |
+| AI referral traffic | Visits attributed to AI platforms | Analytics (GA4) | UTM/referrer tracking | Attribution is imprecise |
+| Cost per assessment | Total cost divided by assessments performed | Operating cost | Financial tracking | Overhead allocation |
+| Human review effort | Hours per assessment | Time tracking | Manual logging | Subjective |
+
+**Table 5.** Proposed GEO evaluation metrics with definitions, denominators, collection methods, and limitations.
+
+### Generative Visibility Index (GVI)
+
+The AM Analytica Generative Visibility Index (GVI) is a **proposed** composite metric combining mention rate, citation accuracy, representation accuracy, and intent coverage into a single score for executive reporting. The weights assigned to each component are **unvalidated design assumptions** — they would require empirical calibration before deployment.
+
+Whether a composite index is more useful than reporting individual metrics separately is an open question. Individual metrics are more actionable (they tell the business exactly what to fix); a composite score is more reportable (it provides a single number for executive dashboards). The platform would offer both.
+
+### Experimental methodology
+
+To test whether GEO interventions improve visibility, we propose an A/B-style comparison:
+
+- **Treatment group:** GEO-optimized businesses vs. **control group:** non-optimized businesses in the same industry and geography
+- **Design:** same query set, multiple time periods, minimum 3-month baseline before intervention
+- **Sampling:** stratified by query type (informational, transactional, local-intent), 30+ queries per stratum, 5+ repetitions per query
+- **Platform coverage:** test across 3+ generative engines (ChatGPT, Perplexity, Google AI Overviews)
+- **Statistical analysis:** paired comparisons, confidence intervals, effect sizes — not just percentage changes
+- **Temporal tracking:** monthly measurement to detect drift; minimum 6-month post-intervention tracking
+
+Before-and-after observations alone do not constitute proof of causation. Confounding factors — seasonality, competitor changes, platform algorithm updates — must be controlled for [1], [4].
 
 ## 09 / Risks, limitations, and future work
 
