@@ -1,0 +1,205 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 1400" width="900" height="1400" font-family="Arial, sans-serif">
+
+  <!-- Background -->
+  <rect width="900" height="1400" fill="#FFFFFF"/>
+
+  <!-- ============ TITLE ============ -->
+  <text x="450" y="40" text-anchor="middle" font-size="20" font-weight="bold" fill="#161616">Publication Workflow — From Topic to Published White Paper</text>
+  <text x="450" y="62" text-anchor="middle" font-size="12" fill="#595959">AM Analytica Research Publication Framework</text>
+
+  <!-- ============ STEP 1: DESIGN THE PUBLICATION REQUEST ============ -->
+  <rect x="50" y="90" width="800" height="200" rx="8" fill="#FFFFFF" stroke="#161616" stroke-width="1.5"/>
+  <text x="450" y="118" text-anchor="middle" font-size="16" font-weight="bold" fill="#161616">Step 1 — Design the Publication Request</text>
+
+  <!-- Option A box -->
+  <rect x="80" y="140" width="340" height="70" rx="6" fill="#FFFFFF" stroke="#161616" stroke-width="1" stroke-dasharray="4,4"/>
+  <text x="250" y="162" text-anchor="middle" font-size="13" font-weight="bold" fill="#161616">Option A: Fill the template directly</text>
+  <text x="250" y="182" text-anchor="middle" font-size="11" fill="#303030">Copy PUBLICATION-REQUEST-TEMPLATE.md</text>
+  <text x="250" y="198" text-anchor="middle" font-size="11" fill="#303030">Fill in title, thesis, content, research, visuals</text>
+
+  <!-- Option B box -->
+  <rect x="480" y="140" width="340" height="70" rx="6" fill="#F2D64B" stroke="#161616" stroke-width="1.5"/>
+  <text x="650" y="162" text-anchor="middle" font-size="13" font-weight="bold" fill="#161616">Option B: Use the meta-prompt (ChatGPT/Claude)</text>
+  <text x="650" y="182" text-anchor="middle" font-size="11" fill="#303030">Give META-PROMPT.md + topic + notes to an LLM</text>
+  <text x="650" y="198" text-anchor="middle" font-size="11" fill="#303030">LLM generates a completed request template</text>
+
+  <!-- Arrow from both options down -->
+  <line x1="250" y1="210" x2="250" y2="240" stroke="#161616" stroke-width="1.5"/>
+  <line x1="650" y1="210" x2="650" y2="240" stroke="#161616" stroke-width="1.5"/>
+  <line x1="250" y1="240" x2="650" y2="240" stroke="#161616" stroke-width="1.5"/>
+  <polygon points="450,240 444,234 456,234" fill="#161616"/>
+  <line x1="450" y1="240" x2="450" y2="258" stroke="#161616" stroke-width="1.5"/>
+  <polygon points="450,262 444,254 456,254" fill="#161616"/>
+
+  <!-- Output of Step 1 -->
+  <rect x="250" y="265" width="400" height="25" rx="4" fill="#161616"/>
+  <text x="450" y="282" text-anchor="middle" font-size="12" font-weight="bold" fill="#FFFFFF">Completed Publication Request Prompt</text>
+
+  <!-- ============ STEP 2: EXECUTE ============ -->
+  <rect x="50" y="310" width="800" height="680" rx="8" fill="#FFFFFF" stroke="#161616" stroke-width="1.5"/>
+  <text x="450" y="338" text-anchor="middle" font-size="16" font-weight="bold" fill="#161616">Step 2 — Execute (Any AI Agent: Hermes, Cursor, Codex, etc.)</text>
+
+  <!-- 2a: Clone & read -->
+  <rect x="80" y="358" width="740" height="55" rx="6" fill="#F5F5F5" stroke="#161616" stroke-width="1"/>
+  <text x="450" y="378" text-anchor="middle" font-size="13" font-weight="bold" fill="#161616">2a. Clone &amp; Read the Repository</text>
+  <text x="450" y="398" text-anchor="middle" font-size="11" fill="#303030">Read AGENTS.md → registry.yaml → Discover .agents/skills/ → Activate generate-whitepaper</text>
+
+  <!-- Arrow down -->
+  <line x1="450" y1="413" x2="450" y2="428" stroke="#161616" stroke-width="1.5"/>
+  <polygon points="450,432 444,424 456,424" fill="#161616"/>
+
+  <!-- 2b: Phase 1 — Setup -->
+  <rect x="80" y="435" width="740" height="55" rx="6" fill="#F5F5F5" stroke="#161616" stroke-width="1"/>
+  <text x="450" y="455" text-anchor="middle" font-size="13" font-weight="bold" fill="#161616">Phase 1 — Setup</text>
+  <text x="450" y="475" text-anchor="middle" font-size="11" fill="#303030">Create feature branch (POL-GIT-001) → Copy templates → Fill publication.yaml (status: draft)</text>
+
+  <!-- Arrow down -->
+  <line x1="450" y1="490" x2="450" y2="505" stroke="#161616" stroke-width="1.5"/>
+  <polygon points="450,509 444,501 456,501" fill="#161616"/>
+
+  <!-- 2c: Phase 2 — Section-by-Section Drafting (ITERATIVE) -->
+  <rect x="80" y="515" width="740" height="260" rx="6" fill="#F2D64B" stroke="#161616" stroke-width="1.5" opacity="0.15"/>
+  <rect x="80" y="515" width="740" height="260" rx="6" fill="none" stroke="#161616" stroke-width="1.5"/>
+  <text x="450" y="540" text-anchor="middle" font-size="14" font-weight="bold" fill="#161616">Phase 2 — Section-by-Section Drafting (Iterative)</text>
+  <text x="450" y="558" text-anchor="middle" font-size="11" fill="#595959">Section order: 02 → 03 → 04 → 05 → 06 → 07 → 09 → 01 → 08 → About</text>
+
+  <!-- Per-section cycle: 4 boxes in a cycle -->
+  <!-- Step A: Propose -->
+  <rect x="110" y="580" width="160" height="50" rx="6" fill="#FFFFFF" stroke="#161616" stroke-width="1"/>
+  <text x="190" y="600" text-anchor="middle" font-size="12" font-weight="bold" fill="#161616">Step A — Propose</text>
+  <text x="190" y="618" text-anchor="middle" font-size="10" fill="#303030">Agent drafts section,</text>
+  <text x="190" y="630" text-anchor="middle" font-size="10" fill="#303030">presents to human</text>
+
+  <!-- Arrow A→B -->
+  <line x1="270" y1="605" x2="320" y2="605" stroke="#161616" stroke-width="1.5"/>
+  <polygon points="324,605 316,601 316,609" fill="#161616"/>
+
+  <!-- Step B: Human Review -->
+  <rect x="330" y="580" width="160" height="50" rx="6" fill="#FFFFFF" stroke="#161616" stroke-width="1"/>
+  <text x="410" y="600" text-anchor="middle" font-size="12" font-weight="bold" fill="#161616">Step B — Human Review</text>
+  <text x="410" y="618" text-anchor="middle" font-size="10" fill="#303030">Approve / Revise /</text>
+  <text x="410" y="630" text-anchor="middle" font-size="10" fill="#303030">Reject &amp; Redirect</text>
+
+  <!-- Arrow B→C (with revise loop back to A) -->
+  <line x1="490" y1="605" x2="540" y2="605" stroke="#161616" stroke-width="1.5"/>
+  <polygon points="544,605 536,601 536,609" fill="#161616"/>
+
+  <!-- Revise loop: B back to A -->
+  <path d="M 410 580 Q 300 555 190 580" fill="none" stroke="#595959" stroke-width="1" stroke-dasharray="4,4"/>
+  <text x="300" y="555" text-anchor="middle" font-size="10" fill="#595959" font-style="italic">revise → re-present</text>
+
+  <!-- Step C: Ripple Check -->
+  <rect x="550" y="580" width="160" height="50" rx="6" fill="#FFFFFF" stroke="#161616" stroke-width="1"/>
+  <text x="630" y="600" text-anchor="middle" font-size="12" font-weight="bold" fill="#161616">Step C — Ripple Check</text>
+  <text x="630" y="618" text-anchor="middle" font-size="10" fill="#303030">Do prior sections</text>
+  <text x="630" y="630" text-anchor="middle" font-size="10" fill="#303030">need changes?</text>
+
+  <!-- Arrow C→D -->
+  <line x1="710" y1="605" x2="760" y2="605" stroke="#161616" stroke-width="1.5" fill="none"/>
+  <!-- Can't fit Step D to the right, so wrap around -->
+
+  <!-- Step D: Commit (below) -->
+  <rect x="110" y="660" width="680" height="50" rx="6" fill="#FFFFFF" stroke="#161616" stroke-width="1"/>
+  <text x="450" y="680" text-anchor="middle" font-size="12" font-weight="bold" fill="#161616">Step D — Commit</text>
+  <text x="450" y="698" text-anchor="middle" font-size="10" fill="#303030">Update manuscript.md → Commit (POL-GIT-002, POL-SEC-003) → Do NOT generate Word/PDF yet</text>
+
+  <!-- Arrow from C down to D -->
+  <line x1="630" y1="630" x2="630" y2="655" stroke="#161616" stroke-width="1.5"/>
+  <polygon points="630,659 624,651 636,651" fill="#161616"/>
+
+  <!-- Ripple check YES branch: if changes needed, go back to Step B -->
+  <path d="M 630 630 Q 630 645 410 645 L 410 630" fill="none" stroke="#595959" stroke-width="1" stroke-dasharray="4,4"/>
+  <text x="520" y="642" text-anchor="middle" font-size="9" fill="#595959" font-style="italic">YES → propose changes → human review</text>
+
+  <!-- More sections? loop -->
+  <rect x="250" y="730" width="400" height="35" rx="4" fill="#161616"/>
+  <text x="450" y="752" text-anchor="middle" font-size="12" font-weight="bold" fill="#FFFFFF">More sections? → Next section (Step A) | All done → Phase 3</text>
+
+  <!-- Arrow down from Phase 2 -->
+  <line x1="450" y1="765" x2="450" y2="780" stroke="#161616" stroke-width="1.5"/>
+  <polygon points="450,784 444,776 456,776" fill="#161616"/>
+
+  <!-- 2d: Phase 3 — Generate Outputs & Self-Review -->
+  <rect x="80" y="790" width="740" height="180" rx="6" fill="#F5F5F5" stroke="#161616" stroke-width="1"/>
+  <text x="450" y="815" text-anchor="middle" font-size="14" font-weight="bold" fill="#161616">Phase 3 — Generate Outputs &amp; Self-Review</text>
+
+  <!-- 4 stages -->
+  <rect x="100" y="830" width="145" height="35" rx="4" fill="#FFFFFF" stroke="#161616" stroke-width="1"/>
+  <text x="172" y="852" text-anchor="middle" font-size="11" font-weight="bold" fill="#161616">Stage 1: Technical</text>
+
+  <line x1="245" y1="847" x2="275" y2="847" stroke="#595959" stroke-width="1"/>
+  <polygon points="279,847 271,843 271,851" fill="#595959"/>
+
+  <rect x="280" y="830" width="145" height="35" rx="4" fill="#FFFFFF" stroke="#161616" stroke-width="1"/>
+  <text x="352" y="852" text-anchor="middle" font-size="11" font-weight="bold" fill="#161616">Stage 2: Citations</text>
+
+  <line x1="425" y1="847" x2="455" y2="847" stroke="#595959" stroke-width="1"/>
+  <polygon points="459,847 451,843 451,851" fill="#595959"/>
+
+  <rect x="460" y="830" width="145" height="35" rx="4" fill="#FFFFFF" stroke="#161616" stroke-width="1"/>
+  <text x="532" y="852" text-anchor="middle" font-size="11" font-weight="bold" fill="#161616">Stage 3: Editorial</text>
+
+  <line x1="605" y1="847" x2="635" y2="847" stroke="#595959" stroke-width="1"/>
+  <polygon points="639,847 631,843 631,851" fill="#595959"/>
+
+  <rect x="640" y="830" width="145" height="35" rx="4" fill="#FFFFFF" stroke="#161616" stroke-width="1"/>
+  <text x="712" y="852" text-anchor="middle" font-size="11" font-weight="bold" fill="#161616">Stage 4: Formatting</text>
+
+  <!-- Pass/fail loop note -->
+  <text x="450" y="885" text-anchor="middle" font-size="10" fill="#595959" font-style="italic">Each stage: PASS → next stage | FAIL → fix → re-run</text>
+
+  <!-- Generate outputs -->
+  <rect x="200" y="905" width="500" height="50" rx="6" fill="#F2D64B" stroke="#161616" stroke-width="1.5"/>
+  <text x="450" y="925" text-anchor="middle" font-size="12" font-weight="bold" fill="#161616">All 4 Stages Pass → Generate Outputs</text>
+  <text x="450" y="943" text-anchor="middle" font-size="11" fill="#303030">Populate white-paper.docx from template (ALL design guidelines) → Render white-paper.pdf (matches Word)</text>
+
+  <!-- Arrow down -->
+  <line x1="450" y1="955" x2="450" y2="970" stroke="#161616" stroke-width="1.5"/>
+  <polygon points="450,974 444,966 456,966" fill="#161616"/>
+
+  <!-- 2e: Phase 4 — Submit -->
+  <rect x="80" y="980" width="740" height="80" rx="6" fill="#F5F5F5" stroke="#161616" stroke-width="1"/>
+  <text x="450" y="1005" text-anchor="middle" font-size="13" font-weight="bold" fill="#161616">Phase 4 — Submit for Human Approval</text>
+  <text x="450" y="1025" text-anchor="middle" font-size="11" fill="#303030">Set status: in-review → Update registry.yaml + publications/README.md index → Commit (POL-GIT-002)</text>
+  <text x="450" y="1045" text-anchor="middle" font-size="11" fill="#303030">Push &amp; create PR → STOP. Do NOT merge. (POL-GIT-004, POL-GIT-005)</text>
+
+  <!-- ============ STEP 3: HUMAN APPROVAL ============ -->
+  <rect x="50" y="1080" width="800" height="290" rx="8" fill="#FFFFFF" stroke="#161616" stroke-width="1.5"/>
+  <text x="450" y="1108" text-anchor="middle" font-size="16" font-weight="bold" fill="#161616">Step 3 — Human Approval &amp; Release (Human Only)</text>
+
+  <!-- Human reviews PR -->
+  <rect x="100" y="1125" width="700" height="45" rx="6" fill="#F5F5F5" stroke="#161616" stroke-width="1"/>
+  <text x="450" y="1150" text-anchor="middle" font-size="12" fill="#161616">Human reviews PR: verify all 4 review stages, no fabricated content, design compliance</text>
+
+  <!-- Decision diamond -->
+  <polygon points="450,1185 400,1215 450,1245 500,1215" fill="#FFFFFF" stroke="#161616" stroke-width="1.5"/>
+  <text x="450" y="1220" text-anchor="middle" font-size="12" font-weight="bold" fill="#161616">Approve?</text>
+
+  <!-- NO branch -->
+  <line x1="400" y1="1215" x2="340" y2="1215" stroke="#595959" stroke-width="1.5"/>
+  <text x="320" y="1219" text-anchor="end" font-size="11" fill="#595959">NO → Request changes</text>
+
+  <!-- YES branch -->
+  <line x1="500" y1="1215" x2="560" y2="1215" stroke="#161616" stroke-width="1.5"/>
+  <text x="570" y="1219" font-size="11" fill="#161616" font-weight="bold">YES</text>
+
+  <!-- Release actions -->
+  <rect x="120" y="1255" width="660" height="95" rx="6" fill="#F2D64B" stroke="#161616" stroke-width="1.5" opacity="0.2"/>
+  <rect x="120" y="1255" width="660" height="95" rx="6" fill="none" stroke="#161616" stroke-width="1.5"/>
+  <text x="450" y="1278" text-anchor="middle" font-size="12" font-weight="bold" fill="#161616">Release Actions (Human Only)</text>
+  <text x="450" y="1298" text-anchor="middle" font-size="11" fill="#303030">Squash merge to main (POL-GIT-005) → Set status: approved → published</text>
+  <text x="450" y="1315" text-anchor="middle" font-size="11" fill="#303030">Set publication_date → Create annotated Git tag v{MAJOR}.{MINOR}.{PATCH} (POL-GIT-006)</text>
+  <text x="450" y="1332" text-anchor="middle" font-size="11" fill="#303030">Record tag in CHANGELOG.md</text>
+
+  <!-- Arrow from YES to release -->
+  <line x1="450" y1="1245" x2="450" y2="1253" stroke="#161616" stroke-width="1.5"/>
+
+  <!-- ============ FINAL OUTPUT ============ -->
+  <rect x="150" y="1360" width="600" height="30" rx="4" fill="#161616"/>
+  <text x="450" y="1380" text-anchor="middle" font-size="12" font-weight="bold" fill="#FFFFFF">PUBLISHED — Deliverables in publications/&lt;id&gt;/</text>
+
+  <!-- Legend at bottom -->
+  <text x="450" y="1395" text-anchor="middle" font-size="9" fill="#595959">Impact Yellow (#F2D64B) = key steps | Charcoal (#161616) = labels &amp; borders | Dashed = iterative loop</text>
+
+</svg>

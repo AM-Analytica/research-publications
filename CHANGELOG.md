@@ -174,3 +174,19 @@ to the corresponding Agent Skill or governance section:
   references from repo layout and self-review step
 - `examples/sample-white-paper/manuscript.md` — updated evaluation
   references
+
+## [2.2.0] — 2026-12-04
+
+### Added — Publication Request Template and Meta-Prompt
+
+Two-layer prompt system: the publication request defines *what* to produce;
+the repository governance defines *how* to produce it.
+
+- **Created `.agents/skills/generate-whitepaper/references/PUBLICATION-REQUEST-TEMPLATE.md`** — a fillable template with 9 sections (Repository and Skill Activation, Publication Inputs, Central Thesis, Content Requirements, Research Requirements, Visual Requirements, Source Material, Additional Requirements, Execution Workflow). The content section structure refines the repository's 11-section template rather than replacing it. Includes publication metadata fields (ID, category, keywords, version) and human reviewer field.
+- **Created `.agents/skills/generate-whitepaper/references/META-PROMPT.md`** — a meta-prompt for ChatGPT/Claude that takes a topic and notes, and generates a completed publication request template. The output is then given to an executing agent.
+- **Created `.agents/skills/generate-whitepaper/references/WORKFLOW-DIAGRAM.md`** — a text flow diagram showing the end-to-end process from user topic to published white paper, explicitly showing all review cycles (section review, ripple check, 4-stage self-review, human approval gate). Includes a quick-reference table of all review cycles and a governance gates summary.
+- **Created `.agents/skills/generate-whitepaper/references/workflow-diagram.svg`** — an SVG version of the workflow diagram following the repository's diagram standards (Impact Yellow `#F2D64B` accents, Charcoal `#161616` labels and borders, Caption Grey `#595959` for secondary text).
+- **Updated `generate-whitepaper/SKILL.md`** — added "Publication Request Templates" section explaining the two-layer system and referencing all reference files including the workflow diagram.
+- **Updated `AGENTS.md`** — skill table updated to mention the references including the workflow diagram.
+- **Updated `README.md`** — "Customizable Prompt Template" section rewritten to explain the two-layer system, link to the workflow diagram SVG, and provide quick-start prompts for both direct execution and meta-prompt-based design.
+- **Updated `registry.yaml`** — added `references` to the generate-whitepaper skill entry, including the SVG file.
