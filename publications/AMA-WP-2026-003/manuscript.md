@@ -1,14 +1,14 @@
-# [White Paper Title]
+# Generative Engine Optimization in the Era of Agentic AI
 
-## [Subtitle describing the research contribution]
+## A Local-First Framework for Democratizing AI-Driven Business Discoverability
 
-**[Author name] & [Co-author name]**
+**Anupam Mahapatra & Mona Lisa Senapati**
 
 AM Analytica Inc. | amanalytica.com
 
 info@amanalytica.com
 
-> [One-sentence thesis or key research proposition.]
+> The internet is undergoing an evolution in how information, businesses, products, and services are discovered. Traditional search engines retrieve and rank documents; emerging generative search experiences synthesize answers and recommend businesses within conversational interfaces. Generative Engine Optimization (GEO) extends traditional SEO to address discoverability, credibility, and accurate representation within AI-generated responses. This white paper proposes a local-first, human-governed agentic GEO platform — a conceptual framework and commercial hypothesis requiring validation.
 
 Draft • Version 0.1.0
 
