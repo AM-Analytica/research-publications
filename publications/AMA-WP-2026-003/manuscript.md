@@ -72,7 +72,47 @@ Whether GEO is a distinct optimization discipline or an extension of SEO remains
 
 ## 03 / Related research and literature review
 
-[Compare relevant publications, standards and existing approaches. Identify the research gap.]
+### Information retrieval and web search
+
+Traditional information retrieval predates the web. Early IR research established the foundational concepts of document ranking, relevance scoring, and term frequency that underpin modern search engines [6], [7]. The PageRank algorithm, introduced by Brin and Page, brought link-based authority signals to web search, creating the backlink and domain authority systems that remain central to SEO today [12]. Google's own Search ranking documentation codifies these signals into the framework that SEO practitioners optimize against [8], and its SEO starter guide translates them into practical recommendations for website owners [9].
+
+### Retrieval-augmented generation
+
+Lewis et al. introduced retrieval-augmented generation (RAG) as a general-purpose method for combining pre-trained parametric memory with non-parametric retrieval from external knowledge sources [2]. RAG models generate more specific, diverse, and factual language than parametric-only models by grounding responses in retrieved evidence [2]. This architecture underpins most contemporary generative search engines, including those that recommend local businesses.
+
+### Generative Engine Optimization
+
+Aggarwal et al. formalized GEO at KDD 2024, introducing the GEO paradigm, the GEO-bench benchmark of 10,000 queries across multiple domains, and nine optimization methods [1]. Their evaluation demonstrated that GEO methods can boost content visibility by up to 40% in generative engine responses, with domain-specific tactics significantly outperforming generic ones [1]. Notably, GEO was especially beneficial for lower-ranked websites, which historically struggle to compete on traditional SEO signals [1].
+
+Yuan et al. extended this work with AgenticGEO, a self-evolving agentic framework that formulates GEO optimization as a content-conditioned control problem [13]. AgenticGEO employs a MAP-Elites archive to evolve diverse, compositional strategies and introduces a Co-Evolving Critic — a lightweight surrogate that approximates engine feedback for strategy selection [13]. It outperformed 14 baselines across 3 datasets and demonstrated cross-domain transferability [13].
+
+### Generative search evaluation
+
+Liu et al. conducted a human evaluation of four generative search engines — Bing Chat, NeevaAI, Perplexity, and YouChat — and found that responses are fluent and appear informative but frequently contain unsupported statements [4]. On average, only 51.5% of generated sentences were fully supported by citations, and only 74.5% of citations supported their associated statements [4]. The Tow Center at Columbia Journalism Review extended this to eight AI search engines and found that over 60% of citations were incorrect, with premium models providing more confidently incorrect answers than their free counterparts [22].
+
+### Consumer behavior and AI search
+
+Pew Research Center analyzed browsing data from 900 US adults and found that 58% encountered AI summaries in Google search results in March 2025 [19]. Users who saw an AI summary clicked traditional results only 8% of the time, compared to 15% without a summary [19]. Users were also more likely to end their browsing session entirely after seeing an AI summary (26% vs. 16%) [19]. These findings underscore that zero-click behavior is not a hypothetical concern but an observed trend affecting how businesses are discovered.
+
+### Local search and AI
+
+BrightLocal's 2026 study of 200,000 local AI searches found that Google Business Profile was the most important source for local AI citations, accounting for 28.5% of all citations across Google AI Overviews, AI Mode, and ChatGPT [21]. However, ranking on Google Maps does not directly translate to AI visibility: Google Maps mentioned a tracked business in 66% of searches, compared to 32–38% for AI surfaces [21]. Forty-five percent of US consumers used AI tools for local business recommendations in the past year, up from 6% the year before [22]. This gap between map ranking and AI visibility signals a distinct optimization challenge that conventional local SEO does not address.
+
+### Small-business digital adoption
+
+The Canadian Federation of Independent Business (CFIB) surveyed 1,683 Canadian business owners in 2025 and found that 92% use some digital tools, but only 10% are fully digitalized [28]. Twenty-three percent of Canadian SMBs have invested in generative AI tools over the past three years, and 25% plan to do so in the next three [28]. Statistics Canada's Canadian Survey on Business Conditions found that 19.2% of businesses used AI in 2026, up from 12.2% in 2025 and 6.1% in 2024 [29]. These figures indicate growing but still-limited AI adoption among SMBs, underscoring the gap that a local-first GEO platform could address.
+
+The Region of Durham's 2025 Business Count identified 12,970 businesses and 223,453 jobs across its eight area municipalities [30]. Whitby, the largest municipality by employment, counted 2,332 businesses and 47,571 jobs [30]. This concentration of SMBs in a defined geographic area provides an illustrative initial market for a local-first GEO offering.
+
+### Agentic AI and governance
+
+Anthropic's "Building Effective Agents" identifies five workflow patterns for LLM-based systems: prompt chaining, routing, parallelization, orchestrator-workers, and evaluator-optimizer [26]. The guidance distinguishes between workflows — where LLMs are orchestrated using predefined patterns — and agents, where LLMs dynamically direct their own processes [26]. The recommendation is to find the simplest solution possible and only increase complexity when needed [26]. This guidance is directly relevant to evaluating whether a multi-agent GEO platform is justified or whether simpler deterministic workflows suffice.
+
+The NIST AI Risk Management Framework (AI RMF 1.0) and its Generative AI Profile provide governance structures for AI systems, including risks of hallucination, misinformation, and content provenance [27]. These frameworks inform the governance layer of the proposed platform.
+
+### Research gaps
+
+No published framework combines agentic automation with domain-specific GEO strategy at the enterprise content-operations level for local businesses. Academic work optimizes content for a single engine response [1], [13]; industry frameworks describe maturity models and playbooks [32], [33] but do not propose a local-first, human-governed agentic system for SMBs. The gap this white paper addresses is the intersection of GEO, agentic AI, local-business discoverability, and affordable managed services.
 
 ## 04 / Proposed approach and methodology
 
