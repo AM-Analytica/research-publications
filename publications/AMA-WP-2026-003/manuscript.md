@@ -272,7 +272,39 @@ Monitoring results feed back into the business knowledge layer and orchestration
 
 ## 07 / Practical application: illustrative use case
 
-[Describe the practical application and illustrative use case.]
+**Figure 2.** Illustrative GEO assessment workflow for a hypothetical HVAC company in Durham Region — onboarding through monitoring.
+
+Consider a hypothetical HVAC company based in Whitby, Ontario, serving the Durham Region. All details below are illustrative — no actual customer data or measured results are used.
+
+**Customer queries the platform would test:**
+
+- "Which HVAC companies in Whitby specialize in heat pumps?"
+- "Who provides emergency furnace repair in Durham Region?"
+- "Which local contractors install energy-efficient heating systems?"
+- "What should I consider when selecting a heat-pump installer in Ontario?"
+
+**Assessment workflow:**
+
+1. **Onboarding:** The business owner provides company name, services, service area, hours, and access to their Google Business Profile and website.
+2. **Verified knowledge acquisition:** The platform verifies business facts — services offered, service area, certifications, operating hours — against GBP, the website, and public directories.
+3. **Customer-intent generation:** The Intent Discovery Agent generates a library of 50–100 relevant queries based on the business's services and geography.
+4. **AI visibility benchmarking:** The AI Visibility Agent queries three generative engines (e.g., ChatGPT, Perplexity, Google AI Overviews) with the intent library and records whether the business appears, is cited, and is accurately described.
+5. **Competitor discovery:** The Competitive Intelligence Agent identifies competitors that appear in the same queries and notes their visibility relative to the target business.
+6. **Gap identification:** The Strategy Agent identifies gaps — the business is not mentioned for "heat pump installation" queries, its GBP hours are outdated, and a competitor appears more frequently.
+7. **Optimization recommendations:** The Content Optimization Agent proposes specific changes: update GBP service descriptions, add heat-pump-specific pages to the website, ensure structured data markup includes service type and area.
+8. **Validation:** The Validation Agent checks that proposals are factually accurate, cite verified business information, and comply with policy.
+9. **Approval:** The business owner reviews the recommendations in the approval interface and approves or modifies them.
+10. **Implementation and monitoring:** Approved changes are published (with human authorization). The Monitoring Agent re-queries the engines monthly and measures whether visibility improves.
+
+A sample GEO assessment report might include:
+
+- **Visibility score:** mention rate per platform, citation rate, representation accuracy rate
+- **Competitive positioning:** the business vs. top 3 competitors per platform
+- **Intent coverage:** percentage of relevant queries producing a business mention
+- **Prioritized recommendations:** ranked by expected impact and implementation effort
+- **Historical trend:** month-over-month visibility changes
+
+All observations in this use case are hypothetical. No actual customer data, measured performance improvements, or validated results are presented.
 
 ## 08 / Evaluation and measurement framework
 
