@@ -1,0 +1,48 @@
+publication_id: AMA-WP-2026-003
+title: "Generative Engine Optimization in the Era of Agentic AI"
+subtitle: "A Local-First Framework for Democratizing AI-Driven Business Discoverability"
+publisher: AM Analytica Inc.
+authors:
+  - name: "Anupam Mahapatra"
+    affiliation: AM Analytica Inc.
+    linkedin: "https://www.linkedin.com/in/anupammahapatra"
+  - name: "Mona Lisa Senapati"
+    affiliation: AM Analytica Inc.
+    linkedin: "https://www.linkedin.com/in/monalisa-senapati"
+publication_date: null
+version: "0.1.0"
+status: in-review
+category: technical-white-paper
+abstract: >-
+  The internet is undergoing an evolution in how information, businesses,
+  products, and services are discovered. Traditional search engines retrieve
+  and rank documents; emerging generative search experiences interpret
+  customer intent, retrieve information from multiple sources, synthesize
+  answers, and recommend businesses within conversational interfaces.
+  Generative Engine Optimization (GEO) extends traditional Search Engine
+  Optimization (SEO) to address discoverability, credibility, citation, and
+  accurate business representation within AI-generated responses. However,
+  the expertise, tooling, and continuous monitoring required to
+  operationalize GEO may create barriers for small and medium-sized
+  businesses. This white paper investigates whether agentic AI can reduce
+  these barriers through intelligent automation and whether boutique
+  technology firms can establish a viable commercial offering by
+  concentrating on geographically bounded markets and specialized
+  industry segments. The proposed contribution of AM Analytica is a
+  local-first, human-governed Agentic GEO Platform — a conceptual framework
+  and commercial hypothesis requiring validation.
+keywords:
+  - Generative Engine Optimization
+  - GEO
+  - SEO
+  - Agentic AI
+  - AI Search
+  - Digital Discoverability
+  - Local SEO
+  - Multi-Agent Systems
+  - Small Business
+  - Generative Search
+  - AI Visibility
+  - Retrieval-Augmented Generation
+website: https://amanalytica.com
+contact: info@amanalytica.com
