@@ -114,9 +114,62 @@ The NIST AI Risk Management Framework (AI RMF 1.0) and its Generative AI Profile
 
 No published framework combines agentic automation with domain-specific GEO strategy at the enterprise content-operations level for local businesses. Academic work optimizes content for a single engine response [1], [13]; industry frameworks describe maturity models and playbooks [32], [33] but do not propose a local-first, human-governed agentic system for SMBs. The gap this white paper addresses is the intersection of GEO, agentic AI, local-business discoverability, and affordable managed services.
 
-## 04 / Proposed approach and methodology
+## 04 / Commercial opportunity and target market
 
-[Describe the design principles and methodology. Label proposed or planned components explicitly as conceptual, planned, implemented, or validated.]
+### Target customer segments
+
+The prospective customers of a local-first GEO platform are SMBs that depend on local customer acquisition but lack the in-house technical expertise and marketing budgets of enterprise firms. Key segments include:
+
+- **Home services:** HVAC, plumbing, electrical, and repair businesses — high local-intent search volume, dependence on emergency and seasonal queries
+- **Restaurants and hospitality:** local dining, catering, and accommodation — high review sensitivity and competitive visibility
+- **Healthcare practices:** dental clinics, physiotherapy, and specialist offices — reputation-sensitive, regulated advertising
+- **Professional services:** accounting, legal, and consulting firms — trust-dependent, often underoptimized digital presence
+- **Automotive services:** repair shops, dealerships, and parts suppliers — competitive local search
+- **Real estate and property management:** brokerages and rental agencies — location-dependent discovery
+- **Independent retail:** specialty stores and local shops — declining organic traffic, growing AI discovery
+
+| Segment | Acquisition challenge | AI discovery relevance | Info availability | GEO complexity | Monitoring value | Risk |
+|---|---|---|---|---|---|---|
+| Home services | Emergency/seasonal demand | High — local-intent queries | Moderate (GBP + website) | Medium | High (recurring) | Low |
+| Restaurants | High competition, reviews | High — local recommendations | High (Yelp, GBP, menus) | Medium | High (weekly) | Medium (reputation) |
+| Healthcare | Trust, compliance | Medium — "near me" intent | High (GBP, directories) | High (regulated) | High | High (HIPAA/PIPEDA) |
+| Professional services | Trust, referrals | Medium — expertise queries | Moderate (website + LinkedIn) | Low–Medium | Medium | Low |
+| Automotive | Competitive local search | Medium–High | Moderate (GBP + website) | Medium | Medium | Low |
+| Real estate | Location-dependent | High — area queries | High (MLS, GBP) | Medium | High | Medium (regulatory) |
+| Retail | Declining organic traffic | Medium | Moderate (GBP + e-commerce) | Medium | Medium | Medium |
+
+**Table 2.** Customer segmentation matrix for local GEO services.
+
+These segments share common characteristics: limited marketing resources, dependence on local customer acquisition, fragmented digital information across directories and platforms, reputation management challenges, and limited in-house technical expertise [28], [31]. The readership of this white paper — technology leaders, AI architects, and digital transformation professionals — is distinct from the commercial audience of the proposed platform.
+
+### The case for a local-first boutique GEO provider
+
+A boutique technology firm could pursue GEO without competing directly with established global platforms by concentrating on geographic specialization, industry-specific expertise, and local customer relationships. The advantages of a local-first approach include:
+
+- **Geographic specialization:** deeper contextual understanding of a regional market than a global platform serving all markets [22], [23]
+- **Industry-specific expertise:** reusable knowledge models across clients in the same vertical (e.g., all HVAC companies share similar intent patterns)
+- **Local customer relationships:** in-person onboarding, trust-building, and ongoing managed service
+- **Regional business intelligence:** understanding of local competitive landscapes, seasonal patterns, and market dynamics [30]
+- **Manageable onboarding:** fewer clients, deeper engagement, less automated self-serve friction
+- **Personalized managed services:** human oversight that enterprise platforms do not provide at SMB scale
+
+| Dimension | Local-first | Global-first |
+|---|---|---|
+| Market entry complexity | Low (single region, organic referrals) | High (national/global sales, channel partnerships) |
+| Customer acquisition | Local relationships, referrals, chambers | Digital marketing, SaaS sales cycles |
+| Data acquisition | Local business directories, GBP, manual | Large-scale crawling, enterprise APIs |
+| Domain specialization | Deep (industry + geography) | Broad (generic across markets) |
+| Infrastructure | Lightweight (one region, shared models) | Heavy (multi-region, dedicated infrastructure) |
+| Cost | Low–moderate | High (enterprise overhead) |
+| Customer relationships | High-touch, recurring | Low-touch, self-serve |
+| Scalability | Linear (region by region) | Exponential (platform model) |
+| Differentiation | Local context + human governance | Engine coverage + feature depth |
+
+**Table 3.** Local-first versus global-first GEO market strategy comparison.
+
+Existing commercial GEO platforms — Profound, Otterly.ai, Peec AI, Ahrefs Brand Radar, Semrush AI Visibility, Scrunch AI, AthenaHQ — are designed for enterprise teams and budgets ($99–$50,000+/month) [32], [33], [34]. None target SMBs at a price point accessible to a local HVAC company or dental practice. AM Analytica's differentiation is not competing on engine coverage or feature depth but on local context, human governance, and affordability for businesses that enterprise platforms do not serve [35].
+
+We do not invent market demand, willingness to pay, revenue projections, or customer traction. The commercial viability of a local-first GEO offering is a hypothesis requiring validation through customer discovery and market testing.
 
 ## 05 / Technical architecture
 
