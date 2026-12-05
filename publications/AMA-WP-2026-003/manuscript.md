@@ -50,7 +50,7 @@ GEO represents an emerging extension of traditional SEO that addresses the shift
 
 - **Traditional SEO metrics do not measure AI visibility.** Rankings on Google Maps do not translate directly to AI visibility: Google Maps mentions a tracked business in 66% of searches, but AI surfaces mention the same business only 32–38% of the time [23].
 
-- **Citation accuracy is a concern.** A Tow Center study tested eight AI search engines and found that over 60% of citations were incorrect [22]. Liu et al. found that generative search engines have only 51.5% citation recall and 74.5% citation precision [4]. Inaccurate or missing business information in AI responses is a direct visibility problem.
+- **Citation accuracy is a concern.** A Tow Center study tested eight AI search engines and found that over 60% of citations were incorrect [20]. Liu et al. found that generative search engines have only 51.5% citation recall and 74.5% citation precision [4]. Inaccurate or missing business information in AI responses is a direct visibility problem.
 
 | Dimension | Traditional SEO | GEO |
 |---|---|---|
