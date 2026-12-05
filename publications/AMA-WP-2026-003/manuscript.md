@@ -382,7 +382,13 @@ Before-and-after observations alone do not constitute proof of causation. Confou
 
 ## 10 / Conclusion
 
-[Restate the contribution and practical implications without overstating evidence.]
+The shift from ranked search results to synthesized generative answers is the most significant change in search behavior since mobile-first indexing. Traditional SEO remains foundational — Google itself states that established SEO practices underpin generative AI features [17]. But GEO extends SEO into a new optimization layer where the target is not a ranking position but inclusion, citation, and accurate representation in AI-generated responses [1].
+
+The evidence supports the approach: static GEO methods improve visibility by up to 40% [1], and agentic GEO outperforms 14 static baselines across 3 datasets [13]. Yet the barriers for SMBs — cost, complexity, and continuous monitoring requirements — remain high. A local-first, human-governed agentic platform could reduce these barriers by combining geographic specialization, industry-specific knowledge models, and affordable managed services.
+
+The proposed AM Analytica Agentic GEO Platform is **conceptual**. No production implementation exists, no commercial metrics have been validated, and the market demand is a hypothesis requiring validation. The implementation roadmap — from market validation through controlled expansion — is designed to test each assumption before scaling.
+
+Technical leaders should evaluate GEO not as a replacement for SEO but as a necessary extension of it. The businesses that depend on local discovery — the HVAC companies, dental practices, and independent retailers of Durham Region — will increasingly be discovered not through ranked links but through AI-generated recommendations [22], [24]. Ensuring they are accurately and fairly represented in those recommendations is the opportunity this framework seeks to address.
 
 ## 11 / References
 
