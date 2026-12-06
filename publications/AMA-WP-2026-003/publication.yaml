@@ -1,0 +1,43 @@
+publication_id: AMA-WP-2026-003
+title: "Generative Engine Optimization in the Era of Agentic AI"
+subtitle: "A Local-First Framework for Democratizing AI-Driven Business Discoverability"
+publisher: AM Analytica Inc.
+authors:
+  - name: "Anupam Mahapatra"
+    affiliation: AM Analytica Inc.
+    linkedin: "https://www.linkedin.com/in/anupammahapatra"
+  - name: "Mona Lisa Senapati"
+    affiliation: AM Analytica Inc.
+    linkedin: "https://www.linkedin.com/in/monalisa-senapati"
+publication_date: null
+version: "0.2.0-handover"
+status: in-review
+category: technical-white-paper
+abstract: >-
+  Generative AI is transforming digital discoverability, shifting customer
+  journeys from ranked search results toward contextual answers and
+  recommendations. Generative Engine Optimization (GEO) extends traditional
+  Search Engine Optimization (SEO) by addressing business visibility,
+  citation, and accurate representation within AI-generated responses. This
+  white paper investigates the commercial opportunity for boutique technology
+  firms to deliver accessible GEO services to small and medium-sized
+  businesses through a local-first market strategy. AM Analytica proposes an
+  Agentic GEO Platform combining verified business knowledge, customer-intent
+  discovery, AI visibility assessment, competitive intelligence, and
+  human-governed optimization. The proposed framework is conceptual; its
+  effectiveness and commercial viability remain subject to empirical
+  validation.
+keywords:
+  - GEO
+  - SEO
+  - Agentic AI
+  - AI Search
+  - Digital Discoverability
+  - Local SEO
+  - Multi-Agent Systems
+  - Small Business
+  - Generative Search
+  - AI Visibility
+  - Retrieval-Augmented Generation
+website: https://amanalytica.com
+contact: info@amanalytica.com

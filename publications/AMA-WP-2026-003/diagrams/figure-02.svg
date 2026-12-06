@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 320" font-family="Arial, Helvetica, sans-serif">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#161616"/>
+    </marker>
+  </defs>
+  <text x="20" y="25" font-size="13" fill="#161616" font-weight="bold">Figure 2. Generative Search and GEO</text>
+  <rect x="30" y="50" width="100" height="45" rx="6" fill="#FFFFFF" stroke="#161616" stroke-width="1.5"/>
+  <text x="80.0" y="72.5" text-anchor="middle" font-size="11" fill="#161616" font-weight="bold">Customer
+Question</text>
+  <line x1="130" y1="72" x2="175" y2="72" stroke="#161616" stroke-width="1.5" marker-end="url(#arrow)"/>
+  <rect x="180" y="50" width="110" height="45" rx="6" fill="#FFFFFF" stroke="#161616" stroke-width="1.5"/>
+  <text x="235.0" y="72.5" text-anchor="middle" font-size="11" fill="#161616" font-weight="bold">Intent /
+Query Expansion</text>
+  <line x1="290" y1="72" x2="335" y2="72" stroke="#161616" stroke-width="1.5" marker-end="url(#arrow)"/>
+  <rect x="340" y="50" width="120" height="45" rx="6" fill="#F2D64B30" stroke="#F2D64B" stroke-width="2"/>
+  <text x="400.0" y="72.5" text-anchor="middle" font-size="11" fill="#161616" font-weight="bold">Retrieval from
+Websites / Listings</text>
+  <line x1="460" y1="72" x2="490" y2="72" stroke="#161616" stroke-width="1.5" marker-end="url(#arrow)"/>
+  <rect x="495" y="50" width="80" height="45" rx="6" fill="#FFFFFF" stroke="#161616" stroke-width="1.5"/>
+  <text x="535.0" y="72.5" text-anchor="middle" font-size="11" fill="#161616" font-weight="bold">Grounding</text>
+  <line x1="535" y1="95" x2="535" y2="135" stroke="#161616" stroke-width="1.5" marker-end="url(#arrow)"/>
+  <rect x="495" y="140" width="80" height="45" rx="6" fill="#FFFFFF" stroke="#161616" stroke-width="1.5"/>
+  <text x="535.0" y="162.5" text-anchor="middle" font-size="11" fill="#161616" font-weight="bold">Synthesis</text>
+  <line x1="495" y1="162" x2="440" y2="162" stroke="#161616" stroke-width="1.5" marker-end="url(#arrow)"/>
+  <rect x="330" y="140" width="110" height="45" rx="6" fill="#F2D64B30" stroke="#F2D64B" stroke-width="2"/>
+  <text x="385.0" y="162.5" text-anchor="middle" font-size="11" fill="#161616" font-weight="bold">Answer + Citations
++ Recommendations</text>
+  <line x1="330" y1="162" x2="270" y2="162" stroke="#161616" stroke-width="1.5" marker-end="url(#arrow)"/>
+  <rect x="160" y="140" width="110" height="45" rx="6" fill="#FFFFFF" stroke="#161616" stroke-width="1.5"/>
+  <text x="215.0" y="162.5" text-anchor="middle" font-size="11" fill="#161616" font-weight="bold">GEO Improves
+Sources</text>
+  <text x="20" y="300" font-size="9" fill="#595959">Source: [2], [3]. Status: conceptual. GEO improves information sources, not output control.</text>
+</svg>

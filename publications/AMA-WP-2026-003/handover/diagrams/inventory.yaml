@@ -1,0 +1,181 @@
+status: specifications_only
+figures:
+- id: fig-01
+  section: '02'
+  title: Traditional SEO and search discovery
+  renderer_suggested: D2
+  specification: specifications/figure-01.md
+  source: '[1]'
+  status: conceptual
+  rendered: false
+- id: fig-02
+  section: '02'
+  title: Generative search and GEO
+  renderer_suggested: D2
+  specification: specifications/figure-02.md
+  source: '[2], [3]'
+  status: conceptual
+  rendered: false
+- id: fig-03
+  section: '03'
+  title: Search engagement with AI summaries
+  renderer_suggested: chart
+  specification: specifications/figure-03.md
+  source: '[5]'
+  status: research; reverify
+  rendered: false
+- id: fig-04
+  section: '03'
+  title: Generative search verifiability
+  renderer_suggested: chart
+  specification: specifications/figure-04.md
+  source: '[7]'
+  status: research; reverify
+  rendered: false
+- id: fig-05
+  section: '04'
+  title: SME share of Canadian industry employment
+  renderer_suggested: chart
+  specification: specifications/figure-05.md
+  source: '[9]'
+  status: research; reverify
+  rendered: false
+- id: fig-06
+  section: '04'
+  title: Local-first expansion
+  renderer_suggested: D2
+  specification: specifications/figure-06.md
+  source: Author concept
+  status: proposed
+  rendered: false
+- id: fig-07
+  section: '04'
+  title: Commercial service lifecycle
+  renderer_suggested: D2
+  specification: specifications/figure-07.md
+  source: Author concept
+  status: proposed
+  rendered: false
+- id: fig-08
+  section: '04'
+  title: Consulting to software platform
+  renderer_suggested: D2
+  specification: specifications/figure-08.md
+  source: Author concept
+  status: proposed
+  rendered: false
+- id: fig-09
+  section: '05'
+  title: Principal logical platform architecture
+  renderer_suggested: D2
+  specification: specifications/figure-09.md
+  source: Author concept
+  status: proposed
+  rendered: false
+- id: fig-10
+  section: '05'
+  title: Assessment execution flow
+  renderer_suggested: Mermaid
+  specification: specifications/figure-10.md
+  source: Author concept
+  status: proposed
+  rendered: false
+- id: fig-11
+  section: '05'
+  title: Conceptual data relationships
+  renderer_suggested: Mermaid ER
+  specification: specifications/figure-11.md
+  source: Author concept
+  status: proposed
+  rendered: false
+- id: fig-12
+  section: '05'
+  title: Centralized LLM gateway
+  renderer_suggested: D2
+  specification: specifications/figure-12.md
+  source: Author concept
+  status: proposed
+  rendered: false
+- id: fig-13
+  section: '05'
+  title: Economical initial deployment
+  renderer_suggested: D2
+  specification: specifications/figure-13.md
+  source: Author concept
+  status: proposed
+  rendered: false
+- id: fig-14
+  section: '06'
+  title: Illustrative HVAC assessment
+  renderer_suggested: report mockup
+  specification: specifications/figure-14.md
+  source: Simulated
+  status: illustrative
+  rendered: false
+- id: fig-15
+  section: '06'
+  title: Generative Visibility Index
+  renderer_suggested: chart
+  specification: specifications/figure-15.md
+  source: Simulated
+  status: illustrative
+  rendered: false
+- id: fig-16
+  section: '06'
+  title: Pilot experimental design
+  renderer_suggested: D2
+  specification: specifications/figure-16.md
+  source: '[24]; author proposal'
+  status: proposed
+  rendered: false
+- id: fig-17
+  section: '06'
+  title: Compare workflow approaches
+  renderer_suggested: D2
+  specification: specifications/figure-17.md
+  source: Author concept
+  status: proposed
+  rendered: false
+- id: fig-18
+  section: '06'
+  title: Commercial validation
+  renderer_suggested: D2
+  specification: specifications/figure-18.md
+  source: Author concept
+  status: proposed
+  rendered: false
+- id: fig-19
+  section: '07'
+  title: Ethical GEO boundary
+  renderer_suggested: D2
+  specification: specifications/figure-19.md
+  source: '[25], [26]'
+  status: conceptual
+  rendered: false
+- id: fig-20
+  section: '07'
+  title: Phased implementation roadmap
+  renderer_suggested: D2
+  specification: specifications/figure-20.md
+  source: Author concept
+  status: proposed
+  rendered: false
+- id: fig-21
+  section: '07'
+  title: MVP scope and future capabilities
+  renderer_suggested: matrix
+  specification: specifications/figure-21.md
+  source: Author concept
+  status: proposed
+  rendered: false
+optional_unnumbered:
+- 'Executive graphical abstract: search evolution → local opportunity → proposed GEO
+  platform → evaluation → conditional validated service'
+- 'Research-to-solution mapping: RAG → verified knowledge; GEO → assessment; citation
+  reliability → validation; search behavior → intent; agentic research → orchestration'
+- 'Canadian AI adoption chart: 6.1%, 12.2%, 19.2% Q2 2024/2025/2026 [6]; reverify'
+- 'Simulated intervention comparison: 25→45 vs 20→30%, difference in changes 10 pp;
+  not causal'
+- Read-only vs privileged security zones and independent authorization
+- Three separate measurement channels
+- MVP worker consolidation and future publication series

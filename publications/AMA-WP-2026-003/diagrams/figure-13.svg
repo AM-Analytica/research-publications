@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 350" font-family="Arial, Helvetica, sans-serif">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#161616"/>
+    </marker>
+  </defs>
+  <text x="20" y="25" font-size="13" fill="#161616" font-weight="bold">Figure 13. Economical Initial Deployment</text>
+  <rect x="30" y="60" width="100" height="40" rx="6" fill="#FFFFFF" stroke="#161616" stroke-width="1.5"/>
+  <text x="80.0" y="80.0" text-anchor="middle" font-size="10" fill="#161616" font-weight="bold">Operator</text>
+  <line x1="130" y1="80" x2="180" y2="80" stroke="#161616" stroke-width="1.5" marker-end="url(#arrow)"/>
+  <rect x="180" y="60" width="100" height="40" rx="6" fill="#FFFFFF" stroke="#161616" stroke-width="1.5" stroke-dasharray="6,4"/>
+  <text x="230.0" y="80.0" text-anchor="middle" font-size="9" fill="#161616" font-weight="bold">Application
+API</text>
+  <line x1="280" y1="80" x2="330" y2="80" stroke="#161616" stroke-width="1.5" marker-end="url(#arrow)"/>
+  <rect x="330" y="60" width="120" height="40" rx="6" fill="#F2D64B30" stroke="#F2D64B" stroke-width="2"/>
+  <text x="390.0" y="76.0" text-anchor="middle" font-size="11" fill="#161616" font-weight="bold">Container Host</text>
+  <text x="390.0" y="90.0" text-anchor="middle" font-size="8" fill="#595959">Worker + Scheduler</text>
+  <line x1="450" y1="80" x2="490" y2="80" stroke="#161616" stroke-width="1.5" marker-end="url(#arrow)"/>
+  <rect x="490" y="60" width="90" height="40" rx="6" fill="#FFFFFF" stroke="#161616" stroke-width="1.5" stroke-dasharray="6,4"/>
+  <text x="535.0" y="80.0" text-anchor="middle" font-size="9" fill="#161616" font-weight="bold">Shared
+Gateway</text>
+  <rect x="30" y="150" width="100" height="40" rx="6" fill="#FFFFFF" stroke="#161616" stroke-width="1.5" stroke-dasharray="6,4"/>
+  <text x="80.0" y="170.0" text-anchor="middle" font-size="9" fill="#161616" font-weight="bold">PostgreSQL</text>
+  <rect x="150" y="150" width="100" height="40" rx="6" fill="#FFFFFF" stroke="#161616" stroke-width="1.5" stroke-dasharray="6,4"/>
+  <text x="200.0" y="170.0" text-anchor="middle" font-size="9" fill="#161616" font-weight="bold">Object
+Storage</text>
+  <rect x="280" y="150" width="140" height="40" rx="6" fill="#FFFFFF" stroke="#161616" stroke-width="1.5" stroke-dasharray="6,4"/>
+  <text x="350.0" y="170.0" text-anchor="middle" font-size="8" fill="#161616" font-weight="bold">External LLM /
+Search / Customer
+Systems</text>
+  <rect x="440" y="150" width="130" height="40" rx="6" fill="#FFFFFF" stroke="#161616" stroke-width="1.5" stroke-dasharray="6,4"/>
+  <text x="505.0" y="170.0" text-anchor="middle" font-size="9" fill="#161616" font-weight="bold">Auth /
+Isolation</text>
+  <text x="20" y="340" font-size="9" fill="#595959">Source: Author concept. Status: proposed. No publishing in MVP.</text>
+</svg>

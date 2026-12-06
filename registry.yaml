@@ -191,3 +191,11 @@ lifecycle_states:
 #   NNN = zero-padded sequence number within the year
 # Identifiers must be unique and remain stable across revisions.
 publication_id_format: "AMA-WP-YYYY-NNN"
+
+# Publications
+publications:
+  - id: AMA-WP-2026-003
+    title: "Generative Engine Optimization in the Era of Agentic AI"
+    version: "0.2.0-handover"
+    status: in-review
+    directory: publications/AMA-WP-2026-003
