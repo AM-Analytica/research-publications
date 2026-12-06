@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 380" font-family="Arial, Helvetica, sans-serif">
+  <text x="20" y="25" font-size="13" fill="#161616" font-weight="bold">Figure 21. MVP Scope vs Future Capabilities</text>
+  <rect x="30" y="50" width="250" height="300" fill="#FFFFFF" stroke="#161616" stroke-width="1.5" rx="6"/>
+  <text x="155" y="72" text-anchor="middle" font-size="11" fill="#161616" font-weight="bold">MVP (Read-Only)</text>
+  <text x="50" y="90" font-size="9" fill="#303030">&#x25A0; Onboarding</text>
+  <text x="50" y="118" font-size="9" fill="#303030">&#x25A0; Verified facts</text>
+  <text x="50" y="146" font-size="9" fill="#303030">&#x25A0; Website audit</text>
+  <text x="50" y="174" font-size="9" fill="#303030">&#x25A0; Intent mapping</text>
+  <text x="50" y="202" font-size="9" fill="#303030">&#x25A0; Limited observations</text>
+  <text x="50" y="230" font-size="9" fill="#303030">&#x25A0; Competitor analysis</text>
+  <text x="50" y="258" font-size="9" fill="#303030">&#x25A0; Recommendations</text>
+  <text x="50" y="286" font-size="9" fill="#303030">&#x25A0; Reviewed reports</text>
+  <text x="50" y="314" font-size="9" fill="#303030">&#x25A0; Cost history tracking</text>
+  <rect x="310" y="50" width="250" height="300" fill="#FFFFFF" stroke="#161616" stroke-width="1.5" rx="6" stroke-dasharray="6,4"/>
+  <text x="435" y="72" text-anchor="middle" font-size="11" fill="#161616" font-weight="bold">Future Capabilities</text>
+  <text x="330" y="90" font-size="9" fill="#595959">&#x25A1; Customer portal</text>
+  <text x="330" y="118" font-size="9" fill="#595959">&#x25A1; Advanced orchestration</text>
+  <text x="330" y="146" font-size="9" fill="#595959">&#x25A1; Automated monitoring</text>
+  <text x="330" y="174" font-size="9" fill="#595959">&#x25A1; CMS publishing</text>
+  <text x="330" y="202" font-size="9" fill="#595959">&#x25A1; White-label</text>
+  <text x="330" y="230" font-size="9" fill="#595959">&#x25A1; Multi-region</text>
+  <text x="330" y="258" font-size="9" fill="#595959">&#x25A1; Knowledge graph</text>
+  <text x="330" y="286" font-size="9" fill="#595959">&#x25A1; Independent agents</text>
+  <text x="330" y="314" font-size="9" fill="#595959">&#x25A1; Full automation</text>
+  <text x="20" y="370" font-size="9" fill="#595959">Source: Author concept. Status: proposed. MVP is read-only; no publishing or autonomous changes.</text>
+</svg>

@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 300" font-family="Arial, Helvetica, sans-serif">
+  <text x="20" y="25" font-size="13" fill="#161616" font-weight="bold">Figure 5. SME Share of Canadian Industry Employment</text>
+  <text x="20" y="50" font-size="9" fill="#595959">ISED Canada, Key Small Business Statistics 2025.</text>
+  <rect x="50" y="75.19999999999999" width="50" height="174.8" fill="#F2D64B" opacity="0.6" stroke="#161616" stroke-width="1"/>
+  <text x="75.0" y="67.19999999999999" text-anchor="middle" font-size="10" fill="#303030">87.4%</text>
+  <text x="75.0" y="270" text-anchor="middle" font-size="8" fill="#595959">Construction</text>
+  <rect x="150" y="83.19999999999999" width="50" height="166.8" fill="#F2D64B" opacity="0.6" stroke="#161616" stroke-width="1"/>
+  <text x="175.0" y="75.19999999999999" text-anchor="middle" font-size="10" fill="#303030">83.4%</text>
+  <text x="175.0" y="270" text-anchor="middle" font-size="8" fill="#595959">Accommodation & Food</text>
+  <rect x="250" y="98.80000000000001" width="50" height="151.2" fill="#F2D64B" opacity="0.6" stroke="#161616" stroke-width="1"/>
+  <text x="275.0" y="90.80000000000001" text-anchor="middle" font-size="10" fill="#303030">75.6%</text>
+  <text x="275.0" y="270" text-anchor="middle" font-size="8" fill="#595959">Real Estate / Rental / Leasing</text>
+  <rect x="350" y="122.8" width="50" height="127.2" fill="#F2D64B" opacity="0.6" stroke="#161616" stroke-width="1"/>
+  <text x="375.0" y="114.8" text-anchor="middle" font-size="10" fill="#303030">63.6%</text>
+  <text x="375.0" y="270" text-anchor="middle" font-size="8" fill="#595959">All Private Sector</text>
+  <text x="20" y="290" font-size="9" fill="#595959">Source: [9]. SME = small and medium-sized enterprise. Not GEO demand.</text>
+</svg>

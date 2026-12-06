@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 300" font-family="Arial, Helvetica, sans-serif">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#161616"/>
+    </marker>
+  </defs>
+  <text x="20" y="25" font-size="13" fill="#161616" font-weight="bold">Figure 12. Centralized LLM Gateway</text>
+  <rect x="30" y="60" width="120" height="40" rx="6" fill="#FFFFFF" stroke="#161616" stroke-width="1.5"/>
+  <text x="90.0" y="80.0" text-anchor="middle" font-size="9" fill="#161616" font-weight="bold">Research /
+Strategy /
+Validation</text>
+  <line x1="150" y1="80" x2="220" y2="80" stroke="#161616" stroke-width="1.5" marker-end="url(#arrow)"/>
+  <rect x="220" y="55" width="160" height="50" rx="6" fill="#F2D64B30" stroke="#F2D64B" stroke-width="2"/>
+  <text x="300.0" y="76.0" text-anchor="middle" font-size="11" fill="#161616" font-weight="bold">Shared Gateway</text>
+  <text x="300.0" y="90.0" text-anchor="middle" font-size="8" fill="#595959">routing, access,
+budgets, timeout</text>
+  <line x1="380" y1="80" x2="430" y2="80" stroke="#161616" stroke-width="1.5" marker-end="url(#arrow)"/>
+  <rect x="430" y="60" width="140" height="40" rx="6" fill="#FFFFFF" stroke="#161616" stroke-width="1.5" stroke-dasharray="6,4"/>
+  <text x="500.0" y="80.0" text-anchor="middle" font-size="9" fill="#161616" font-weight="bold">Reasoning /
+Search Models</text>
+  <line x1="500" y1="100" x2="500" y2="140" stroke="#161616" stroke-width="1.5" marker-end="url(#arrow)"/>
+  <rect x="400" y="140" width="200" height="40" rx="6" fill="#FFFFFF" stroke="#161616" stroke-width="1.5" stroke-dasharray="6,4"/>
+  <text x="500.0" y="160.0" text-anchor="middle" font-size="8" fill="#161616" font-weight="bold">Telemetry:
+Model / Tokens /
+Latency / Cost / Quality</text>
+  <text x="20" y="290" font-size="9" fill="#595959">Source: Author concept. Status: proposed. Search adapters preserve observation-channel labels.</text>
+</svg>

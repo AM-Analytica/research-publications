@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 320" font-family="Arial, Helvetica, sans-serif">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#161616"/>
+    </marker>
+  </defs>
+  <text x="20" y="25" font-size="13" fill="#161616" font-weight="bold">Figure 17. Comparing Workflow Approaches</text>
+  <rect x="200" y="50" width="200" height="35" rx="6" fill="#FFFFFF" stroke="#161616" stroke-width="1.5"/>
+  <text x="300.0" y="67.5" text-anchor="middle" font-size="11" fill="#161616" font-weight="bold">Common Dataset</text>
+  <line x1="300" y1="85" x2="100" y2="120" stroke="#161616" stroke-width="1.5" marker-end="url(#arrow)"/>
+  <line x1="300" y1="85" x2="300" y2="120" stroke="#161616" stroke-width="1.5" marker-end="url(#arrow)"/>
+  <line x1="300" y1="85" x2="500" y2="120" stroke="#161616" stroke-width="1.5" marker-end="url(#arrow)"/>
+  <rect x="30" y="120" width="120" height="35" rx="6" fill="#FFFFFF" stroke="#161616" stroke-width="1.5"/>
+  <text x="90.0" y="137.5" text-anchor="middle" font-size="9" fill="#161616" font-weight="bold">Manual</text>
+  <rect x="240" y="120" width="120" height="35" rx="6" fill="#F2D64B30" stroke="#F2D64B" stroke-width="2"/>
+  <text x="300.0" y="137.5" text-anchor="middle" font-size="11" fill="#161616" font-weight="bold">AI-Assisted</text>
+  <rect x="450" y="120" width="120" height="35" rx="6" fill="#FFFFFF" stroke="#161616" stroke-width="1.5" stroke-dasharray="6,4"/>
+  <text x="510.0" y="137.5" text-anchor="middle" font-size="9" fill="#161616" font-weight="bold">Bounded
+Agentic</text>
+  <line x1="90" y1="155" x2="300" y2="190" stroke="#161616" stroke-width="1.5" marker-end="url(#arrow)"/>
+  <line x1="300" y1="155" x2="300" y2="190" stroke="#161616" stroke-width="1.5" marker-end="url(#arrow)"/>
+  <line x1="510" y1="155" x2="300" y2="190" stroke="#161616" stroke-width="1.5" marker-end="url(#arrow)"/>
+  <rect x="200" y="190" width="200" height="35" rx="6" fill="#FFFFFF" stroke="#161616" stroke-width="1.5" stroke-dasharray="6,4"/>
+  <text x="300.0" y="207.5" text-anchor="middle" font-size="9" fill="#161616" font-weight="bold">Blinded Quality Review</text>
+  <line x1="300" y1="225" x2="300" y2="255" stroke="#161616" stroke-width="1.5" marker-end="url(#arrow)"/>
+  <rect x="180" y="260" width="240" height="35" rx="6" fill="#FFFFFF" stroke="#161616" stroke-width="1.5" stroke-dasharray="6,4"/>
+  <text x="300.0" y="277.5" text-anchor="middle" font-size="8" fill="#161616" font-weight="bold">Simplest Satisfactory
+Architecture</text>
+  <text x="20" y="310" font-size="9" fill="#595959">Source: Author concept. Status: proposed. Metrics: accuracy, evidence, relevance, cost, time, review effort.</text>
+</svg>
