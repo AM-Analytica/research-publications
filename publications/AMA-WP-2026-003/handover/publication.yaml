@@ -1,0 +1,27 @@
+# Portable handover metadata; reconcile with live repository schema before import.
+publication_id: null
+publication_id_policy: assign_next_available_from_repository
+title: 'Generative Engine Optimization in the Era of Agentic AI'
+subtitle: 'A Local-First Framework for Democratizing AI-Driven Business Discoverability'
+publisher: AM Analytica Inc.
+authors:
+  - Anupam Mahapatra
+  - Mona Lisa Senapati
+author_policy: verify_against_repository_defaults
+human_reviewer: Anupam Mahapatra
+website: https://amanalytica.com
+email: info@amanalytica.com
+category: technical-white-paper
+language: en
+publication_date: null
+handover_date: '2026-12-06'
+status: handover_pending_repository_import
+requested_repository_status_after_import: in-review
+manuscript_version: '0.2.0-handover'
+word_target_excluding_references: [3500, 5000]
+reference_target: [30, 50]
+reference_count: 31
+platform_maturity: conceptual_unvalidated
+repository: https://github.com/AM-Analytica/research-publications
+keywords: [GEO, SEO, Agentic AI, AI Search, Digital Discoverability, Local SEO, Multi-Agent Systems, Small Business, Generative Search, AI Visibility, Retrieval-Augmented Generation]
+final_build_authorized: false
